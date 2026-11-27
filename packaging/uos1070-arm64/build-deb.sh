@@ -158,7 +158,7 @@ sha256sum "$DEB" > "$DEB.sha256"
   echo "## SHA256"
   echo
   echo '```'
-  cat "$DEB.sha256"
+  printf '%s  %s\n' "$(cut -d' ' -f1 "$DEB.sha256")" "obsidian_${VERSION}_arm64.deb"
   echo '```'
 } > "$OUT/RELEASE_NOTES.md"
 
