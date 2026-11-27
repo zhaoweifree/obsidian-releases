@@ -1,0 +1,94 @@
+name: Build UOS1070 arm64 deb
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - desktop-releases.json
+      - .github/workflows/build-uos1070-arm64-deb.yml
+      - packaging/uos1070-arm64/**
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Obsidian version to package (default: latestVersion from desktop-releases.json)'
+        required: false
+        type: string
+  schedule:
+    # Check for new upstream releases hourly, offset from :00
+    - cron: '23 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uos1070-arm64-deb
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    outputs:
+      version: ${{ steps.resolve.outputs.version }}
+      built: ${{ steps.decide.outputs.built }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Resolve version
+        id: resolve
+        run: |
+          set -euo pipefail
+          V="${{ inputs.version }}"
+          if [ -z "$V" ]; then
+            V="$(jq -r '.latestVersion' desktop-releases.json)"
+          fi
+          V="${V#v}"
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          echo "Building version: $V"
+
+      - name: Skip if release already exists
+        id: decide
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.resolve.outputs.version }}
+        run: |
+          set -euo pipefail
+          TAG="uos1070-arm64-v${VERSION}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; skipping."
+            echo "built=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "built=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build deb
+        if: steps.decide.outputs.built == 'true'
+        env:
+          WORKDIR: ${{ runner.temp }}/obsidian-uos1070
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.resolve.outputs.version }}
+        run: |
+          set -euo pipefail
+          chmod +x packaging/uos1070-arm64/*.sh
+          packaging/uos1070-arm64/build-deb.sh "$VERSION" | tee "$WORKDIR/build.log"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.decide.outputs.built == 'true'
+        with:
+          name: obsidian-uos1070-arm64-${{ steps.resolve.outputs.version }}
+          path: ${{ runner.temp }}/obsidian-uos1070/out/*
+          if-no-files-found: error
+
+      - name: Publish release with deb asset
+        if: steps.decide.outputs.built == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.resolve.outputs.version }}
+          WORKDIR: ${{ runner.temp }}/obsidian-uos1070
+        run: |
+          set -euo pipefail
+          TAG="uos1070-arm64-v${VERSION}"
+          OUT="$WORKDIR/out"
+          DEB="$OUT/obsidian_${VERSION}_arm64.deb"
+          gh release create "$TAG" "$DEB" \
+            --title "Obsidian ${VERSION} — UOS1070 arm64" \
+            --notes-file "$OUT/RELEASE_NOTES.md"
