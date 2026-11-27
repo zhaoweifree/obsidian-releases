@@ -3537,7 +3537,7 @@
   },
   {
     "name": "Owen Graphite",
-    "author": "Owen lee",
+    "author": "Owen Lee",
     "repo": "towishy/Owen-Graphite",
     "screenshot": "screenshots/light.png",
     "modes": ["dark", "light"]
@@ -5066,6 +5066,13 @@
     "author": "crluehmann",
     "repo": "crluehmann/report-writer",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "No Mans Sky - Atlas",
+    "author": "elegra1965",
+    "repo": "elegra1965-source/obsidian-nms-atlas",
+    "screenshot": "Screenshot.png",
     "modes": ["dark", "light"]
   },
   {
