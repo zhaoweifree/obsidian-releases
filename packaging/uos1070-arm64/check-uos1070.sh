@@ -3,8 +3,9 @@
 # Usage: check-uos1070.sh <path-to-elf> [max-glibc]
 set -euo pipefail
 
-ELF="${1:?usage: check-uos1070.sh <elf> [max-glibc]}"
+ELF="${1:?usage: check-uos1070.sh <elf> [max-glibc] [bundle-dir]}"
 MAX="${2:-2.28}"
+BUNDLE="${3:-$(dirname "$ELF")}"
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 ALLOW="$ROOT/allowed-needed.txt"
 
@@ -33,18 +34,24 @@ if [ "$(printf '%s\n%s\n' "$MAX" "$highest" | sort -V | tail -1)" = "$highest" ]
 fi
 
 # --- 3. dynamic dependencies ----------------------------------------------
+# Electron ships private libs (e.g. libffmpeg.so) next to the binary. Those are
+# resolved via RPATH/$ORIGIN and are not system dependencies — accept any
+# NEEDED soname that is physically present in the bundle directory.
 needed="$(readelf -d "$ELF" | sed -n 's/.*NEEDED.*\[\(.*\)\].*/\1/p' | sort -u)"
 unknown=0
+bundled=0
 while IFS= read -r lib; do
   [ -z "$lib" ] && continue
-  if ! grep -qxF "$lib" "$ALLOW"; then
+  if [ -e "$BUNDLE/$lib" ]; then
+    bundled=$((bundled + 1))
+  elif ! grep -qxF "$lib" "$ALLOW"; then
     echo "UNKNOWN NEEDED: $lib" >&2
     unknown=1
   fi
 done <<< "$needed"
 if [ "$unknown" -ne 0 ]; then
-  echo "FAIL: dependency not on UOS1070 allowlist. Add it only after verifying on a real UOS1070 arm64 host." >&2
+  echo "FAIL: dependency not on UOS1070 allowlist and not bundled. Add it only after verifying on a real UOS1070 arm64 host." >&2
   exit 1
 fi
 
-echo "PASS: AArch64 ELF, GLIBC<=$highest (limit $MAX), $(echo "$needed" | grep -c .) NEEDED libs all allowlisted"
+echo "PASS: AArch64 ELF, GLIBC<=$highest (limit $MAX), $(echo "$needed" | grep -c .) NEEDED ($bundled bundled, rest allowlisted)"
