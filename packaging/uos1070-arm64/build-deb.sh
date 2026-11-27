@@ -139,7 +139,8 @@ dpkg-deb --root-owner-group --build "$PKG" "$DEB"
 echo "==> Verify package"
 [ "$(dpkg-deb -f "$DEB" Architecture)" = "arm64" ] || { echo "wrong architecture" >&2; exit 1; }
 [ "$(dpkg-deb -f "$DEB" Version)" = "$VERSION" ] || { echo "wrong version" >&2; exit 1; }
-dpkg-deb -c "$DEB" | grep -q '/opt/Obsidian/obsidian' || { echo "binary missing from package" >&2; exit 1; }
+dpkg-deb -c "$DEB" > "$WORK/package-contents.txt"
+grep -q '/opt/Obsidian/obsidian' "$WORK/package-contents.txt" || { echo "binary missing from package" >&2; exit 1; }
 sha256sum "$DEB" > "$DEB.sha256"
 
 {
