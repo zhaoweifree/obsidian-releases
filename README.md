@@ -30,3 +30,9 @@ All submissions must conform with our [developer policies](https://docs.obsidian
   - [in the forums](https://forum.obsidian.md/c/share-showcase/9) as a showcase, and
   - [on the Discord Server](https://discord.gg/veuWUTm) in the channel `#updates`. (You need the `developer` role to be able to post in that channel; [you can get that role here](https://discord.com/channels/686053708261228577/702717892533157999/830492034807758859).)
 - You can also announce the first working version of your plugin as a public beta before "officially" submitting it to the plugin/theme browser. That way, you can acquire some beta testers for feedback. It's recommended to use the [BRAT Plugin](https://obsidian.md/plugins?id=obsidian42-brat) to make the installation as easy as possible for interested beta testers.
+
+## Fork 的 UOS1070 arm64 自动打包
+
+本 fork 在 upstream 基础上增加了自动同步与自动打包：上游发布新版本后，会把官方 arm64 产物重新封装为 UOS1070 可用的 deb。
+
+公共仓库的 fork 默认会禁用定时任务，且 60 天无活动也会自动禁用，需要手动开启一次。进入本仓库的 Actions 页面，左侧依次选中 `Sync upstream` 和 `Build UOS1070 arm64 deb`，点右上角 `...` → `Enable workflow`。开启后，`Sync upstream` 每小时 `:03` 拉取并合并上游 `master`；若 `desktop-releases.json` 有变化，会立即触发打包并发布新 release。手动 `Run workflow` 不受此限制。
