@@ -1,0 +1,54 @@
+name: Sync upstream
+
+on:
+  schedule:
+    # Run shortly before the build workflow's hourly check at :23.
+    - cron: '3 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Merge upstream/master into fork master
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/obsidianmd/obsidian-releases.git
+          git fetch --no-tags upstream master
+
+          BEFORE="$(git rev-parse HEAD)"
+
+          if git merge-base --is-ancestor upstream/master HEAD; then
+            echo "Fork already contains upstream/master ($(git rev-parse --short upstream/master))."
+            exit 0
+          fi
+
+          if ! git merge --no-edit upstream/master; then
+            echo "Merge conflict while syncing upstream. Manual intervention required." >&2
+            git merge --abort || true
+            exit 1
+          fi
+
+          AFTER="$(git rev-parse HEAD)"
+          if [ "$BEFORE" = "$AFTER" ]; then
+            echo "No new upstream commits."
+            exit 0
+          fi
+
+          echo "Synced upstream/master -> $(git rev-parse --short AFTER)"
+          git push origin master
