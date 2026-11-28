@@ -4516,13 +4516,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Paper Ember",
-    "author": "Eone",
-    "repo": "yeechak/paper-ember",
-    "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Tufte",
     "author": "PleiadesM",
     "repo": "pleiadesm/TufteObsidian",
@@ -7417,7 +7410,7 @@
     "name": "Clair Obscur Expedition 33",
     "author": "SentientShawarma",
     "repo": "abdullahhasan42/clair-obscur-expedition-33-theme",
-    "screenshot": "screenshots/note-lumiere.jpg",
+    "screenshot": "screenshots/title-themeonly-lumiere.jpg",
     "modes": ["dark", "light"]
   },
   {
@@ -7453,6 +7446,20 @@
     "author": "Igor",
     "repo": "nekoshift777i/obsidian-duotone",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Mirrored Pages",
+    "author": "Lukas Gritzan",
+    "repo": "shadowokami4/mirrored-pages",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Margin",
+    "author": "yeechak",
+    "repo": "yeechak/obsidian-margin",
+    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
