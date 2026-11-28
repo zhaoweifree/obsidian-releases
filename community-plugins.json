@@ -4522,6 +4522,13 @@
     "repo": "nakalsio/obsidian-danpung"
   },
   {
+    "id": "obsidian-local-images-plus",
+    "name": "Local Images Plus",
+    "author": "sergei-korneev",
+    "description": "A reincarnation of Local Images to download images in Markdown notes to local storage.",
+    "repo": "sergei-korneev/obsidian-local-images-plus"
+  },
+  {
     "id": "google-photos",
     "name": "Google Photos",
     "author": "Alan Grainger",
@@ -18742,7 +18749,7 @@
     "id": "kmind-zen",
     "name": "KMind Zen",
     "author": "suka233",
-    "description": "Beautifully designed, blazing-fast, local-first professional mind mapping software with one map editable across SiYuan Note, the web app, and other KMind Zen hosts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Local-first mind maps that connect to your notes. Link notes from any node with [[, embed maps in notes, turn a note into a map, and sketch on the same canvas with a built-in whiteboard. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "suka233/obsidian-kmind-zen"
   },
   {
@@ -37362,7 +37369,7 @@
     "id": "standard-garden",
     "name": "Standard Garden",
     "author": "zefish",
-    "description": "The obsidian plugin for managing and publishing your notes on standard.garden - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Publish Obsidian notes to a quiet, fast corner of the web with per-note typography. Safe by default. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zefish/obsidian-standard-garden"
   },
   {
@@ -42560,13 +42567,6 @@
     "repo": "deltaplanoo/git-ribbon-sync"
   },
   {
-    "id": "mybrain",
-    "name": "myBrain",
-    "author": "Carl Bechstrom",
-    "description": "A high-performance semantic network graph displaying notes in structured Parents, Children, Friends, and Siblings quadrants. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "carlb01/myBrain"
-  },
-  {
     "id": "reading-progress-bookmarks",
     "name": "Reading Progress and Bookmarks",
     "author": "Maxy Park",
@@ -42584,7 +42584,7 @@
     "id": "remarkable-tagged-sync",
     "name": "Tagged Sync for reMarkable",
     "author": "Thomas Hochbichler",
-    "description": "Sync tagged reMarkable notebooks, PDFs and EPUBs into Obsidian as searchable Markdown. Send papers from Zotero, send highlights back and to Readwise. Unofficial; not affiliated with reMarkable AS. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync tagged notebooks, PDFs and EPUBs from reMarkable to Obsidian as searchable Markdown. Handwriting is transcribed locally. No subscription. Not affiliated with reMarkable AS. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thomas-hochbichler/obsidian-remarkable-tagged-sync"
   },
   {
@@ -43832,6 +43832,13 @@
     "author": "shimeoki",
     "description": "Manage your notes within a single store. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shimeoki/obsidian-store"
+  },
+  {
+    "id": "obmind",
+    "name": "MindBraid",
+    "author": "soren-ac",
+    "description": "Turn Markdown into an editable mind map. Read attached notes, style the map, and present it with saved decks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "soren-ac/MindBraid"
   },
   {
     "id": "symbat",
@@ -45589,6 +45596,13 @@
     "author": "glam",
     "description": "Connect your vault to a private Cloudflare R2 bucket for controlled synchronization. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ratatulieoi/obsidian-isomite"
+  },
+  {
+    "id": "floating-sticky-notes",
+    "name": "Floating Sticky Notes",
+    "author": "kasairo",
+    "description": "Create and manage floating sticky notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kasairo/floating-sticky-notes"
   },
   {
     "id": "papercraft",
@@ -52892,13 +52906,6 @@
     "repo": "rbell13/obsidian-scvmbirther"
   },
   {
-    "id": "list-callouts-improved",
-    "name": "List Callouts Improved",
-    "author": "Daniel Yim",
-    "description": "Create simple callouts in lists. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "danyim/obsidian-list-callouts-improved"
-  },
-  {
     "id": "cf-sync",
     "name": "CF Sync",
     "author": "shun-shobon",
@@ -55795,13 +55802,6 @@
     "author": "Walter Forkel",
     "description": "Record, transcribe, clean up, and append thoughts with configurable providers. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wko/obsidian-voice-notes"
-  },
-  {
-    "id": "exo-agent",
-    "name": "Exo Agent",
-    "author": "Mario Miletta",
-    "description": "An agentic AI assistant in your sidebar, powered by the Claude or Codex CLI. Your vault becomes its working directory — with a refined, theme-aware chat UI. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mariomile/obsidian-exo-agent"
   },
   {
     "id": "goko",
@@ -67095,6 +67095,13 @@
     "repo": "theluckystrike/bases-row-deltas"
   },
   {
+    "id": "trew-sync",
+    "name": "TrewSync",
+    "author": "waynehoover",
+    "description": "Self-hosted vault sync with full history and built-in MCP. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "waynehoover/trewsync"
+  },
+  {
     "id": "augmented-view",
     "name": "Augmented View",
     "author": "megatron",
@@ -68726,13 +68733,6 @@
     "repo": "dernestbank/obsidian-brand-widget"
   },
   {
-    "id": "simple-mind",
-    "name": "Simple Mind",
-    "author": "张译哲",
-    "description": "Edit Markdown-outline mind maps with themes and a source view. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "fickit/simple-mind"
-  },
-  {
     "id": "onec-syntax-highlight",
     "name": "1C (BSL) Language Support",
     "author": "Sanal Tserenov",
@@ -70280,13 +70280,6 @@
     "repo": "bugstack27/obsidian-tag-relation"
   },
   {
-    "id": "literacy-assessment",
-    "name": "Literacy Teacher Workbench",
-    "author": "dreamook",
-    "description": "本地优先的素养评估工作台：按项目/行动收素材，AI 整理证据，生成行动、项目与学期总报告，并支持对外脱敏版。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "pbl-edu/literacy-assessment"
-  },
-  {
     "id": "lovebites",
     "name": "LoveBites",
     "author": "penguinkat",
@@ -70925,10 +70918,10 @@
   },
   {
     "id": "more-periodic-notes",
-    "name": "More Periodic Notes",
+    "name": "Quick Open Periodic Note",
     "author": "RznBrn",
     "description": "Open this week's (ISO), this month's and this year's note with one command. Works on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nachiketa3299/more-periodic-notes"
+    "repo": "nachiketa3299/quick-open-periodic-note"
   },
   {
     "id": "cloudbridge",
@@ -74319,13 +74312,6 @@
     "repo": "somebodil/the-switcher"
   },
   {
-    "id": "parrot-todo",
-    "name": "Parrot Todo",
-    "author": "parrot-23",
-    "description": "A weekly schedule planner with time blocks, event planning, and execution tracking. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "parrot-23/parrot-todo"
-  },
-  {
     "id": "faceless",
     "name": "Faceless",
     "author": "Precieux Fassinou",
@@ -75059,6 +75045,13 @@
     "author": "grizzzlyy",
     "description": "Two-way sync between your vault and Filen, a zero-knowledge end-to-end encrypted cloud storage. Works on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "grizzzlyy/obsidian-filen-cloud-sync"
+  },
+  {
+    "id": "ringbook",
+    "name": "Ringbook",
+    "author": "Duarte Oliveira",
+    "description": "Browse your vault like a ring binder with OneNote-style navigation: notebooks and color-coded section tabs on the left, the notes of the selected section next to them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duarteoliveira-dev/obsidian-ringbook"
   },
   {
     "id": "piecemeal-git",
@@ -76289,7 +76282,7 @@
     "id": "clair-obscur-expedition-companion",
     "name": "Clair Obscur Expedition 33 Companion",
     "author": "SentientShawarma",
-    "description": "Title screens after Clair Obscur: Expedition 33 with diamond command menus in three styles: Lumière at night, the painted Gommage and the glowing 33. Parry it! on save, VICTORY, petals and dialogue from the cast. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Title screens after Clair Obscur: Expedition 33 with diamond command menus in three styles: Lumière at night, the painted Gommage and the glowing 33. Parry it! on save. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abdullahhasan42/clair-obscur-expedition-companion"
   },
   {
@@ -76501,13 +76494,6 @@
     "author": "Hardbound Studio",
     "description": "Send a video link to the Clipverb desktop app, which files the video's captions or a summary as a note in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hardbound-studio/clipverb-obsidian"
-  },
-  {
-    "id": "meeting-transcriber",
-    "name": "Meeting Transcriber",
-    "author": "bboidin",
-    "description": "Record online and in-person meetings, then insert a speaker-labelled transcript and summary into your notes using local models only. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "benoitboidin/obsidian-meeting-transcriber"
   },
   {
     "id": "data-architecture-mapper",
@@ -76926,7 +76912,7 @@
     "id": "grimarium",
     "name": "Grimarium",
     "author": "Arddhu",
-    "description": "Local image libraries with tags, annotations, note connections and Canvas integration. Based on Grimorio. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Visual reference libraries for RPGs, books and worlds, with image notes, commented crops and Canvas boards. Based on Grimorio. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arddhu-hub/grimarium"
   },
   {
@@ -77024,7 +77010,7 @@
     "id": "custom-visuals",
     "name": "Custom Visuals",
     "author": "Alvadio",
-    "description": "Customize colors, fonts, reading layout, and tables from a live sidebar with built-in dark/light presets and saved custom themes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Customize colors, fonts, reading layout, and tables from a live sidebar with built-in and custom presets for light and dark modes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alvadio/obsidian-custom-visuals"
   },
   {
@@ -77173,5 +77159,68 @@
     "author": "Dajiaofish",
     "description": "收藏夹画板：把社交媒体的喜欢与收藏（抖音 / B站 / 小红书）整理成白板卡片。浏览器旁路记录，不额外发请求，分类由你自己拖动决定。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dajiaofish/social-favboard-plugin"
+  },
+  {
+    "id": "mainframe-code-blocks",
+    "name": "Mainframe Code Blocks",
+    "author": "raggedy-j",
+    "description": "Syntax highlighting and column guides for COBOL and JCL code blocks, matching in Reading view, Live Preview and Source mode. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nickolaij94/obsidian-mainframe-code"
+  },
+  {
+    "id": "prosefix",
+    "name": "prosefix",
+    "author": "Andrew Brož",
+    "description": "Fix spelling, style, typos and punctuation in notes with prosefix, and settle the questions it can't decide in a side panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "andrewbroz/obsidian-prosefix"
+  },
+  {
+    "id": "mediahide",
+    "name": "Mediahide",
+    "author": "Finn-Christopher Krause",
+    "description": "Automatically hide photos and other media in the file explorer, toggleable anytime. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "finnxwz/mediahide"
+  },
+  {
+    "id": "git-zh-cn",
+    "name": "Git Simplified Chinese",
+    "author": "Aradia",
+    "description": "Translate the Git community plugin interface into Simplified Chinese. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aradia0001/obsidian-git-zh-cn"
+  },
+  {
+    "id": "mosaicbackend",
+    "name": "Mosaic-Backend",
+    "author": "bot-tesla396",
+    "description": "Personal dashboard with recent notes, folders and a neural network view of your vault. Spanish interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bot-tesla369/Mosaic-Backend"
+  },
+  {
+    "id": "rocky-assistant",
+    "name": "Rocky Assistant",
+    "author": "Reza Ali",
+    "description": "An offline, animated pixel-art dog that reacts to your Obsidian workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "imrezaalie/rocky"
+  },
+  {
+    "id": "book-props",
+    "name": "Book Props",
+    "author": "YukiItoh",
+    "description": "Keep one note per book with editions, ownership, and wishes, and check them on bookstore pages through the companion browser extension. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yukiito1999/book-props"
+  },
+  {
+    "id": "excalidraw-apple-ruler",
+    "name": "Excalidraw Apple Pencil Ruler",
+    "author": "amaffiotto",
+    "description": "Floating Apple Notes-style ruler for Excalidraw canvases with multi-touch rotation and magnetic Apple Pencil edge snapping on iPad. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "amaffiotto/excalidraw-apple-ruler"
+  },
+  {
+    "id": "vault-tree-map",
+    "name": "Vault Tree Map",
+    "author": "Peiheng Lu",
+    "description": "Interactive, expandable mind map of your vault's note hierarchy (parent / sub-notes) with automatic topological ordering by prerequisites. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "peihenglu/obsidian-vault-tree-map"
   }
 ]
