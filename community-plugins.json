@@ -77217,6 +77217,13 @@
     "repo": "dajiaofish/social-favboard-plugin"
   },
   {
+    "id": "mainframe-code-blocks",
+    "name": "Mainframe Code Blocks",
+    "author": "raggedy-j",
+    "description": "Syntax highlighting and column guides for COBOL and JCL code blocks, matching in Reading view, Live Preview and Source mode. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nickolaij94/obsidian-mainframe-code"
+  },
+  {
     "id": "prosefix",
     "name": "prosefix",
     "author": "Andrew Brož",
@@ -77495,5 +77502,40 @@
     "author": "dreamyskyline",
     "description": "Draw with a pen or Apple Pencil over Markdown notes. Ink stays anchored to its lines and is saved as a JSON sidecar that review agents can read. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abhaymettu/obsidian-inkback"
+  },
+  {
+    "id": "codex-note-cli",
+    "name": "Codex Note CLI",
+    "author": "Matthew",
+    "description": "Turn a note into a Codex session. Write instructions in the note and get the answers, approvals and results back in it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matthew-pot/codex-note-cli"
+  },
+  {
+    "id": "sync-open",
+    "name": "Sync Open",
+    "author": "dreamyskyline",
+    "description": "Links that wait for sync. A sync-open link to a note that has not reached this device yet opens it the moment it arrives, instead of failing with File not found. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhaymettu/obsidian-sync-open"
+  },
+  {
+    "id": "open-pomodoro",
+    "name": "OpenPomodoro",
+    "author": "Bo Gao",
+    "description": "Plan daily tasks and track focused time with a Pomodoro timer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "daniellaah/OpenPomodoro"
+  },
+  {
+    "id": "gitsync-lite",
+    "name": "GitSync Lite",
+    "author": "Yusuke Okada",
+    "description": "Sync your vault with GitHub on desktop and mobile using a single access token. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yu2500k/gitsync-lite"
+  },
+  {
+    "id": "bulk-web-clipper",
+    "name": "Bulk Web Clipper",
+    "author": "Ashly Lorenzana",
+    "description": "Clip the readable content of multiple public URLs into Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "monapdx/bulk-url-importer-obsidian"
   }
 ]
