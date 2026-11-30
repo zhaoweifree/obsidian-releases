@@ -13,6 +13,11 @@ on:
         description: 'Obsidian version to package (default: latestVersion from desktop-releases.json)'
         required: false
         type: string
+      force:
+        description: 'Rebuild and replace the deb asset even if the release already exists'
+        required: false
+        default: false
+        type: boolean
   schedule:
     # Check for new upstream releases hourly, offset from :00
     - cron: '23 * * * *'
@@ -50,12 +55,18 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.resolve.outputs.version }}
+          FORCE: ${{ inputs.force }}
         run: |
           set -euo pipefail
           TAG="uos1070-arm64-v${VERSION}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "Release $TAG already exists; skipping."
-            echo "built=false" >> "$GITHUB_OUTPUT"
+            if [ "$FORCE" = "true" ]; then
+              echo "Release $TAG exists; force rebuild requested."
+              echo "built=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Release $TAG already exists; skipping."
+              echo "built=false" >> "$GITHUB_OUTPUT"
+            fi
           else
             echo "built=true" >> "$GITHUB_OUTPUT"
           fi
@@ -90,6 +101,15 @@ jobs:
           TAG="uos1070-arm64-v${VERSION}"
           OUT="$WORKDIR/out"
           DEB="$OUT/obsidian_${VERSION}_arm64.deb"
-          gh release create "$TAG" "$DEB" \
-            --title "Obsidian ${VERSION} — UOS1070 arm64" \
-            --notes-file "$OUT/RELEASE_NOTES.md"
+          TITLE="Obsidian ${VERSION} — UOS1070 arm64"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Updating existing release $TAG"
+            gh release upload "$TAG" "$DEB" --clobber
+            gh release edit "$TAG" \
+              --title "$TITLE" \
+              --notes-file "$OUT/RELEASE_NOTES.md"
+          else
+            gh release create "$TAG" "$DEB" \
+              --title "$TITLE" \
+              --notes-file "$OUT/RELEASE_NOTES.md"
+          fi

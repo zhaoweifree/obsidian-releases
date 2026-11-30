@@ -24,7 +24,7 @@ API="https://api.github.com/repos/${UPSTREAM}/releases/tags/${TAG}"
 ARM_ASSET="obsidian-${VERSION}-arm64.tar.gz"
 DEB_ASSET="obsidian_${VERSION}_amd64.deb"
 
-for cmd in curl jq tar readelf dpkg-deb sha256sum; do
+for cmd in curl jq tar readelf dpkg-deb sha256sum ar; do
   command -v "$cmd" >/dev/null || { echo "missing command: $cmd" >&2; exit 2; }
 done
 
@@ -133,10 +133,15 @@ EOF
 echo "==> Build .deb"
 DEB="$OUT/obsidian_${VERSION}_arm64.deb"
 rm -f "$DEB"
-dpkg-deb --root-owner-group --build "$PKG" "$DEB"
+# UOS 1070's dpkg predates zstd support. Force xz for both control and data
+# members (the official upstream deb uses xz too), then assert it.
+dpkg-deb --root-owner-group -Zxz --build "$PKG" "$DEB"
 
 # --- package checks --------------------------------------------------------
 echo "==> Verify package"
+MEMBERS="$(ar t "$DEB")"
+grep -qx 'control.tar.xz' <<<"$MEMBERS" || { echo "control.tar is not xz-compressed" >&2; exit 1; }
+grep -qx 'data.tar.xz' <<<"$MEMBERS" || { echo "data.tar is not xz-compressed" >&2; exit 1; }
 [ "$(dpkg-deb -f "$DEB" Architecture)" = "arm64" ] || { echo "wrong architecture" >&2; exit 1; }
 [ "$(dpkg-deb -f "$DEB" Version)" = "$VERSION" ] || { echo "wrong version" >&2; exit 1; }
 dpkg-deb -c "$DEB" > "$WORK/package-contents.txt"
@@ -152,6 +157,7 @@ sha256sum "$DEB" > "$DEB.sha256"
   echo "- Architecture: arm64"
   echo "- Target: UOS 1070 (glibc 2.28)"
   echo "- Compatibility gate: AArch64 ELF, GLIBC <= 2.28, DT_NEEDED allowlist"
+  echo "- Deb compression: xz (compatible with UOS 1070 dpkg; no zstd)"
   echo "- Install: \`sudo dpkg -i obsidian_${VERSION}_arm64.deb\`"
   echo "- Obsidian is proprietary software; this is an unofficial repack."
   echo
