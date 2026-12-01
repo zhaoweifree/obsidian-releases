@@ -19803,13 +19803,6 @@
     "repo": "riverise/obsidian-paste-polish"
   },
   {
-    "id": "x-clipper",
-    "name": "X Clipper",
-    "author": "ryotaunzai",
-    "description": "Save X (Twitter) posts as notes with images and videos included. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ryotaunzai/x-clipper"
-  },
-  {
     "id": "material-icons",
     "name": "Material Icons",
     "author": "gust4v0di4sc",
@@ -50344,6 +50337,13 @@
     "repo": "ichenh/obsidian-typesetter"
   },
   {
+    "id": "html-studio",
+    "name": "HTML Studio",
+    "author": "pherehouse",
+    "description": "Read, view and visually edit HTML files in Obsidian — slide decks, long pages and more. Based on obsidian-html-plugin by Nuthrash. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pherehouse/obsidian-html-studio"
+  },
+  {
     "id": "summary-only",
     "name": "SummaryOnly",
     "author": "Tyler Carrol",
@@ -54465,6 +54465,13 @@
     "author": "Eryk J.",
     "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF documents into Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "erykjj/mutextum"
+  },
+  {
+    "id": "dynamic-dashboard",
+    "name": "Dynamic Dashboard",
+    "author": "Gustavo Moreira De Lima",
+    "description": "Provides dynamic metrics and insights about your Obsidian vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gustavo3245/Obsidian-DashBoard"
   },
   {
     "id": "github-readme",
@@ -75894,11 +75901,11 @@
     "repo": "viktorhugoss197/Plugin-DnD"
   },
   {
-    "id": "sealed-note",
-    "name": "Sealed Note",
-    "author": "kaka",
-    "description": "Encrypt selected notes and inline blocks with Obsidian's native editor. Password, TOTP, or recovery key unlock - no keyring file, no sidecar: each note's own body holds the ciphertext. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "njuptlzf/obsidian-sealed-note"
+    "id": "formula-ai-writer",
+    "name": "Formula AI Writer",
+    "author": "peter li",
+    "description": "Turn a formula name into ready-to-paste LaTeX, as inline $...$ or block $$...$$, inserted at your cursor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lidaxiong-eng/obsidian-formula-ai-writer"
   },
   {
     "id": "paper-bridge",
@@ -75906,13 +75913,6 @@
     "author": "Pengyuan Min",
     "description": "Turn an arXiv or IEEE Xplore link, or a DOI, into a reading note with the paper’s abstract, PDF, and main figure when available. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bit-penry/Paper-Bridge"
-  },
-  {
-    "id": "github-repo-sync",
-    "name": "GitHub Repo Sync",
-    "author": "Giljae Joo",
-    "description": "Sync your vault across desktop and mobile through a private GitHub repo you choose. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "giljae/obsidian-github-sync"
   },
   {
     "id": "typewriter-prelude",
@@ -76130,6 +76130,13 @@
     "author": "Rizom",
     "description": "Keep this vault in step with your Rizom brain: notes and images both ways, renames as renames, and edits made in both places never lost. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rizom-ai/obsidian-rizom-brain"
+  },
+  {
+    "id": "cachly",
+    "name": "cachly",
+    "author": "Heinrich Neb",
+    "description": "Explain it once, every AI knows it: the lessons your team's AI tools learned in Claude Code, Cursor, Copilot or JetBrains, as notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cachly-dev/cachly-obsidian"
   },
   {
     "id": "ai-tag-consolidator",
@@ -76594,13 +76601,6 @@
     "repo": "zenithrains/obsidian-notula-scores"
   },
   {
-    "id": "ledgerbook",
-    "name": "Ledgerbook",
-    "author": "Vinson",
-    "description": "Calendar-based expense tracking with monthly income, budgets that carry over, subscriptions, prepaid cards, and cost-per-use for big purchases. Data stays in a Markdown file in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "vinsonjing/ledgerbook"
-  },
-  {
     "id": "another-iconize",
     "name": "another-iconize",
     "author": "somebodil",
@@ -77028,13 +77028,6 @@
     "repo": "markhougaard/tickets"
   },
   {
-    "id": "ciyu-study",
-    "name": "Ciyu Study",
-    "author": "y4_nnie",
-    "description": "在笔记里划词、搜词、插入翻译，并用独立生词本与六级听力精听安排复习。微信：y4_nnie - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yannie2025/ciyu-study"
-  },
-  {
     "id": "hardcover-sync",
     "name": "Hardcover Sync",
     "author": "Jens Mittelbach",
@@ -77145,5 +77138,33 @@
     "author": "br1ghtburn",
     "description": "Spaced-repetition flashcards written right in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "br1ghtburn/prismatica-recall"
+  },
+  {
+    "id": "reword",
+    "name": "Reword",
+    "author": "raiderj77",
+    "description": "Paraphrase academic writing in place: rework common phrases, swap in better synonyms, and search and insert passages from your own imported documents. Fully offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raiderj77/reword"
+  },
+  {
+    "id": "waitforit-companion",
+    "name": "Waitforit Companion",
+    "author": "Collin",
+    "description": "Living 24fps WebGL2 meadow landscape, focus mode command, and automatic Tufte numbered sidenotes for the Waitforit theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lan-zk/obsidian-waitforit-companion"
+  },
+  {
+    "id": "open-links-in-editor",
+    "name": "Open Links in Editor",
+    "author": "yueliang",
+    "description": "Make file:// links, #L line jumps, inline code paths, and web links clickable in notes and plugin views, and open them in your code editor or browser. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cassieliang6709/obsidian-open-in-editor"
+  },
+  {
+    "id": "diagram-ink",
+    "name": "Diagram Ink",
+    "author": "xczs666",
+    "description": "Edit PlantUML and Mermaid diagrams locally, with persistent text drafts, zoom, and static HTML or PDF export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xczs666/obsidian-diagram-ink"
   }
 ]
