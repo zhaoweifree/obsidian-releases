@@ -37,6 +37,8 @@ jobs:
       built: ${{ steps.decide.outputs.built }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
 
       - name: Resolve version
         id: resolve
@@ -59,6 +61,12 @@ jobs:
         run: |
           set -euo pipefail
           TAG="uos1070-arm64-v${VERSION}"
+          # Packaging fixes must replace the existing asset automatically;
+          # only data-only upstream commits should be skipped.
+          if [ "${{ github.event_name }}" = "push" ] &&
+             git diff --name-only HEAD^ HEAD | grep -Eq '^(packaging/uos1070-arm64/|\.github/workflows/build-uos1070-arm64-deb\.yml)'; then
+            FORCE="true"
+          fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             if [ "$FORCE" = "true" ]; then
               echo "Release $TAG exists; force rebuild requested."
