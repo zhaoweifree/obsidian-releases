@@ -40,7 +40,17 @@ ldd "$BIN" | head -20
 
 echo "==> Desktop entry"
 DESKTOP="$(dpkg-deb -c "$DEB" | awk '{print $6}' | grep 'applications/.*\.desktop$' | head -1)"
-[ -n "$DESKTOP" ] && desktop-file-validate "/$DESKTOP" 2>/dev/null || echo "  (desktop-file-validate unavailable or skipped)"
+if [ -z "$DESKTOP" ]; then
+  echo "FAIL: no desktop entry in package" >&2
+  exit 1
+fi
+INSTALLED_DESKTOP="/${DESKTOP#./}"
+grep '^Exec=' "$INSTALLED_DESKTOP" | sed 's/^/  /'
+grep -q '^Exec=.*--ozone-platform=x11' "$INSTALLED_DESKTOP" || {
+  echo "FAIL: desktop Exec lacks --ozone-platform=x11; Chinese input will not work" >&2
+  exit 1
+}
+desktop-file-validate "$INSTALLED_DESKTOP" 2>/dev/null || echo "  (desktop-file-validate unavailable or skipped)"
 
 echo
 echo "PASS: deb installs and binary is UOS1070-compatible."

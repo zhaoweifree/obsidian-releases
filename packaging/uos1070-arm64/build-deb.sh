@@ -110,6 +110,17 @@ if [ -f "$OFFICIAL/usr/share/doc/obsidian/changelog.gz" ]; then
   cp -a "$OFFICIAL/usr/share/doc/obsidian/changelog.gz" "$PKG/usr/share/doc/obsidian/"
 fi
 
+# UOS 1070's Chinese input method does not work when Electron auto-selects
+# Wayland. Force the X11 ozone backend via the desktop entry's Exec line.
+echo "==> Patch desktop entries for UOS 1070 input methods"
+mapfile -t DESKTOPS < <(find "$PKG/usr/share/applications" -maxdepth 1 -type f -name '*.desktop')
+[ "${#DESKTOPS[@]}" -gt 0 ] || { echo "no desktop entry to patch" >&2; exit 1; }
+bash "$ROOT/patch-desktop-x11.sh" "${DESKTOPS[@]}"
+grep -q '^Exec=.*--ozone-platform=x11' "$PKG/usr/share/applications/md.obsidian.Obsidian.desktop" || {
+  echo "X11 ozone flag missing from desktop entry" >&2
+  exit 1
+}
+
 INSTALLED_KB="$(du -sk "$PKG" | cut -f1)"
 cat > "$PKG/DEBIAN/control" <<EOF
 Package: obsidian
@@ -158,6 +169,7 @@ sha256sum "$DEB" > "$DEB.sha256"
   echo "- Target: UOS 1070 (glibc 2.28)"
   echo "- Compatibility gate: AArch64 ELF, GLIBC <= 2.28, DT_NEEDED allowlist"
   echo "- Deb compression: xz (compatible with UOS 1070 dpkg; no zstd)"
+  echo "- Desktop entry forces \`--ozone-platform=x11\` so Chinese input works on UOS 1070"
   echo "- Install: \`sudo dpkg -i obsidian_${VERSION}_arm64.deb\`"
   echo "- Obsidian is proprietary software; this is an unofficial repack."
   echo
