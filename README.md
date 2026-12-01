@@ -35,4 +35,19 @@ All submissions must conform with our [developer policies](https://docs.obsidian
 
 本 fork 在 upstream 基础上增加了自动同步与自动打包：上游发布新版本后，会把官方 arm64 产物重新封装为 UOS1070 可用的 deb。
 
-公共仓库的 fork 默认会禁用定时任务，且 60 天无活动也会自动禁用，需要手动开启一次。进入本仓库的 Actions 页面，左侧依次选中 `Sync upstream` 和 `Build UOS1070 arm64 deb`，点右上角 `...` → `Enable workflow`。开启后，`Sync upstream` 每小时 `:03` 拉取并合并上游 `master`；若 `desktop-releases.json` 有变化，会立即触发打包并发布新 release。手动 `Run workflow` 不受此限制。
+公共仓库的 fork 默认会禁用定时任务，且 60 天无活动也会自动禁用，需要手动开启一次。进入本仓库的 Actions 页面，左侧依次选中 `Sync upstream` 和 `Build UOS1070 arm64 deb`，点右上角 `...` → `Enable workflow`。开启后，`Sync upstream` 每小时 `:03` 拉取并合并上游 `master`；若 `desktop-releases.json` 有变化，会立即触发打包并发布新 release。打包脚本或 workflow 改动会自动强制重建当前版本的 release；手动 `Run workflow` 也支持 `force` 参数。
+
+产物为 UOS1070 优化版：deb 使用 xz 压缩（避免旧版 dpkg 不支持 zstd），桌面项的 `Exec` 强制加入 `--ozone-platform=x11`，使中文输入法可正常唤醒。若已安装旧包，可执行：
+
+```bash
+sudo sed -i 's/--ozone-platform=[^ ]*//g; s|^Exec=\(/opt/Obsidian/obsidian\)|Exec=\1 --ozone-platform=x11|' /usr/share/applications/md.obsidian.Obsidian.desktop
+grep '^Exec=' /usr/share/applications/md.obsidian.Obsidian.desktop
+```
+
+出现 `EMFILE: too many open files` 且 `ulimit -n` 已足够时，通常是 inotify 实例数耗尽（`fs.inotify.max_user_instances` 默认 128）。建议固化：
+
+```bash
+sudo sysctl -w fs.inotify.max_user_instances=1024
+echo 'fs.inotify.max_user_instances=1024' | sudo tee -a /etc/sysctl.d/99-inotify.conf
+sudo sysctl --system
+```
