@@ -45,6 +45,13 @@
     "modes": ["dark"]
   },
   {
+    "name": "Blue Topaz",
+    "author": "pkm-er",
+    "repo": "pkm-er/Blue-Topaz_Obsidian-css",
+    "screenshot": "preview_Blue Topaz.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Charcoal",
     "author": "bcdavasconcelos",
     "repo": "bcdavasconcelos/Obsidian-Charcoal",
@@ -1032,7 +1039,7 @@
   {
     "name": "Neo",
     "author": "Abdo",
-    "repo": "x0aa7i/obsidian-neo",
+    "repo": "labxdo/obsidian-neo",
     "screenshot": "cover.png",
     "modes": ["dark", "light"]
   },
@@ -1688,6 +1695,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Transparent",
+    "author": "oczko24",
+    "repo": "oczko24/Obsidian-transparent",
+    "screenshot": "cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Lagom",
     "author": "Leslye",
     "repo": "leslyecream/Lagom-Obsidian-Theme",
@@ -1973,6 +1987,13 @@
     "repo": "incantatem2/Obsidian-deep-submerge",
     "screenshot": "images/deep-submerge-thumbnail.jpg",
     "modes": ["dark"]
+  },
+  {
+    "name": "Ribbons",
+    "author": "ddspog",
+    "repo": "ddspog/obsidian-ribbons-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   },
   {
     "name": "Publisher",
@@ -2392,6 +2413,13 @@
     "author": "David V. Kimball",
     "repo": "davidvkimball/obsidian-oxygen",
     "screenshot": "theme-cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Brutalist",
+    "author": "ducktapekiller",
+    "repo": "ducktapekiller/Brutalist",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -7096,6 +7124,13 @@
     "author": "egaojing",
     "repo": "egaojing/obsidian-markedit-github",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Blue Archive",
+    "author": "krisspy",
+    "repo": "millennium-robotics-lab/blue-obsidian",
+    "screenshot": "previews/light.png",
     "modes": ["dark", "light"]
   }
 ]
