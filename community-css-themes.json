@@ -687,6 +687,13 @@
     "modes": ["light"]
   },
   {
+    "name": "AnuPpuccin",
+    "author": "anubisnekhet",
+    "repo": "anubisnekhet/AnuPpuccin",
+    "screenshot": "preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "SynthWave",
     "author": "marcoluzi",
     "repo": "marcoluzi/obsidian-synthwave",
@@ -3872,13 +3879,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "steam",
-    "author": "ArtinŌr",
-    "repo": "artin0r/steam-theme-obsidian",
-    "screenshot": "Showcase.png",
-    "modes": ["dark"]
-  },
-  {
     "name": "WeiYa",
     "author": "吴伟亚",
     "repo": "weiya9511/weiya-obsidian-theme",
@@ -6042,13 +6042,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Lumen Docs",
-    "author": "live233",
-    "repo": "beta-zheng/lumen-docs",
-    "screenshot": "screenshots/screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Byrcen Breathe",
     "author": "拝楿",
     "repo": "byrcen/byrcen-breathe",
@@ -7131,6 +7124,41 @@
     "author": "krisspy",
     "repo": "millennium-robotics-lab/blue-obsidian",
     "screenshot": "previews/light.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "ORKA",
+    "author": "dcolorofboom",
+    "repo": "the-damola/orka-obsidian-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Petalo",
+    "author": "Miguel Parada",
+    "repo": "maspkds/petalo-obsidian-theme",
+    "screenshot": "cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Linen",
+    "author": "dhikon",
+    "repo": "dhikon/Linen",
+    "screenshot": "",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Spacy",
+    "author": "spacy.cloud",
+    "repo": "spacy-cloud/spacy-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Stillwater",
+    "author": "Alexandr Zolotarev",
+    "repo": "zolotarevalexandr/stillwater-obsidian-theme",
+    "screenshot": "./screenshots/thumbnail.png",
     "modes": ["dark", "light"]
   }
 ]
