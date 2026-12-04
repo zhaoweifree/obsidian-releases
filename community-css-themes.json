@@ -666,6 +666,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Kanagawa",
+    "author": "Simon Späti",
+    "repo": "sspaeti/obsidian_kanagawa",
+    "screenshot": "dark.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Encore",
     "author": "carbonateb",
     "repo": "carbonateb/obsidian-encore-theme",
@@ -692,13 +699,6 @@
     "repo": "anubisnekhet/AnuPpuccin",
     "screenshot": "preview.png",
     "modes": ["dark", "light"]
-  },
-  {
-    "name": "SynthWave",
-    "author": "marcoluzi",
-    "repo": "marcoluzi/obsidian-synthwave",
-    "screenshot": "screenshot.jpeg",
-    "modes": ["dark"]
   },
   {
     "name": "Oldsidian Purple",
@@ -1182,6 +1182,13 @@
     "repo": "bluemoondragon07/Obsidian-Celestial-Night-Theme",
     "screenshot": "assets/low-res.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "Rosé Pine",
+    "author": "Simon Späti",
+    "repo": "sspaeti/obsidian_rose_pine",
+    "screenshot": "dark.jpg",
+    "modes": ["dark", "light"]
   },
   {
     "name": "Carbon",
@@ -2612,6 +2619,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Emerald Synth",
+    "author": "malleroid",
+    "repo": "malleroid/emerald-synth-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
     "name": "Papyrus Nox",
     "author": "bkindler",
     "repo": "bkindler/papyrus-nox",
@@ -2764,6 +2778,13 @@
     "repo": "eugenesvk/Obsidian-Densy",
     "screenshot": "img/screenshot.png",
     "modes": ["light"]
+  },
+  {
+    "name": "Dolch",
+    "author": "futurecreator",
+    "repo": "futurecreator/obsidian-dolch-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
   },
   {
     "name": "Monkey King",
@@ -3067,6 +3088,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Nott Dagr",
+    "author": "asgardehs",
+    "repo": "asgardehs/nott-dagr-obsidian",
+    "screenshot": "Nott.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Vision",
     "author": "mukhil-g",
     "repo": "mukhil-g/obsidian-vision",
@@ -3268,6 +3296,13 @@
     "repo": "rgormley/obsidian-github-dark-dimmed",
     "screenshot": "imgs/promo.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "Alien",
+    "author": "jabaho9523",
+    "repo": "jabaho9523/AlienTheme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   },
   {
     "name": "Slytherin",
@@ -5727,6 +5762,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Bloc",
+    "author": "Drai",
+    "repo": "draivika/bloc",
+    "screenshot": "screenshot.png",
+    "modes": ["light"]
+  },
+  {
     "name": "Slate",
     "author": "Jay Leimer",
     "repo": "codingjinxx/obsidian-slate-theme",
@@ -7129,7 +7171,7 @@
   {
     "name": "ORKA",
     "author": "dcolorofboom",
-    "repo": "the-damola/orka-obsidian-theme",
+    "repo": "dcolorofboom/orka-obsidian-theme",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
@@ -7144,7 +7186,7 @@
     "name": "Linen",
     "author": "dhikon",
     "repo": "dhikon/Linen",
-    "screenshot": "",
+    "screenshot": "images/store.webp",
     "modes": ["dark", "light"]
   },
   {
@@ -7159,6 +7201,27 @@
     "author": "Alexandr Zolotarev",
     "repo": "zolotarevalexandr/stillwater-obsidian-theme",
     "screenshot": "./screenshots/thumbnail.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Stealth Dark",
+    "author": "cyno-benzene",
+    "repo": "cyno-benzene/stealth-dark",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Adwaita Notes",
+    "author": "Paolo Santucci",
+    "repo": "paolo-santucci/obsidian-adwaita-notes",
+    "screenshot": "screenshots/preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Skyfall",
+    "author": "Leonardo Balestrin Depelegrin",
+    "repo": "leonardobalestrin/Theme-Skyfall-Obsidian",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
