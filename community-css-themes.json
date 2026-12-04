@@ -2031,6 +2031,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Quillcode",
+    "author": "theaayushpatel",
+    "repo": "theaayushpatel/quillcode",
+    "screenshot": "",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Myst",
     "author": "mulder3062",
     "repo": "mulder3062/Myst",
@@ -7222,6 +7229,27 @@
     "author": "Leonardo Balestrin Depelegrin",
     "repo": "leonardobalestrin/Theme-Skyfall-Obsidian",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Blade Runner Noir",
+    "author": "Jonah Purinton",
+    "repo": "alibi85/blade-runner-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Whitefall",
+    "author": "Anthirayas",
+    "repo": "jrayas/whitefall",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Minimal You",
+    "author": "gooozmen",
+    "repo": "gooozmen/minimal-you",
+    "screenshot": "screenshots/dark.png",
     "modes": ["dark", "light"]
   }
 ]
