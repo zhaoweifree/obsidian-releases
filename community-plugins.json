@@ -13398,6 +13398,13 @@
     "repo": "makebit/obsidian-readeck-importer"
   },
   {
+    "id": "data-files-editor",
+    "name": "Data Files Editor",
+    "author": "zuktol",
+    "description": "Create and edit .txt, .json and .xml files.",
+    "repo": "zuktol/obsidian-data-files-editor"
+  },
+  {
     "id": "new-note-fixer",
     "name": "New Note Fixer",
     "author": "Michael Naumov",
@@ -53039,6 +53046,13 @@
     "repo": "git-hub-dangel/euphoric-flashcards"
   },
   {
+    "id": "visual-agent-map",
+    "name": "Visual Agent Map",
+    "author": "Kevin Tsai",
+    "description": "Explore complex questions with visual research maps and AI conversations, keeping results as editable Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kevcltsai/visual-agent-map"
+  },
+  {
     "id": "sfc-flashcards",
     "name": "FSRS Flashcards",
     "author": "北冥尘",
@@ -65789,7 +65803,7 @@
     "id": "mdzip",
     "name": "MDZip",
     "author": "MDZip",
-    "description": "Open and edit MDZip (.mdz) files: Markdown documents and their images packed into one file. Edit, link, search and graph them like any note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export a note with its images, attachments and linked notes as one .mdz or .zip file (it's the same file either way). Open, edit, search and graph .mdz files like any note, on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mdzip-project/mdzip-obsidian"
   },
   {
@@ -67809,6 +67823,13 @@
     "repo": "timonwendland/obsidian-note-repetition"
   },
   {
+    "id": "two-euro-collection",
+    "name": "2 Euro Collection",
+    "author": "Wojciech Kasjanowicz",
+    "description": "2 Euro coin collection with filtered ownership totals, enforced title normalization, owned-card highlighting and complete English documentation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wkasjanowicz/Obsidian-Two-Euro-Collection"
+  },
+  {
     "id": "pangu-cn",
     "name": "Pangu CN",
     "author": "milubxaq",
@@ -69279,13 +69300,6 @@
     "repo": "bogghi/vault-big-file"
   },
   {
-    "id": "gjetr",
-    "name": "Gjetr",
-    "author": "Lasse Jellum",
-    "description": "Run persistent agents in your vault locally or remotely using herdr or herdr-core. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nytafar/obsidian-herdr"
-  },
-  {
     "id": "journal-hub",
     "name": "Journal Hub",
     "author": "Okami",
@@ -70178,7 +70192,7 @@
     "id": "cloudbridge",
     "name": "CloudBridge",
     "author": "Nwcd",
-    "description": "Sync your vault to any of 20+ clouds — Yandex Disk, Google Drive, VK Cloud, Dropbox, Telegram and more — through your CloudBridge account. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your vault to any of 20+ clouds — Yandex Disk, Google Drive, VK Cloud, Dropbox, Telegram, iCloud and more — through your Cloud Bridge account. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nw-cd/cloudbridge-obsidian"
   },
   {
@@ -76342,13 +76356,6 @@
     "repo": "lorenzozanee/obsidian-todos"
   },
   {
-    "id": "note-cli",
-    "name": "Neurodian",
-    "author": "Matthew",
-    "description": "Chat with Claude Code, Codex or OpenRouter, with attachments and voice input, choose whether exchanges are written into any Markdown note, and run AI actions on selected text. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matthew-pot/neurodian"
-  },
-  {
     "id": "inkmark",
     "name": "InkMark",
     "author": "lichuanshi",
@@ -78531,5 +78538,33 @@
     "author": "qlearzyy",
     "description": "Find, review, and export cited project context with a token budget and optional local semantic search. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "qlearzyy/ContextForge"
+  },
+  {
+    "id": "bullet-timeline",
+    "name": "Bullet Timeline",
+    "author": "Frol",
+    "description": "Turn a plain bullet list into a clean vertical timeline. Sub-bullets become collapsible details. Supports right-to-left languages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "frol-s/obsidian-bullet-timeline"
+  },
+  {
+    "id": "shopping-list-frequency",
+    "name": "Shopping List Frequency",
+    "author": "usama8800",
+    "description": "Track how often you buy items. Start a new grocery run to untick everything and sort the list by purchase frequency. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "usama8800/obsidian-shopping-list"
+  },
+  {
+    "id": "semantic-vault-search",
+    "name": "Semantic Vault Search",
+    "author": "nonkuri",
+    "description": "Search notes by meaning with a local embedding model. Choose the folders to index and search from a checkbox tree. The index is stored on each device outside the vault, so sync never touches it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nonkuri/obsidian-semantic-vault-search"
+  },
+  {
+    "id": "adhd-reading",
+    "name": "ADHD Reading",
+    "author": "Rory McLaughlin",
+    "description": "Highlight word beginnings, show reading time and progress, and soften colors in Reading view to help you stay with a note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "txredking/obsidian-adhd-reading"
   }
 ]
