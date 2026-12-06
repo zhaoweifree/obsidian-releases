@@ -1661,7 +1661,7 @@
   },
   {
     "name": "Colored Candy",
-    "author": "erallie",
+    "author": "Erika Gozar",
     "repo": "erallie/colored-candy",
     "screenshot": "colored-candy-thumbnail.png",
     "modes": ["dark", "light"]
@@ -3859,7 +3859,7 @@
   },
   {
     "name": "Neon Acid",
-    "author": "Ashly Lorenzana",
+    "author": "Ash",
     "repo": "monapdx/Neon-Acid",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
@@ -3929,7 +3929,7 @@
   },
   {
     "name": "Electrocution",
-    "author": "Ashly Lorenzana",
+    "author": "Ash",
     "repo": "monapdx/Electrocution",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
@@ -7383,6 +7383,13 @@
     "author": "Elmer",
     "repo": "elmer-t/obsidian-system-6",
     "screenshot": "thumbnail.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Miami Sunset (Inspired by GTA VI)",
+    "author": "Nikita Kozin",
+    "repo": "nikitakozin/obsidian-miami-sunset",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
