@@ -70,6 +70,13 @@
     "repo": "mrjackphil/obsidian-text-expand"
   },
   {
+    "id": "todoist-sync-plugin",
+    "name": "Todoist Sync",
+    "author": "jamiebrynes7",
+    "description": "Materialize Todoist tasks within your notes.",
+    "repo": "jamiebrynes7/obsidian-todoist-plugin"
+  },
+  {
     "id": "obsidian-vimrc-support",
     "name": "Vimrc Support",
     "author": "esm7",
@@ -39144,13 +39151,6 @@
     "repo": "skylernorgaard/obsidian-bible-journal-plugin"
   },
   {
-    "id": "ishibashi-web-clipper-next",
-    "name": "Ishibashi Web Clipper V2",
-    "author": "IshibashiCustomize",
-    "description": "Saves user-shared web links as local Markdown notes without fetching page content or metadata. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ishibashi-c/ishibashi-web-clipper-v2"
-  },
-  {
     "id": "akbun-notion-sync",
     "name": "Akbun Notion Sync",
     "author": "choisungwook",
@@ -44347,7 +44347,7 @@
   {
     "id": "table-csv",
     "name": "TableCSV",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Open or create CSV and TSV as tables. Filter without changing the file. Select cells for sum, average, and count. Pin last row or first column. Copy, cut, paste. Paste entire table. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/table-csv"
   },
@@ -46230,7 +46230,7 @@
   {
     "id": "k-tech-heading-jump-fix",
     "name": "Heading Jump Fix",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Auto-correct scroll after outline, search, wikilink, heading, and block-reference jumps from click or keyboard, including Reading view. Unfolds folded headings at the jump target. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-heading-jump-fix"
   },
@@ -46713,7 +46713,7 @@
   {
     "id": "k-tech-update-guard",
     "name": "K-Tech Update Guard",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Check community plugin and theme updates on demand, then install only the ones you select. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-update-guard"
   },
@@ -48435,7 +48435,7 @@
   {
     "id": "copy-guard",
     "name": "CopyGuard",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Find sync-conflict copies, empty files, empty folders, and leftover temp files. Compare with the original (name-only if bytes match). Restore from the Trash Box. Two-step delete. Does not merge - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/copy-guard"
   },
@@ -49336,13 +49336,6 @@
     "repo": "ther4iner/obsidian-citation-graph"
   },
   {
-    "id": "folder-pin-view",
-    "name": "Folder Pin View",
-    "author": "CH",
-    "description": "Pin folders to a custom file tree view. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cimuyang/folder-pin-view"
-  },
-  {
     "id": "journals-aware-rollover-todos",
     "name": "Journals Aware Rollover Todos",
     "author": "Asef Hossain Khan",
@@ -49527,7 +49520,7 @@
   {
     "id": "tidy-paste",
     "name": "TidyPaste",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Clean text pasted from Word, a web selection, or a PDF copy into readable Markdown. Keeps headings, lists, and marker colors as six-color highlights. Does not open office or PDF files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/tidy-paste"
   },
@@ -53468,7 +53461,7 @@
   {
     "id": "k-tech-vault-atlas",
     "name": "K-Tech Vault Atlas",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Scan folder and hub (MOC) layout. Spot gaps, toggle hubs, fix parent and entry links, see notes missing from a hub list. Protect hand-written hubs. Deep Scan when structure changes. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/K-Tech-Vault-Atlas"
   },
@@ -65208,7 +65201,7 @@
     "id": "markdownpoint",
     "name": "MarkdownPoint",
     "author": "MarkdownPoint",
-    "description": "MarkdownPoint and its companion plugin for Obsidian are the best combination for modern presentations. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Create modern presentations with MarkdownPoint and its free companion apps for Mac and Windows. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "markdownpoint/markdownpoint-obsidian"
   },
   {
@@ -69244,6 +69237,13 @@
     "repo": "bogghi/vault-big-file"
   },
   {
+    "id": "gjetr",
+    "name": "Gjetr",
+    "author": "Lasse Jellum",
+    "description": "Run persistent agents in your vault locally or remotely using herdr or herdr-core. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nytafar/obsidian-herdr"
+  },
+  {
     "id": "journal-hub",
     "name": "Journal Hub",
     "author": "Okami",
@@ -72558,7 +72558,7 @@
     "id": "components",
     "name": "Components",
     "author": "Raindown",
-    "description": "Reusable templates for your notes that stay up to date. Write a component once in Markdown, give it different arguments in each note and edit it to update every note that uses it - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Reusable templates for your notes that stay up to date. Write a component once in Markdown and give it different arguments in each note. Edit it and every note that uses it updates - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rainpour/obsidian-components"
   },
   {
@@ -73713,7 +73713,7 @@
     "id": "tasklines",
     "name": "Tasklines",
     "author": "Casazium",
-    "description": "Show inline checkbox tasks in Bases as a table, a board, an urgent-and-important matrix or a calendar, with each note's properties as columns. Filter, sort, group, color, tick and edit tasks in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Show inline checkbox tasks in Bases as a table, board, urgent-and-important matrix, calendar or timeline, with each note's properties as columns. Filter, sort, group, color, tick and edit in place. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "casazium/tasklines"
   },
   {
@@ -77318,7 +77318,7 @@
     "id": "folder-board",
     "name": "Folder Board",
     "author": "jawoojo",
-    "description": "Browse and organize your vault in a keyboard-first 2D folder dashboard with multi-column flow, drag-split grid cards, instant quick edit, and drag-and-drop organizing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Replace the single-column file explorer with a keyboard-first 2D explorer featuring multi-column flow, drag-split grid cards, quick edit, and drag-and-drop. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jawoojo/folder-board"
   },
   {
@@ -77782,6 +77782,13 @@
     "author": "Anne Borcherding",
     "description": "Record your period dates and view statistics of your menstrual cycle - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "anneborcherding/cycletracker"
+  },
+  {
+    "id": "multiplayer",
+    "name": "Coedit",
+    "author": "dreamyskyline",
+    "description": "Live co-editing of a note or folder, end-to-end encrypted. Uses the network to reach a relay server. No account required. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhaymettu/obsidian-multiplayer"
   },
   {
     "id": "shared-drive-refresh",
@@ -78578,7 +78585,7 @@
     "id": "loom-personal",
     "name": "Loom-Scroll",
     "author": "bigmamachocolate",
-    "description": "Find a note or park a thought from one box on a Home page, with moments from your own notes shown under it. Add an optional AI to ask your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A Home page for your vault: find a note or park a thought from one box, then scroll a feed of moments, pictures and clips from your own notes. On desktop and phone. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bigmamachocolate/loom-scroll"
   },
   {
@@ -78729,6 +78736,13 @@
     "repo": "theocerveralede/obsidian-stickytop-notes"
   },
   {
+    "id": "openproject-sync",
+    "name": "OpenProject Sync",
+    "author": "IzzDarki",
+    "description": "Sync OpenProject work packages, attributes, and Markdown descriptions with your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "izzdarki/obsidian-openproject-sync"
+  },
+  {
     "id": "personal-gym-log",
     "name": "Personal Gym Log",
     "author": "Andras Szucs",
@@ -78748,5 +78762,110 @@
     "author": "Peiheng Lu",
     "description": "Renders Google Calendar in periodic notes and syncs Tasks-plugin lines with Google Tasks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "peihenglu/obsidian-google-sync"
+  },
+  {
+    "id": "research-tree",
+    "name": "Research Tree",
+    "author": "yunweilu",
+    "description": "Shows a folder of notes as a research tree you can pan and zoom: hover a line for its references, click a dot to read or edit its note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yunweilu/research-tree-plugin"
+  },
+  {
+    "id": "paper-manager-plus",
+    "name": "Paper Manager++",
+    "author": "Philip Müller",
+    "description": "Organize, import and summarize scientific papers: a paper table for Bases, collections, import from links, titles and bibliographies, PDF handling, BibTeX, and optional LLM summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muelphil/obsidian-paper-manager"
+  },
+  {
+    "id": "task-matrix-eisenhower",
+    "name": "Task Matrix",
+    "author": "denka-nicee",
+    "description": "Eisenhower matrix and auto-sorted task lists from your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "denka-nicee/tasks-matrix"
+  },
+  {
+    "id": "delemin",
+    "name": "delemin",
+    "author": "delemin",
+    "description": "Danish company data from the official registers in your notes: key figures, financial strength, owners and management by company name or CVR number. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "delemin-dk/obsidian-delemin"
+  },
+  {
+    "id": "voice-type",
+    "name": "Avak",
+    "author": "singhaf9270",
+    "description": "Avak is an offline speech-to-text plugin with live dictation, audio-file transcription, meeting recording, and direct Markdown note saving. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/Obsidian--Avak"
+  },
+  {
+    "id": "inline-kanban",
+    "name": "Inline Kanban",
+    "author": "Zhan Ye",
+    "description": "Render a kanban board inside a normal Markdown note from a code block, keeping the file as plain Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rowenazhanye/obsidian-inline-kanban"
+  },
+  {
+    "id": "code-reader",
+    "name": "Code Reader",
+    "author": "olegg90",
+    "description": "Open code and plain-text files such as py, js, json and yaml read-only, with syntax highlighting when the language is known. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "olegg90/obsidian-code-reader-plg"
+  },
+  {
+    "id": "html-study-reader",
+    "name": "HTML Study Reader",
+    "author": "Vop",
+    "description": "Read local HTML, highlight passages, add notes, and optionally sync plain paragraph edits to matching Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "632764752j-png/html-study-reader"
+  },
+  {
+    "id": "bevia-navigator",
+    "name": "Bevia Navigator",
+    "author": "JB",
+    "description": "Connects your notes for you: what agrees, what changed and where each idea came from, as links in your vault. Then use it as private AI memory. Needs the free Bevia app. Stays on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "neuroverseos/bevia-navigator"
+  },
+  {
+    "id": "zotero-local-link",
+    "name": "Zotero Local Link",
+    "author": "Jeff Parks",
+    "description": "Search your local Zotero library and insert links to items. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jeffreyparks/zotero-local-link"
+  },
+  {
+    "id": "mneme",
+    "name": "Mneme",
+    "author": "sangreprimitiva",
+    "description": "A chronological thought archive with calendar, search, and native Markdown editing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sangreprimitiva/obsidian-mneme"
+  },
+  {
+    "id": "github-app-sync",
+    "name": "GitHub App Sync",
+    "author": "sangreprimitiva",
+    "description": "Sync your vault with a private GitHub repository using a GitHub App and the REST API. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sangreprimitiva/obsidian-github-app-sync"
+  },
+  {
+    "id": "ai-workspace",
+    "name": "AI Workspace",
+    "author": "Augusto Mendes",
+    "description": "Connect local AI agents to your vault through the Agent Client Protocol (ACP) with live chat, tool approvals, and note rollback. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "munraitoo13/obsidian-ai-workspace"
+  },
+  {
+    "id": "ai-tag-suggestion",
+    "name": "AI Tag Suggestions",
+    "author": "tstsukahara",
+    "description": "Suggest tags from important terms and named entities in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tstsukahara/obsidian-ai-tag-suggestion"
+  },
+  {
+    "id": "alt-text-checker",
+    "name": "Alt Text Checker",
+    "author": "Atlas Creative",
+    "description": "Find images in your notes with missing, file name or generic alt text, write a description once, and save it into every place the image is used. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-alt-text-checker"
   }
 ]
