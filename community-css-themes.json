@@ -3319,6 +3319,13 @@
     "modes": ["dark"]
   },
   {
+    "name": "Lucy",
+    "author": "Gabriel Bacha",
+    "repo": "gabrielbacha/Obsidian-Lucy",
+    "screenshot": "Screenshot-1.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Alien",
     "author": "jabaho9523",
     "repo": "jabaho9523/AlienTheme",
@@ -7389,6 +7396,20 @@
     "name": "Miami Sunset (Inspired by GTA VI)",
     "author": "Nikita Kozin",
     "repo": "nikitakozin/obsidian-miami-sunset",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Dusty",
+    "author": "Raindown",
+    "repo": "rainpour/obsidian-dusty-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Keli365 Paper",
+    "author": "Keli365",
+    "repo": "keli365/keli365-paper-css",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
