@@ -7412,5 +7412,33 @@
     "repo": "keli365/keli365-paper-css",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "DarkMatter",
+    "author": "Camargo",
+    "repo": "camargo9/obsidian-darkmatter",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Steins",
+    "author": "SinnerBR",
+    "repo": "sinnerbr/Steins-choice",
+    "screenshot": "banner.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Kagetsu",
+    "author": "thebreakingpanda",
+    "repo": "thebreakingpanda/obsidian-kagetsu",
+    "screenshot": "screenshot-full.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Stoa",
+    "author": "Victor Gabriel Schneider",
+    "repo": "victorgschneider/stoa-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
   }
 ]
