@@ -472,6 +472,13 @@
     "modes": ["dark"]
   },
   {
+    "name": "Cardstock",
+    "author": "Cassidy",
+    "repo": "cassidoo/cardstock",
+    "screenshot": "miniscreenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Pine Forest Berry",
     "author": "nilahn",
     "repo": "nilahn/pine_forest_berry",
@@ -5655,13 +5662,6 @@
     "repo": "thescholium/istari",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
-  },
-  {
-    "name": "Engineering Notebook",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-engineering-notebook",
-    "screenshot": "images/light.jpg",
-    "modes": ["dark", "light"]
   },
   {
     "name": "Paper feel",
