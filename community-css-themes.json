@@ -1394,6 +1394,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Penumbra",
+    "author": "jbisits",
+    "repo": "jbisits/penumbra-obsidian-theme",
+    "screenshot": "screenshot_light.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Trace Labs",
     "author": "humandecoded",
     "repo": "humandecoded/Trace-Labs-Obsidian-Theme",
@@ -3705,7 +3712,7 @@
   },
   {
     "name": "Kanagawa Hokusai",
-    "author": "k2",
+    "author": "k3-2o",
     "repo": "k3-2o/kanagawa-hokusai",
     "screenshot": "assets/wave.png",
     "modes": ["dark", "light"]
@@ -5930,13 +5937,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Moonpetal",
-    "author": "slasto",
-    "repo": "slasto/Moonpetal",
-    "screenshot": "img/cover.webp",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Horo",
     "author": "kuingcry",
     "repo": "kuingsmile/horo_ob_theme",
@@ -6339,13 +6339,6 @@
     "name": "Plagx Writer",
     "author": "Plagiarism Checker X",
     "repo": "plagiarismcheckerx/plagx-writer-obsidian",
-    "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
-    "name": "Lamplit",
-    "author": "Jiaming Sun",
-    "repo": "agiledolphin/lamplit",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
