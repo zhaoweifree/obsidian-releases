@@ -5328,13 +5328,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Glassive",
-    "author": "Rowan - Mac",
-    "repo": "flyingfolder/obsidian-glassive",
-    "screenshot": "screenshots/screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Manifold",
     "author": "Harald Daltveit",
     "repo": "vibecodertoolkit/obsidian-manifold",
@@ -6102,6 +6095,13 @@
     "author": "mogger-exe",
     "repo": "opus721/obsidian-buba-theme",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lumen Docs",
+    "author": "live233",
+    "repo": "beta-zheng/lumen-docs",
+    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -7449,6 +7449,13 @@
     "modes": ["dark"]
   },
   {
+    "name": "Chamber of Time",
+    "author": "User33",
+    "repo": "usser33/Chamber-of-Time",
+    "screenshot": "images/CTO3.png",
+    "modes": ["dark"]
+  },
+  {
     "name": "KuangJing",
     "author": "Shaw",
     "repo": "mrluckstar/KuangJing",
@@ -7460,6 +7467,62 @@
     "author": "Clay",
     "repo": "rockchewer/aero-sea-obsidian",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Craft Style",
+    "author": "Khoa Le",
+    "repo": "ldakhoa/obsidian-craft-style",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Paperlive",
+    "author": "Hazenix",
+    "repo": "hazenix/obsidian-paperlive-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Aoyaki",
+    "author": "hiroyaiizuka",
+    "repo": "hiroyaiizuka/obsidian-theme-aoyaki",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Yozakura",
+    "author": "hiroyaiizuka",
+    "repo": "hiroyaiizuka/obsidian-theme-yozakura",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Kuniklo-Truo",
+    "author": "Nonna Neĝkuniklo",
+    "repo": "negxkuniklo/kuniklo-truo",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Ginra",
+    "author": "Snitsky",
+    "repo": "snitsky1910/obsidian-ginra",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "OBRA",
+    "author": "Mihir Gohad",
+    "repo": "switchblade34/Oxford-Brookes-Racing-Autonomous-Obsidian-Theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Kanagawa Nvim",
+    "author": "Álvaro Alvarado Barrios",
+    "repo": "alcx224/Kanagawa-Nvim-for-Obsidian",
+    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
