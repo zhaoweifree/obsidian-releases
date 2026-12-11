@@ -680,13 +680,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Encore",
-    "author": "carbonateb",
-    "repo": "carbonateb/obsidian-encore-theme",
-    "screenshot": "images/promo-image.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Ukiyo",
     "author": "technerium",
     "repo": "technerium/obsidian-ukiyo",
@@ -4453,6 +4446,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Primidian",
+    "author": "Shivu",
+    "repo": "shivu516/Primidian",
+    "screenshot": "assets/images/Primidian_Banner_smol.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Elegance froide",
     "author": "noahboos",
     "repo": "rifts-obsidian-laboratory/theme-elegance-froide",
@@ -5927,6 +5927,13 @@
     "author": "khaled shaaban",
     "repo": "k7aleds8/damask",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Moonpetal",
+    "author": "slasto",
+    "repo": "slasto/Moonpetal",
+    "screenshot": "img/cover.webp",
     "modes": ["dark", "light"]
   },
   {
