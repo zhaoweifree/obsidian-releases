@@ -5727,13 +5727,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Incident Review",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-incident-review",
-    "screenshot": "images/light.jpg",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Matsuba",
     "author": "Cecil Salvatore",
     "repo": "ishixi233/shittori-obsidian",
@@ -5748,24 +5741,10 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Storyboard Frames",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-storyboard-frames",
-    "screenshot": "images/light.jpg",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Lareia",
     "author": "Yuri Braz",
     "repo": "ybraz/lareia-theme",
     "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
-    "name": "Terminal Notes",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-terminal-notes",
-    "screenshot": "images/light.jpg",
     "modes": ["dark", "light"]
   },
   {
@@ -6361,13 +6340,6 @@
     "author": "Nick Milo",
     "repo": "nickmilo/Play",
     "screenshot": "cover.png",
-    "modes": ["dark", "light"]
-  },
-  {
-    "name": "Eye Safe Writer",
-    "author": "Nicola",
-    "repo": "nicolamoscufo/eye-safe-writer",
-    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -7022,13 +6994,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Vitrine",
-    "author": "invictus",
-    "repo": "invictus2076/Vitrine-theme",
-    "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Popcorn",
     "author": "chilipeppers",
     "repo": "chi-li-peppers/obsidian-popcorn",
@@ -7529,6 +7494,55 @@
     "name": "Kanagawa Nvim",
     "author": "Álvaro Alvarado Barrios",
     "repo": "alcx224/Kanagawa-Nvim-for-Obsidian",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Helix",
+    "author": "Eryk J.",
+    "repo": "erykjj/helix",
+    "screenshot": "res/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Kami",
+    "author": "kmor8",
+    "repo": "kmor8/KamiTheme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Wisp",
+    "author": "Nikita Isaev",
+    "repo": "guardianwisp/Wisp",
+    "screenshot": "screenshots/screenshot-dark.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Limitless",
+    "author": "Limit Development",
+    "repo": "limitdev-ai/Limitless-Obsidian-Theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lets Sail",
+    "author": "Let's Write",
+    "repo": "letswritetw/lets-sail",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Lotus Pond",
+    "author": "ChloeFung",
+    "repo": "iiamchloechloe-pixel/obsidian-lotus-pond",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Niltavi",
+    "author": "Niltavi",
+    "repo": "niltavi/niltavi-obsidian-theme",
     "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   }
