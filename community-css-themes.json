@@ -5328,6 +5328,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Glassive",
+    "author": "Rowan - Mac",
+    "repo": "flyingfolder/obsidian-glassive",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Manifold",
     "author": "Harald Daltveit",
     "repo": "vibecodertoolkit/obsidian-manifold",
@@ -5710,13 +5717,6 @@
     "author": "Drai",
     "repo": "draivika/brutato",
     "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
-    "name": "Finding Aid",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-finding-aid",
-    "screenshot": "images/light.jpg",
     "modes": ["dark", "light"]
   },
   {
@@ -6340,6 +6340,13 @@
     "author": "Nick Milo",
     "repo": "nickmilo/Play",
     "screenshot": "cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Eye Safe Writer",
+    "author": "Nicola",
+    "repo": "nicolamoscufo/eye-safe-writer",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -6994,6 +7001,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Vitrine",
+    "author": "invictus",
+    "repo": "invictus2076/Vitrine-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Popcorn",
     "author": "chilipeppers",
     "repo": "chi-li-peppers/obsidian-popcorn",
@@ -7544,6 +7558,27 @@
     "author": "Niltavi",
     "repo": "niltavi/niltavi-obsidian-theme",
     "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Mex",
+    "author": "高树魏",
+    "repo": "emanon4/obsidian-mex-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["light"]
+  },
+  {
+    "name": "Monograph",
+    "author": "baguma03",
+    "repo": "baguma03/obsidian-theme-monograph",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Materia UI",
+    "author": "spec",
+    "repo": "specblades/obsidian-materia-ui",
+    "screenshot": "screenshots/materia-menu.png",
     "modes": ["dark", "light"]
   }
 ]
