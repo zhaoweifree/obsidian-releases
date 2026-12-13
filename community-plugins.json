@@ -5215,6 +5215,13 @@
     "repo": "gaetanmuck/obsidian-flashcard-learning"
   },
   {
+    "id": "any-block",
+    "name": "AnyBlock",
+    "author": "linczero",
+    "description": "Take any fragment as a block and render it into multiple effects.",
+    "repo": "any-block/obsidian-any-block"
+  },
+  {
     "id": "file-order",
     "name": "File Order",
     "author": "lukasbach",
@@ -12997,6 +13004,13 @@
     "author": "land0r",
     "description": "Render flowcharts using flowchart.js markup.",
     "repo": "land0r/obsidian-flowchart-plugin"
+  },
+  {
+    "id": "koreader-highlights-importer",
+    "name": "KOReader Highlight Importer",
+    "author": "t5k6",
+    "description": "Imports highlights and metadata from KoReader",
+    "repo": "t5k6/obsidian-koreader-highlights"
   },
   {
     "id": "large-language-models",
@@ -21154,13 +21168,6 @@
     "repo": "buckleyresearchltd/ObsidianGithubPublisher"
   },
   {
-    "id": "dragger",
-    "name": "Dragger",
-    "author": "ariestar",
-    "description": "Drag and drop any block (paragraphs, headings, lists, etc.) to rearrange content like Notion. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ariestar/obsidian-dragger"
-  },
-  {
     "id": "image-grid",
     "name": "Image Grid",
     "author": "skydiver",
@@ -24799,13 +24806,6 @@
     "author": "NellowTCS",
     "description": "Automatically creates backlinks from and to notes with easy customizability. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nellowtcs/Obsidian-AutoLink"
-  },
-  {
-    "id": "paperforge",
-    "name": "PaperForge",
-    "author": "lllin000",
-    "description": "PaperForge — Zotero literature pipeline. Sync PDFs, run OCR, and read with AI-assisted deep reading. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lllin000/PaperForge"
   },
   {
     "id": "pdf-page-embedder",
@@ -35045,7 +35045,7 @@
     "id": "achmage-slides-ultra",
     "name": "Achmage Slides Ultra 1920",
     "author": "Achmage",
-    "description": "Auto-render Markdown notes as layout-aware premium slides. Powered by Marp. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn Markdown notes into offline presentations with automatic layouts, diagrams, search, and MP4 export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "laguna821/achmage-slides-ultra"
   },
   {
@@ -43172,7 +43172,7 @@
     "id": "oh-my-claudian",
     "name": "Oh My Claudian",
     "author": "Lee",
-    "description": "AI Agents in Obsidian: Claude Code, Codex, Cursor, Grok, OpenCode, Oh My Pi, Pi, and DeepSeek Harness for note chat, inline editing, and file diff review. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with Claude Code, Antigravity CLI, Codex, Cursor, Grok, OpenCode, Oh My Pi, Pi, DeepSeek Harness, and Hermes Agent. Review file diffs and edit notes inline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lee259/oh-my-claudian"
   },
   {
@@ -46492,13 +46492,6 @@
     "author": "Jessie Kano",
     "description": "Finds sensitive data in your vault — national identifiers, bank accounts, cards, API keys — with checksum validation, fully offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vypeoux-glitch/noteshield"
-  },
-  {
-    "id": "hand-note-layers",
-    "name": "HandLayers",
-    "author": "8855080@163.com",
-    "description": "Layer-based handwriting and drawing annotations for Markdown and PDF files, with Apple Pencil support. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ab11158/hand-note-layers"
   },
   {
     "id": "meetily-sync",
@@ -57568,13 +57561,6 @@
     "repo": "bubble-wu/obsidian-table-column-resizer"
   },
   {
-    "id": "typed-graph",
-    "name": "Typed Graph",
-    "author": "Volodymyr Pavlyshyn",
-    "description": "Typed, signed, labeled property graph over your notes with openCypher queries, edge properties and graph views. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "volland/typedgraph"
-  },
-  {
     "id": "chess-notebook",
     "name": "Chess Notebook",
     "author": "saltyfireball",
@@ -61250,13 +61236,6 @@
     "repo": "abdulkader-safi/s-color-inline"
   },
   {
-    "id": "wordpress-wxr-import",
-    "name": "WordPress WXR Import",
-    "author": "Michael",
-    "description": "Import WordPress XML exports as notes with dates, tags, and comments. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/wordpress-wxr-import"
-  },
-  {
     "id": "notestation-nsx-import",
     "name": "Note Station NSX Import",
     "author": "Michael",
@@ -61451,13 +61430,6 @@
     "author": "Kempf",
     "description": "Browse vault properties, apply verified batch edits, and undo saved changes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "the-kempf/property-hag"
-  },
-  {
-    "id": "json-payload-delta",
-    "name": "JSON Payload Delta",
-    "author": "Michael",
-    "description": "Compare two local JSON files and save added, removed, and changed values in a note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/json-payload-delta"
   },
   {
     "id": "pdf-reply-export",
@@ -67023,13 +66995,6 @@
     "author": "Philipp Kats",
     "description": "Visualize your notes and Bases with Vega and Vega-Lite, from simple bar charts to interactive maps, networks, and custom graphics. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "casyfill/Agate"
-  },
-  {
-    "id": "lifeline",
-    "name": "Lifeline",
-    "author": "Aaqil Ilyas",
-    "description": "Back up your YouTube subscriptions, playlists, and Watch Later list into Markdown notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "aaqil101/obsidian-lifeline"
   },
   {
     "id": "clipmd-desktop-tools",
@@ -72741,7 +72706,7 @@
     "name": "Tidepool",
     "author": "帆",
     "description": "Follow sources, read selected articles and videos, and save them to a local reading library. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wangkefan0309-ui/guanlan"
+    "repo": "wangkefan0309-ui/tidepool"
   },
   {
     "id": "sing-along",
@@ -76993,6 +76958,13 @@
     "repo": "raiderj77/reword"
   },
   {
+    "id": "waitforit-companion",
+    "name": "Waitforit Companion",
+    "author": "Collin",
+    "description": "Living 24fps WebGL2 meadow landscape, focus mode command, and automatic Tufte numbered sidenotes for the Waitforit theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lan-zk/obsidian-waitforit-companion"
+  },
+  {
     "id": "open-links-in-editor",
     "name": "Open Links in Editor",
     "author": "yueliang",
@@ -78048,6 +78020,13 @@
     "author": "kamijoucen",
     "description": "随手记录短笔记，按正文和日期查找。 Capture Markdown notes and find them by text and date. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kamijoucen/obsidian-short-notes"
+  },
+  {
+    "id": "decaf",
+    "name": "Decaf",
+    "author": "Christopher Mark Gore",
+    "description": "An AI assistant for your vault. It talks to xAI or an OpenAI-compatible server, reads and searches your notes, and waits for Accept before it changes a note. Each chat is a Markdown note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cgore/decaf"
   },
   {
     "id": "in-note-gantt",
@@ -79282,13 +79261,6 @@
     "repo": "gmleuning/massline"
   },
   {
-    "id": "daytrail",
-    "name": "Daytrail",
-    "author": "Sahand",
-    "description": "Quick timestamped jots, a to-do tray and a daily stream, stored as plain bullets in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sahandps/obsidian-daytrail"
-  },
-  {
     "id": "chat-to-markdown",
     "name": "Chat to Markdown",
     "author": "Artyom Shimanski",
@@ -79574,13 +79546,6 @@
     "author": "fjordor-dev",
     "description": "A local-first collection catalog and custom database. Track items, custom fields, cross-deck links, insights, CSV import/export, compressed photos and maintenance logs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fjordor-dev/collectdeck"
-  },
-  {
-    "id": "reference-buoys",
-    "name": "Reference Buoys",
-    "author": "Change",
-    "description": "预览公式、图表和章节引用，固定对照，并通过可堆叠浮标返回阅读位置。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "changeuu/ReferenceBuoys"
   },
   {
     "id": "ob-office-hub",
@@ -80017,6 +79982,13 @@
     "repo": "hasbati/hasbati-hijri-date-obsidian"
   },
   {
+    "id": "outline-tree",
+    "name": "Outline Tree",
+    "author": "am1no",
+    "description": "Browse folders and notes as a collapsible outline: drag to reorder, nest notes as sub-notes linked by a parent property, zoom into branches, and jump to headings. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mymobils/obsidian-outline-tree"
+  },
+  {
     "id": "crm",
     "name": "CRM",
     "author": "Leandro Garcia",
@@ -80381,6 +80353,13 @@
     "repo": "joelgaff/solid-voice-memos-sync"
   },
   {
+    "id": "zotlit-zotflow-bridge",
+    "name": "ZotLit + ZotFlow Bridge",
+    "author": "asstrole",
+    "description": "Unifies ZotLit and ZotFlow with Zotero 7 PDF-to-note drag-and-drop, inline citation popovers, standalone child-note deep-scrolling, deep-link copying, and semantic color shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-zotlit-zotflow-bridge"
+  },
+  {
     "id": "librenotes",
     "name": "LibreNotes",
     "author": "astrobaris",
@@ -80393,6 +80372,13 @@
     "author": "AW",
     "description": "A lean two-pane navigator: folders above tags, uniform note rows, tag icons, drag notes onto tags or folders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wockerwalker/lynx-obsidian"
+  },
+  {
+    "id": "mermaid-gantt-to-pdf",
+    "name": "MermaidGantt2PDF",
+    "author": "zak799",
+    "description": "Automatically exports mermaid gantt charts to PDF when detected changes are made. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zak799/MermaidGantt2PDF"
   },
   {
     "id": "apollo-habits",
@@ -80689,6 +80675,13 @@
     "repo": "kayne-lee/year-in-notes"
   },
   {
+    "id": "z-machine-player",
+    "name": "Z-Machine Player",
+    "author": "Nate's Projects",
+    "description": "Play interactive fiction / test adventure games in a tab - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nateprojects/Obsidian-ZMachine-Player-Plugin"
+  },
+  {
     "id": "heap-sort",
     "name": "heap-sort",
     "author": "T3R Techs",
@@ -80729,13 +80722,6 @@
     "author": "koooyooo",
     "description": "Render Minto-style pyramid structures (logic trees with issue/message nodes) from YAML code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "koooyooo/pyramid-structure-obsidian"
-  },
-  {
-    "id": "heypocket-sync",
-    "name": "HeyPocket Sync",
-    "author": "cornerstone-code",
-    "description": "Sync HeyPocket and Pocket AI voice recordings into Markdown notes with summaries, transcripts, action items, and a local mind map. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cornerstonecode/heypocket-to-obsidian"
   },
   {
     "id": "id-from-title",
@@ -80878,6 +80864,13 @@
     "repo": "ledokter/agenda-link"
   },
   {
+    "id": "unbox",
+    "name": "unbox",
+    "author": "T3R Techs",
+    "description": "Preview the common file formats and embed them with ![[file.ext]]. Edit text, PDF pages, spreadsheets and Word documents, with rainbow indents and line numbers for code. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "th3r-dev/unbox"
+  },
+  {
     "id": "ui-sounds",
     "name": "UI Sounds",
     "author": "Matthew",
@@ -80895,7 +80888,7 @@
     "id": "calendar-kit",
     "name": "Calendar Kit",
     "author": "yujin",
-    "description": "A calendar and periodic notes plugin with regional calendars: lunar dates, Chinese holidays, and US federal holidays. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A calendar and periodic notes plugin with regional calendars: daily, weekly, monthly, quarterly and yearly notes, templates, Chinese lunar calendar, Chinese holidays, US federal holidays, QuickAdd. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "star-ll/obsidian-calendar-kit"
   },
   {
@@ -81144,6 +81137,13 @@
     "repo": "nightly-labs/openbot-obsidian"
   },
   {
+    "id": "inline-sql",
+    "name": "Inline SQL Runner",
+    "author": "Mindful Solutions",
+    "description": "Run supported, read-only SQL queries against MongoDB and SQL Server from Obsidian notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sunnyparkash/obsidian-inline-sql"
+  },
+  {
     "id": "python-ds-studio",
     "name": "Python DS Studio",
     "author": "infinition",
@@ -81170,5 +81170,236 @@
     "author": "Alejanders",
     "description": "Musucian's helper 1.0.0 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alejanders/Obsidian-Music-Companion"
+  },
+  {
+    "id": "obsoundian",
+    "name": "Aubsoundian",
+    "author": "Sonna",
+    "description": "Play local audio, bookmark timestamps in notes, practice A–B loops, and organize playlists. Control Spotify from your desktop. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sonna-io/obsoundian"
+  },
+  {
+    "id": "compass",
+    "name": "Compass",
+    "author": "Tim",
+    "description": "Keep a Dotted Folgezettel Zettelkasten in order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "theselftaughtdev42/compass"
+  },
+  {
+    "id": "line-actions",
+    "name": "Line Actions",
+    "author": "Lifein",
+    "description": "Hover a line to reveal a compact gutter toolbar for formatting, editing, inserting, and running Obsidian commands. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ichris007/line-actions"
+  },
+  {
+    "id": "personal-rpg-panel",
+    "name": "Personal RPG Panel",
+    "author": "nkyeah",
+    "description": "Map your skills, organize equipment, turn journal entries into a timeline, and track income and expenses on an RPG character sheet. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nkyeah/personal-rpg-panel"
+  },
+  {
+    "id": "taxonomy-notetaker",
+    "name": "Taxonomy Note-Taker",
+    "author": "asstrole",
+    "description": "Keyboard-first semantic text colors, background highlights, and colored underlines (Alt+1..9, 3-mode floating palette with Aa formatting menu & 5-tier studio audio pronunciation, customizable palette settings, and optional soft dark-mode prose). Companion to Taxonomy Note-Taker for Zotero 7. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-taxonomy-notetaker"
+  },
+  {
+    "id": "kompteur",
+    "name": "Kompteur",
+    "author": "yghore",
+    "description": "Customizable numeric and date counters with a dashboard view, live Markdown blocks, progress bars, date calculator, and flexible JSON or YAML storage. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yghore/Kompteur"
+  },
+  {
+    "id": "canvas-style-studio",
+    "name": "Canvas Style Studio",
+    "author": "yannbellec",
+    "description": "Style Canvas cards and arrows: text size, fonts, colors, 24 shapes, aurora, neon and glass fills, animations, glowing arrows, presets and an inspector. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yannbellec/canvas-style-studio"
+  },
+  {
+    "id": "vault-solar-system",
+    "name": "Vault Solar System",
+    "author": "granny",
+    "description": "See your vault as a vaporwave 3D solar system: folders become planets, notes become moons and asteroid belts, and links glow between them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "granny90210/vault-solar-system"
+  },
+  {
+    "id": "custom-local-graph",
+    "name": "Custom Local Graph",
+    "author": "tstsukahara",
+    "description": "Preserve local graph settings across tabs, open custom graphs from notes, and sync shared settings from the global graph on demand. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tstsukahara/obsidian-custom-local-graph"
+  },
+  {
+    "id": "note-paste",
+    "name": "NotePaste",
+    "author": "didierlaket",
+    "description": "Copy a note link or text, duplicate the note, and open the Base that matches its tags and properties. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "didierlaket/note-paste"
+  },
+  {
+    "id": "pfpdfdian",
+    "name": "pfpdfdian",
+    "author": "shamofu",
+    "description": "Preview Markdown with HTML, CSS, and scripts as you edit, then build a typeset PDF with pfpdf. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shamofu/pfpdfdian"
+  },
+  {
+    "id": "moonkata-speller",
+    "name": "MoonKata Korean Spellchecker",
+    "author": "Reina Moon",
+    "description": "글고침 - 소설, 장문 노트를 자동 분할해 한국어 맞춤법과 띄어쓰기를 일괄 검사하고, 본문 물결 밑줄, 폴더 화수별 요약, 문장부호 통일, 자동 백업을 제공합니다. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "reinamoon/obsidian-korean-grammar-plugin"
+  },
+  {
+    "id": "feedian",
+    "name": "Feedian",
+    "author": "Matthew",
+    "description": "Read RSS and YouTube feeds in five columns of cards, save every article as a note, and see related notes from your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matthew-pot/obsidian-feedian"
+  },
+  {
+    "id": "pi-copilot",
+    "name": "Pi Scheduled Agents",
+    "author": "jccm",
+    "description": "Create and schedule Pi agents to organize notes with local models. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jccmak/pi-scheduled-agents"
+  },
+  {
+    "id": "wb-web-clipper",
+    "name": "WB Web Clipper",
+    "author": "W.F.",
+    "description": "将任意网页剪藏为 Markdown 笔记：微信公众号、今日头条、知乎回答/文章/想法/问题页及通用文章，保留排版与图片。支持系统分享、命令面板与协议链接. 抓取网页需要联网. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "awanfen-sh/wb-web-clipper"
+  },
+  {
+    "id": "original-footnote-numbers",
+    "name": "Writing Fixes",
+    "author": "ilo",
+    "description": "Fix for several minor bugs of obsidian rendering and typing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "someone11155/Writing-fixes"
+  },
+  {
+    "id": "bases-video-cards",
+    "name": "Bases Video Cards",
+    "author": "peach",
+    "description": "A Bases view that shows notes as cards with looping cover videos because who doesn't want to watch 12 videos all at once? - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "satisfiedpeach617/bases-video-cards"
+  },
+  {
+    "id": "highlights-hub",
+    "name": "Highlights Hub",
+    "author": "walterlezerus",
+    "description": "Import Kindle, Kobo and KOReader highlights into book notes. Re-imports add only new highlights and keep your edits. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "redtorchsecuritysolutions/highlights-hub"
+  },
+  {
+    "id": "youtube-transcript-simplifier",
+    "name": "YouTube Transcript Converter",
+    "author": "吴姜盛",
+    "description": "Convert YouTube transcripts between Simplified and Traditional Chinese offline. Process new clips automatically or convert one note at a time, with a backup before each change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wujiangsheng0-ux/obsidian-youtube-transcript-converter"
+  },
+  {
+    "id": "dmind",
+    "name": "dmind",
+    "author": "David Tseng",
+    "description": "Edit OPML and Markdown outlines as a keyboard-first, collapsible mind map. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "injaytseng/obsidian-dmind"
+  },
+  {
+    "id": "baidu-vault-sync",
+    "name": "Baidu Vault Sync",
+    "author": "张汉堡",
+    "description": "Sync notes and attachments through your own Baidu Netdisk app with configurable polling, version history and conflict copies. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zeno-007/baidu-vault-sync"
+  },
+  {
+    "id": "excalidraw-stylus-shortcuts",
+    "name": "Excalidraw Stylus Shortcuts",
+    "author": "bobo",
+    "description": "Customize stylus side buttons (such as Xiaomi Smart Pen) in Excalidraw without modifying Excalidraw itself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "z-ivo/excalidraw-stylus-shortcuts"
+  },
+  {
+    "id": "regulus-html-export",
+    "name": "Regulus HTML Export",
+    "author": "Regulus Corneas",
+    "description": "Export notes as self-contained HTML files for offline viewing and sharing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "trevorwe252-arch/Regulus-HTML-Export"
+  },
+  {
+    "id": "easymindmap",
+    "name": "EasyMindMap",
+    "author": "Harold Jung",
+    "description": "View the current Markdown note as an EasyMindMap mind map beside the editor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "okpojung/easymindmap-obsidian"
+  },
+  {
+    "id": "folio-canvas",
+    "name": "Folio Canvas",
+    "author": "CrolionDL",
+    "description": "Organize ideas, notes, and tasks in your existing Canvas files with mind maps, Markdown tables, Kanban boards, calendars, and freehand drawing. Connect and arrange cards to build visual workflows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "croliondl/Folio-Canvas"
+  },
+  {
+    "id": "list-to-mermaid",
+    "name": "List to Mermaid",
+    "author": "le",
+    "description": "Convert nested Markdown lists into Mermaid tree diagrams. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gosutogurasu/obsidian-list-to-mermaid"
+  },
+  {
+    "id": "deepseek-scribe",
+    "name": "DeepSeek Scribe",
+    "author": "rosswang",
+    "description": "Privacy-first chat assistant for your vault: only the open note is in scope, no history, no memory, no telemetry. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yanqingwang/deepseek-scribe"
+  },
+  {
+    "id": "graph-typography",
+    "name": "Graph Typography",
+    "author": "tstsukahara",
+    "description": "Customize the font, size, and color of node labels in the global and local graphs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tstsukahara/obsidian-graph-typography"
+  },
+  {
+    "id": "juejin",
+    "name": "Juejin",
+    "author": "yujin",
+    "description": "把 Markdown 笔记同步成掘金草稿：格式转换、发布前检查、图片自动上传。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "star-ll/obsidian-juejin"
+  },
+  {
+    "id": "mark-kit",
+    "name": "Mark Kit",
+    "author": "dadaguaixiashi",
+    "description": "Add semantic emphasis styles to text, with AI-readable meaning annotations. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dadaguaixiashi/obsidian-mark-kit"
+  },
+  {
+    "id": "content-extra-render",
+    "name": "Content Extra Render",
+    "author": "bugstack27",
+    "description": "Render echarts blocks as interactive charts, svg as safe diagrams, csv as sortable tables and qr as QR codes in reading view and live preview, with captions, resize and export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bugstack27/obsidian-extra-render"
+  },
+  {
+    "id": "citadel-music",
+    "name": "Citadel Music",
+    "author": "Ghosted",
+    "description": "Organize tracks as Markdown notes, rate your collection, and sync public Yandex Music playlists. Russian interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gho0sted/citadel-music"
+  },
+  {
+    "id": "tasks-command-center",
+    "name": "Tasks Command Center",
+    "author": "Dominik Berger",
+    "description": "Companion for Tasks: list, calendar, timeline, kanban, matrix and heatmap in one view, owners and contributors, history, time tracking, reports, Excel, To Do, Outlook and Google Calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eszeem/tasks-command-center"
   }
 ]

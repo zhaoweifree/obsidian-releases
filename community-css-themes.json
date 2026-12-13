@@ -475,7 +475,7 @@
     "name": "Cardstock",
     "author": "Cassidy",
     "repo": "cassidoo/cardstock",
-    "screenshot": "miniscreenshot.png",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -7579,6 +7579,20 @@
     "author": "spec",
     "repo": "specblades/obsidian-materia-ui",
     "screenshot": "screenshots/materia-menu.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Dissertation",
+    "author": "theodoro",
+    "repo": "josetheodoro/dissertation",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Gilt",
+    "author": "Ben Gutteridge",
+    "repo": "bengutteridge1/obsidian-gilt",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
