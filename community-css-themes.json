@@ -5748,13 +5748,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Waypoint Atlas",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-waypoint-atlas",
-    "screenshot": "images/light.jpg",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Tahoe",
     "author": "Krishnan",
     "repo": "krishnanefx/obsidian-tahoe-theme",
@@ -6325,6 +6318,13 @@
     "name": "Plagx Writer",
     "author": "Plagiarism Checker X",
     "repo": "plagiarismcheckerx/plagx-writer-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lamplit",
+    "author": "Jiaming Sun",
+    "repo": "agiledolphin/lamplit",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
@@ -7519,13 +7519,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Kami",
-    "author": "kmor8",
-    "repo": "kmor8/KamiTheme",
-    "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Wisp",
     "author": "Nikita Isaev",
     "repo": "guardianwisp/Wisp",
@@ -7592,6 +7585,48 @@
     "name": "Gilt",
     "author": "Ben Gutteridge",
     "repo": "bengutteridge1/obsidian-gilt",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "GitHub Soft Dark",
+    "author": "Serhio",
+    "repo": "s-varenia/obsidian-theme-github-soft-dark",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "CyberRust",
+    "author": "Michal Spirko",
+    "repo": "michalspirko/cyberrust-obsidian-theme",
+    "screenshot": "./cyberrust-preview.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "DigitVaultLoot-PLSERU",
+    "author": "The Digital Sorceress",
+    "repo": "digitalsorceress/obsidian-DigitVaultLoot-PLSERU",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "DigitVaultLoot-PLERUC",
+    "author": "The Digital Sorceress",
+    "repo": "digitalsorceress/obsidian-DigitVaultLoot-PLERUC",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Hogwarts Library",
+    "author": "kaveeshagim",
+    "repo": "kaveeshagimw/hogwarts-library-inspired-obsidian-theme",
+    "screenshot": "images/screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "734",
+    "author": "Paulo Camacho",
+    "repo": "734theme/734obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
