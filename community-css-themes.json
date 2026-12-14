@@ -680,6 +680,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Encore",
+    "author": "Lucas",
+    "repo": "carbonateb/obsidian-encore-theme",
+    "screenshot": "images/promo-image.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Ukiyo",
     "author": "technerium",
     "repo": "technerium/obsidian-ukiyo",
@@ -1287,6 +1294,13 @@
     "repo": "slavafyi/obsidian-neovim",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Sparkling Day",
+    "author": "isax785",
+    "repo": "isax785/obsidian-sparkling-day",
+    "screenshot": "img/sparkling_day_small.png",
+    "modes": ["light"]
   },
   {
     "name": "mono black (monochrome, charcoal)",
@@ -7629,5 +7643,68 @@
     "repo": "734theme/734obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Vision by daniel",
+    "author": "daniel",
+    "repo": "dansodumb/vision-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Claude Essence",
+    "author": "stler",
+    "repo": "juliasivridi/obsidian-claude-essence",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Z-Glass",
+    "author": "Eugene Zimin",
+    "repo": "eugenezimin/z-glass",
+    "screenshot": "branding/social-preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Masthead",
+    "author": "이광호",
+    "repo": "leekh4232/obsidian-masthead",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lucent Glass",
+    "author": "4 Humans",
+    "repo": "4-humans/lucent-glass",
+    "screenshot": "screenshots/cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Japanese Paper (Torinoko)",
+    "author": "Matthew",
+    "repo": "matthew-pot/obsidian-japanese-paper",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Carta Calda",
+    "author": "Davide Riboli",
+    "repo": "davideriboli/Obsidian-Carta-Calda",
+    "screenshot": "screenshot.png",
+    "modes": ["light"]
+  },
+  {
+    "name": "Armarius",
+    "author": "apoapsis138",
+    "repo": "apoapsis138/obsidian-armarius-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "DigitVaultLoot-HLERUC",
+    "author": "The Digital Sorceress",
+    "repo": "digitalsorceress/obsidian-DigitVaultLoot-HLERUC",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
   }
 ]
