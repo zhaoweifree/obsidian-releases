@@ -3430,13 +3430,6 @@
     "repo": "dpickett/open-related-url"
   },
   {
-    "id": "podnotes",
-    "name": "PodNotes",
-    "author": "chhoumann",
-    "description": "Write notes on podcasts with ease.",
-    "repo": "chhoumann/PodNotes"
-  },
-  {
     "id": "simple-note-review",
     "name": "Simple Note Review",
     "author": "Daniel Nikolaev",
@@ -9728,6 +9721,13 @@
     "author": "wish5115",
     "description": "Quickly insert common Markdown code and HTML code, and customize your own insertion commands.",
     "repo": "wish5115/obsidian-ii-quicker"
+  },
+  {
+    "id": "autoplay-and-loop",
+    "name": "Autoplay and Loop",
+    "author": "wapply",
+    "description": "AutoPlay videos inside and outside notes.",
+    "repo": "wapply/obsidian-autoplay-and-loop"
   },
   {
     "id": "ink",
@@ -18469,7 +18469,7 @@
     "id": "yoofloe",
     "name": "Yoofloe",
     "author": "yoofloe",
-    "description": "Research, write and organize notes with your OpenAI key. Search the web, attach files and create images. Calendar is optional. www.yoofloe.com. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Research, write, and organize notes with your OpenAI API key. Convert emails and Excel attachments to Markdown locally. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yoofloe/yoofloe-obsidian"
   },
   {
@@ -34954,7 +34954,7 @@
     "id": "inkswell",
     "name": "Inkswell",
     "author": "Dan King",
-    "description": "A complete workbench for novelists. Plan with beat sheets and a story bible, draft with sprints and goals, revise with an audit toolkit, and prepare to publish. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Write novels, series, web serials, and fanfiction. Outline plots, keep a story bible, track writing goals, and compile chapters to post or publish. No AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leethobbit/obsidian-inkswell-plugin"
   },
   {
@@ -69132,6 +69132,13 @@
     "repo": "artemiadze/prometheus"
   },
   {
+    "id": "better-local-graph",
+    "name": "Better Local Graph",
+    "author": "Pablo Zambrano",
+    "description": "Turn the local graph into live project context: sew parent-child notes with the sewing property, bookmark nodes, cross-reference tags, and expose your graph to AI agents through the built-in MCP server. Lucide icons, arrows, age colors, EN/ES. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kapela2017/Better-Local-Graph"
+  },
+  {
     "id": "pdf-preview-print",
     "name": "PDF Preview Print",
     "author": "H9-",
@@ -70894,13 +70901,6 @@
     "author": "frecely",
     "description": "Create and edit tables with merged cells, including existing Markdown tables. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "frecely/obsidian-merged-table"
-  },
-  {
-    "id": "hudson-auto-organizer-ai",
-    "name": "Hudson Auto Organizer AI",
-    "author": "TutivSoft",
-    "description": "Organize notes with folder rules, manual filing, AI suggestions, previews and Undo. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tutivsoft-com/Hudson-Auto-Organizer-AI"
   },
   {
     "id": "samsung-notes-importer",
@@ -75177,7 +75177,7 @@
     "name": "Canvas Pro",
     "author": "yuzu",
     "description": "Draw, annotate, organize nested canvases, and study with FSRS spaced repetition. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "menomemo/obsidian-canvas-pro"
+    "repo": "asyuzual/obsidian-canvas-pro"
   },
   {
     "id": "clipverb",
@@ -82019,13 +82019,6 @@
     "repo": "niche-knack-apps/obsidian-notifier"
   },
   {
-    "id": "md-study-engine",
-    "name": "Mockdown Exams",
-    "author": "kviktor",
-    "description": "Turn lecture notes into timed mock exams. Get feedback from your AI agent, practice weak topics and send missed questions to Anki with AnkiConnect. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kenanwienberg/obsidian-md-study-engine"
-  },
-  {
     "id": "lean-canvas",
     "name": "Lean Canvas",
     "author": "koooyooo",
@@ -82087,6 +82080,13 @@
     "author": "DanielKhalifa",
     "description": "Review changes to Markdown notes and Canvas boards since your last read, with private local snapshots. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "daniel-khalifa/what-changed"
+  },
+  {
+    "id": "theme-studio",
+    "name": "Theme Studio",
+    "author": "hommemade",
+    "description": "Live runtime CSS/color inspector and comprehensive Homme Made & Solarized theme customizer for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zacry8/obsidian-theme-studio"
   },
   {
     "id": "duplicate-link-file",
@@ -82470,7 +82470,7 @@
     "id": "cipher-sync",
     "name": "Cipher Sync",
     "author": "Denis Kudinov",
-    "description": "Sync your vault across devices in real time through your own server, with optional end-to-end encryption. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your vault across devices in real time through your own server, with end-to-end encryption and access for your AI agents over MCP. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/cipher-sync"
   },
   {
@@ -82682,5 +82682,82 @@
     "author": "theprasanjitsahoo",
     "description": "Create and edit Mermaid boards visually in Obsidian, with connected ideas, frames, rich text, and links to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "astreos108/atlas-weave"
+  },
+  {
+    "id": "skill-matrix",
+    "name": "Skill Matrix",
+    "author": "descony",
+    "description": "Skill matrix, story bank and job check as pages in your vault. Self-contained, no Dataview needed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "descomanian/skill-matrix-for-obsidian"
+  },
+  {
+    "id": "mobile-tab-switch",
+    "name": "Mobile Tab Switch",
+    "author": "Alyx",
+    "description": "Switch between open tabs on mobile with horizontal swipes, jump to the last tab by swiping up on toolbars, and persist cursor and scroll positions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/mobile-tab-switch"
+  },
+  {
+    "id": "personal-file-markers",
+    "name": "Personal File Markers",
+    "author": "Alyx",
+    "description": "Mark files in the explorer with status indicators and create dated companion notes for any file on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/personal-file-markers"
+  },
+  {
+    "id": "vault-html-browser",
+    "name": "Vault HTML Browser",
+    "author": "Alyx",
+    "description": "View local HTML files inside your vault with highlights, strikethroughs, comments, reading position sync, and image previews on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/vault-html-browser"
+  },
+  {
+    "id": "talk-to-vault",
+    "name": "Talk to Vault",
+    "author": "robertttbs",
+    "description": "Voice assistant for querying, navigating, and editing vault notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "robertttbs/talk-to-vault"
+  },
+  {
+    "id": "prompt-terminal",
+    "name": "Prompt Terminal",
+    "author": "Sebastien Lemieux",
+    "description": "Ask AI about your vault, preview edits, and draft daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "demo-kode/prompt-terminal"
+  },
+  {
+    "id": "idea-ledger",
+    "name": "Idea Ledger",
+    "author": "Lithos2004",
+    "description": "Keep every idea on one shelf with a status, a verdict, and the evidence for and against it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lithos2004/idea-ledger"
+  },
+  {
+    "id": "file-boards",
+    "name": "File Boards",
+    "author": "wapply",
+    "description": "Displays notes as cards/pins on a board for easy visualization. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wapply/obsidian-file-boards"
+  },
+  {
+    "id": "text-replacer",
+    "name": "Text Replacer",
+    "author": "wapply",
+    "description": "Replace text between specified delimiters. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wapply/obsidian-text-replacer"
+  },
+  {
+    "id": "idea-analytics",
+    "name": "Idea Analytics",
+    "author": "Lithos2004",
+    "description": "See where your attention went by day, week or month, with every project broken out and work you later shelved. Works well with Idea Ledger. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lithos2004/idea-analytics"
+  },
+  {
+    "id": "pano-design-references",
+    "name": "PANO Design References",
+    "author": "Hüseyin Gayiran",
+    "description": "Search for design references or insert a public PANO board into a note with images and source links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "huseyingayiran/pano-obsidian"
   }
 ]
