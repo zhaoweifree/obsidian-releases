@@ -27020,13 +27020,6 @@
     "repo": "whatsyourwhy/Cognitive-Glow"
   },
   {
-    "id": "codex-echoink",
-    "name": "EchoInk Agent",
-    "author": "Akin-Lvyf",
-    "description": "Chat with your notes, get cited answers from your vault, and let AI agents organize sources into a knowledge base. Keeps long-term memory you can view and edit. Works with OpenAI-compatible models usi - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "akin-lvyifang/codex-echoink"
-  },
-  {
     "id": "kai-command-center",
     "name": "KAI Command Center",
     "author": "Jason Peters",
@@ -31764,6 +31757,13 @@
     "author": "Sebastien",
     "description": "Render bullet-journal markers (events, migration, future log, emotions) in your notes in the same way you would on paper. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sebshq/better-bujo"
+  },
+  {
+    "id": "claude-companion",
+    "name": "Companion for Claude",
+    "author": "Sasan Sotoodehfar",
+    "description": "Chat with Claude inside your vault, generate gallery-grade interactive planning artifacts, and sync everything Claude produces back into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cavi-ai/companion-for-claude"
   },
   {
     "id": "markcalc",
@@ -45542,13 +45542,6 @@
     "repo": "zazencodes/obsidian-dark-pdf-export"
   },
   {
-    "id": "kakoune",
-    "name": "Kakoune",
-    "author": "Yukai",
-    "description": "Kakoune modal editing keybindings for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yukaii/codemirror-kakoune"
-  },
-  {
     "id": "linkdex",
     "name": "LinkDex",
     "author": "Kevin Bonnett",
@@ -56518,13 +56511,6 @@
     "repo": "emdcatalyst/obsidian-game-metadata"
   },
   {
-    "id": "yh-inklight",
-    "name": "yh-InkLight",
-    "author": "angelwdx",
-    "description": "Annotate Markdown, PDF, and EPUB with highlights, notes, and tags stored separately from source files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rezonegame/yh-inklight"
-  },
-  {
     "id": "canvas-bili-player",
     "name": "Canvas Bili Player",
     "author": "Nory",
@@ -59692,7 +59678,7 @@
     "id": "freeexcel",
     "name": "Free-Excel",
     "author": "KfirG",
-    "description": "Sheets experience that ain't like shit - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Google Sheets experience - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kfirgumay2005-hash/Free-Excel"
   },
   {
@@ -63208,20 +63194,6 @@
     "author": "bufan",
     "description": "Highlight and underline text, add footnote thoughts, and export excerpts with a reading sidebar and e-ink display. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bufan1024/obsidian-inkstone-annotations"
-  },
-  {
-    "id": "bases-manual-order",
-    "name": "Bases Manual Order",
-    "author": "Michael",
-    "description": "Drag rows into a lasting order stored in a numeric note property. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-manual-order"
-  },
-  {
-    "id": "bases-multi-edit",
-    "name": "Bases Multi-Row Edit",
-    "author": "Michael",
-    "description": "Bulk edit properties of selected rows in a Bases table. Set, append or remove a property in multiple notes in one batch, with a preview and undo. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-multi-edit"
   },
   {
     "id": "word-count-property",
@@ -72359,6 +72331,13 @@
     "repo": "gvschroder/obsidian-whatsapp-desktop-notes"
   },
   {
+    "id": "native-file-drag",
+    "name": "Native File Drag",
+    "author": "crisxuan",
+    "description": "Drag Markdown notes and attachments out of the file explorer on macOS and Windows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "crisxuan/native-file-drag"
+  },
+  {
     "id": "callout-edit-button-only",
     "name": "Callout Edit Button Only",
     "author": "ancient77",
@@ -77042,6 +77021,13 @@
     "repo": "astudymachine/obsidian-html-frame"
   },
   {
+    "id": "daily-letters",
+    "name": "Daily Letters",
+    "author": "gockroft",
+    "description": "Set up and track a daily writing goal. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gcockroft/daily-letters"
+  },
+  {
     "id": "tab-hover-preview",
     "name": "Tab Hover Preview",
     "author": "pramodexe",
@@ -78895,13 +78881,6 @@
     "author": "David Gorodenko",
     "description": "Expandable Harada grid with linked habit notes, daily completion tracking, and streak summaries. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ze-zeone/obsidian-harada-grid"
-  },
-  {
-    "id": "sketchnote",
-    "name": "Sketchnote",
-    "author": "Holweck",
-    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bigorneau15652/sketchnote-obsidian"
   },
   {
     "id": "shortcut-bar",
@@ -80920,6 +80899,13 @@
     "repo": "asstrole/obsidian-taxonomy-notetaker"
   },
   {
+    "id": "hdldiagram",
+    "name": "HDLDiagram",
+    "author": "wichayen",
+    "description": "Render VHDL-inspired engineering block diagrams (system, circuit, FPGA) from hdldiagram code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wichayen/HDLDiagram"
+  },
+  {
     "id": "kompteur",
     "name": "Kompteur",
     "author": "yghore",
@@ -82407,7 +82393,7 @@
     "id": "airlock",
     "name": "Airlock",
     "author": "hugoh",
-    "description": "Hold community plugin updates until they are old enough, verify their build attestations, and review the changes before installing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Obsidian plugin: hold community plugin and theme updates until they are old enough, verify their build attestations, and review the changes before installing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hugoh/obsidian-airlock"
   },
   {
@@ -82733,11 +82719,11 @@
     "repo": "huseyingayiran/pano-obsidian"
   },
   {
-    "id": "home-library",
-    "name": "Home Library",
-    "author": "robsreads",
-    "description": "Track books you own, read, want to read, and are reading. Search by title, author or ISBN and browse them on shelves as covers or spines. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rob-simp/Home-Librarian"
+    "id": "ai-cost-prompt-ledger",
+    "name": "AI Cost and Prompt Ledger",
+    "author": "Huy Dev",
+    "description": "Track LLM token usage, prompt-caching savings, and monthly AI spend directly inside Markdown notes and code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alexgootvn4-0605/obsidian-ai-cost-prompt-ledger"
   },
   {
     "id": "neural-brain-graph",
@@ -82843,5 +82829,82 @@
     "author": "Axel Figge-Wolberg",
     "description": "Reset all checkboxes in the current note, or only in the selected text, with one command. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "axl2026196/reset-checkboxes"
+  },
+  {
+    "id": "stagecharts",
+    "name": "Stagecharts",
+    "author": "strannii-ya",
+    "description": "Write chord charts in Markdown, build setlists and use stage mode for easy reading. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "strannii-ya/stagecharts"
+  },
+  {
+    "id": "event-horizon-screensaver",
+    "name": "Event Horizon Screensaver",
+    "author": "KomeijiReimu",
+    "description": "Watch a black hole bend your notes or drift across a star field. Start the screensaver on idle or with a hotkey, in a window or across multiple displays. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "komeijireimu/obsidian-event-horizon"
+  },
+  {
+    "id": "note-graph-replay",
+    "name": "Note Graph Replay",
+    "author": "amos420",
+    "description": "Search your notes on a graph, replay a topic over time, and follow links back to the source. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "amos420/obsidian-note-graph-replay"
+  },
+  {
+    "id": "picgo",
+    "name": "PicGo",
+    "author": "PicGo",
+    "description": "Automatically upload images with PicGo Cloud, PicGo app, or PicGo-Core, and publish notes to PicGo Pages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "picgo/obsidian-plugin-picgo"
+  },
+  {
+    "id": "vault-flag",
+    "name": "Vault Flag",
+    "author": "Felix Reiners",
+    "description": "Give each vault a name, an emoji and a color, shown in a bar across the top of every window, so you can tell open vaults apart at a glance. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "felix-reiners/obsidian-vault-flag"
+  },
+  {
+    "id": "paper-and-ink",
+    "name": "Paper and Ink",
+    "author": "mancopp",
+    "description": "Make selected notes look handwritten on real paper, in any color scheme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mancopp/paper-and-ink"
+  },
+  {
+    "id": "base-shortcuts",
+    "name": "Base Shortcuts",
+    "author": "Alex Totolici",
+    "description": "Keyboard commands for Bases: new note, search (Enter jumps to the cells), focus the cells, next/previous view and a view picker. Works in base files and in bases embedded in notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "toto1384/obsidian-base-shortcuts"
+  },
+  {
+    "id": "git-asset",
+    "name": "GitAsset",
+    "author": "argsno",
+    "description": "Keep your vault lightweight: auto upload pasted screenshots, images, PDFs & MP3s to a public or private GitHub repo and replace them with fast hosted links. Encrypted token storage, desktop & mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "argsno/GitAsset"
+  },
+  {
+    "id": "plain-calendar",
+    "name": "Plain Calendar",
+    "author": "Luke Wilson",
+    "description": "Browse daily notes and other notes by date in year, month, week and day views, with a calendar layout for Bases. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lukewilson2002/plain-calendar"
+  },
+  {
+    "id": "anyview",
+    "name": "AnyView",
+    "author": "Drake_chao",
+    "description": "Open and edit text, code, CSV and HTML files, and preview DOCX, XLSX and PPTX files read-only inside the app. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "itsdalk-lane/AnyView"
+  },
+  {
+    "id": "task-push-dingtalk",
+    "name": "Task Push (DingTalk)",
+    "author": "ccstar",
+    "description": "定时汇总任务并按负责人推送到钉钉，支持群机器人与企业内部应用私聊。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dhstone1/obsidian-task-push"
   }
 ]

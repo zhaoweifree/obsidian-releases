@@ -7785,10 +7785,31 @@
     "modes": ["dark"]
   },
   {
+    "name": "Vortex Void",
+    "author": "User33",
+    "repo": "usser33/Vortex-Void",
+    "screenshot": "Screenshots/VORT.png",
+    "modes": ["dark"]
+  },
+  {
     "name": "Hacker Blue",
     "author": "Saim Ehsan",
     "repo": "saimehsan/hacker-blue-obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "eva",
+    "author": "GhostBlade",
+    "repo": "ghostblade141/eva",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Belle Ink",
+    "author": "Willow belle",
+    "repo": "uvmplus/belle-ink",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
