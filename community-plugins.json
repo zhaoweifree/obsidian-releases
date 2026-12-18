@@ -16390,7 +16390,7 @@
     "id": "radial-timeline",
     "name": "Radial timeline",
     "author": "Eric R Taylor",
-    "description": "Visualize longform writing projects as an interactive radial timeline that displays scenes organized by act, subplot, and narrative or chronological order for a complete view of the project.",
+    "description": "Write your longform writing projects with a unque and informative radial timeline organized by act, subplot, and narrative or chronological order for a complete view of the project.",
     "repo": "ericrhystaylor/Radial-Timeline"
   },
   {
@@ -18947,6 +18947,13 @@
     "author": "rancelee233",
     "description": "免费一键将 Obsidian 笔记发布到微信公众号 Publish WeChat Official Account articles with formatting, image upload, and draft push. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rancelee233/wechat-publisher"
+  },
+  {
+    "id": "advanced-multi-column",
+    "name": "Advanced Multi Column",
+    "author": "amatya-aditya",
+    "description": "Allows to create interactive multi-columns. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "amatya-aditya/advanced-multi-column"
   },
   {
     "id": "smartscribe",
@@ -27018,6 +27025,13 @@
     "author": "Justin Shank",
     "description": "Note activity heatmap in a sidebar. Navigate your vault by visual glow instead of hunting filenames. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "whatsyourwhy/Cognitive-Glow"
+  },
+  {
+    "id": "codex-echoink",
+    "name": "EchoInk Agent",
+    "author": "Akin-Lvyf",
+    "description": "Chat with your notes, get cited answers from your vault, and let AI agents organize sources into a knowledge base. Keeps long-term memory you can view and edit. Works with OpenAI-compatible models usi - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "akin-lvyifang/codex-echoink"
   },
   {
     "id": "kai-command-center",
@@ -36566,6 +36580,13 @@
     "author": "Aiken Lin",
     "description": "Keep note filenames aligned with the first H1 — automatically and safely. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aiken884/obsidian-h1aligner"
+  },
+  {
+    "id": "obsyncian",
+    "name": "Syncian",
+    "author": "Almas Abulkhairov",
+    "description": "Sync and back up your vault across devices with end-to-end encryption. Requires a paid Obsyncian plan. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aabulkhairov/obsyncian"
   },
   {
     "id": "folder-limit",
@@ -78855,13 +78876,6 @@
     "repo": "ebawak-fekede/obsidian-list-nested-tables"
   },
   {
-    "id": "songfolio",
-    "name": "Songfolio",
-    "author": "Pedro",
-    "description": "Render guitar songs with chords, lyrics, strumming patterns and tablature from one code block. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nastase/songfolio"
-  },
-  {
     "id": "ima-notes-sync",
     "name": "IMA Notes Sync",
     "author": "xueron",
@@ -82637,7 +82651,7 @@
   {
     "id": "atlasweave",
     "name": "AtlasWeave",
-    "author": "theprasanjitsahoo",
+    "author": "Prasanjit Sahoo",
     "description": "Create and edit Mermaid boards visually in Obsidian, with connected ideas, frames, rich text, and links to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "astreos108/atlas-weave"
   },
@@ -82675,13 +82689,6 @@
     "author": "robertttbs",
     "description": "Voice assistant for querying, navigating, and editing vault notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "robertttbs/talk-to-vault"
-  },
-  {
-    "id": "prompt-terminal",
-    "name": "Prompt Terminal",
-    "author": "Sebastien Lemieux",
-    "description": "Ask AI about your vault, preview edits, and draft daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "demo-kode/prompt-terminal"
   },
   {
     "id": "idea-ledger",
@@ -82906,5 +82913,26 @@
     "author": "ccstar",
     "description": "定时汇总任务并按负责人推送到钉钉，支持群机器人与企业内部应用私聊。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dhstone1/obsidian-task-push"
+  },
+  {
+    "id": "plumage",
+    "name": "Plumage",
+    "author": "Robert Taylor",
+    "description": "Give each vault its own colour, so you can tell your windows apart even when they share a theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rztaylor/Plumage"
+  },
+  {
+    "id": "dark-pdf-reader",
+    "name": "Dark PDF Reader",
+    "author": "gurx",
+    "description": "Dark mode for PDFs with automatic scan detection, per-page cache, preloading, and settings. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gurx0/dark-pdf-reader"
+  },
+  {
+    "id": "recall-vault-daily-review",
+    "name": "Recall Vault Daily Review",
+    "author": "DeskWorks AI",
+    "description": "Turn the highlights in your notes into short daily spaced-repetition review cards, with a link back to the source note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "qordjr2037-ctrl/recall-vault-daily-review"
   }
 ]
