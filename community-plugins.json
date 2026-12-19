@@ -34974,7 +34974,7 @@
   {
     "id": "inkswell",
     "name": "Inkswell",
-    "author": "Dan King",
+    "author": "Dan K",
     "description": "Write novels, series, web serials, and fanfiction. Outline plots, keep a story bible, track writing goals, and compile chapters to post or publish. No AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leethobbit/obsidian-inkswell-plugin"
   },
@@ -38831,7 +38831,7 @@
   {
     "id": "strong-start",
     "name": "Strong Start",
-    "author": "Dan King",
+    "author": "Dan K",
     "description": "Create, manage, and run TTRPG campaigns with Sly Flourish's eight steps of lazy RPG prep. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leethobbit/obsidian-strong-start-plugin"
   },
@@ -47759,13 +47759,6 @@
     "author": "Kiran Gadhave",
     "description": "Run marimo notebooks as live, reactive Python cells inside your notes. Python runs in-browser via Pyodide. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kirangadhave/obsidian-marimo-notes"
-  },
-  {
-    "id": "latex-studio",
-    "name": "LaTeX Studio",
-    "author": "BrookZeng",
-    "description": "Edit complete LaTeX projects, compile them locally, inspect diagnostics, and preview PDFs. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "brookzeng2023/obsidian-latex-studio"
   },
   {
     "id": "chess-repertoire",
@@ -59535,13 +59528,6 @@
     "repo": "thomaszdxsn/obsidian-beancount"
   },
   {
-    "id": "search-operators",
-    "name": "Search Operators",
-    "author": "Michael",
-    "description": "Search notes by created and modified date, links to and from a note, tag and path, in a search modal with a preview line for each result. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/search-operators"
-  },
-  {
     "id": "iris-companion",
     "name": "Iris Companion",
     "author": "Markos Narinian",
@@ -60158,13 +60144,6 @@
     "repo": "hellokunzai/obsidian-epub-viewer"
   },
   {
-    "id": "enterprise-issue-cards",
-    "name": "Enterprise Issue Cards",
-    "author": "Michael",
-    "description": "Show private GitHub ticket details in local notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/enterprise-issue-cards"
-  },
-  {
     "id": "fixation-reader",
     "name": "Fixation Reader",
     "author": "Michael",
@@ -60548,13 +60527,6 @@
     "author": "ervinismu",
     "description": "Present a note as full-screen slides, split on ---, with colours, images and layouts per slide, a settings panel with colour themes, a live preview in the browser, and export to a landscape PDF. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ervinismu/yaas"
-  },
-  {
-    "id": "rednotebook-backup-import",
-    "name": "RedNotebook Backup Import",
-    "author": "Michael",
-    "description": "Convert local RedNotebook backups into dated notes with text and category entries. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/rednotebook-backup-import"
   },
   {
     "id": "brain-view-pro",
@@ -69095,13 +69067,6 @@
     "author": "Artemiadze",
     "description": "Local-first AI chat and semantic search over your Vault. No cloud APIs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "artemiadze/prometheus"
-  },
-  {
-    "id": "better-local-graph",
-    "name": "Better Local Graph",
-    "author": "Pablo Zambrano",
-    "description": "Turn the local graph into live project context: sew parent-child notes with the sewing property, bookmark nodes, cross-reference tags, and expose your graph to AI agents through the built-in MCP server. Lucide icons, arrows, age colors, EN/ES. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kapela2017/Better-Local-Graph"
   },
   {
     "id": "pdf-preview-print",
@@ -79593,7 +79558,7 @@
     "id": "omd-home",
     "name": "OMD Home",
     "author": "Jacquelin Ruan",
-    "description": "Open a local-first dashboard, calendar, Inbox, and omnibox for OMD. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Capture webpages and files as Markdown, then review the saved notes in one Inbox. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "omd-local/obsidian-omd-home"
   },
   {
@@ -82691,18 +82656,18 @@
     "repo": "robertttbs/talk-to-vault"
   },
   {
+    "id": "prompt-terminal",
+    "name": "Prompt Terminal",
+    "author": "Sebastien Lemieux",
+    "description": "Ask AI about your vault, preview edits, and draft daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "demo-kode/prompt-terminal"
+  },
+  {
     "id": "idea-ledger",
     "name": "Idea Ledger",
     "author": "Lithos2004",
     "description": "Keep every idea on one shelf with a status, a verdict, and the evidence for and against it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lithos2004/idea-ledger"
-  },
-  {
-    "id": "file-boards",
-    "name": "File Boards",
-    "author": "wapply",
-    "description": "Displays notes as cards/pins on a board for easy visualization. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wapply/obsidian-file-boards"
   },
   {
     "id": "text-replacer",
@@ -82724,6 +82689,13 @@
     "author": "Hüseyin Gayiran",
     "description": "Search for design references or insert a public PANO board into a note with images and source links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "huseyingayiran/pano-obsidian"
+  },
+  {
+    "id": "home-library",
+    "name": "Home Library",
+    "author": "robsreads",
+    "description": "Track books you own, read, want to read, and are reading. Search by title, author or ISBN and browse them on shelves as covers or spines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rob-simp/Home-Librarian"
   },
   {
     "id": "ai-cost-prompt-ledger",
@@ -82934,5 +82906,54 @@
     "author": "DeskWorks AI",
     "description": "Turn the highlights in your notes into short daily spaced-repetition review cards, with a link back to the source note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "qordjr2037-ctrl/recall-vault-daily-review"
+  },
+  {
+    "id": "note-scratchpad",
+    "name": "Note Scratchpad",
+    "author": "Jeff Miller",
+    "description": "Keep a separate scratchpad for every note: quick text and a freehand drawing in the sidebar that follow the note you have open. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gamesinplay/obsidian-note-scratchpad"
+  },
+  {
+    "id": "caligula",
+    "name": "Caligula",
+    "author": "abismalmx",
+    "description": "Turn Markdown quote blocks into styled cards inside your notes. Choose a preset, add attribution, and preview the result while you write. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abismalmx/Caligula"
+  },
+  {
+    "id": "copy-markdown-url",
+    "name": "Copy Markdown URL",
+    "author": "Piotr Swiecicki",
+    "description": "Copy Markdown or rich HTTPS links to notes, headings and named blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "swiety/obsidian-copy-markdown-url-plugin"
+  },
+  {
+    "id": "qa-learner",
+    "name": "QA Learner",
+    "author": "Александр",
+    "description": "Spaced repetition flashcards plugin for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "korolev-alexander/obsidian-qa-learner-release"
+  },
+  {
+    "id": "smartlib",
+    "name": "SmartLib",
+    "author": "logiforce",
+    "description": "Keep a beautiful book library: cards and shelves, reading stats, book notes for quotes and ideas, online cover search and graph links by category. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "logiforce/smartlib"
+  },
+  {
+    "id": "opentube",
+    "name": "OpenTube",
+    "author": "LanternSquid",
+    "description": "Follow YouTube channels, organize a local watch queue, and take timestamped video notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "exploitedblackduck/obsidian-opentube"
+  },
+  {
+    "id": "ctos-map",
+    "name": "CTOS Map",
+    "author": "presh-cyber",
+    "description": "Explore your vault as a glowing city network map with diamond or icon nodes, search, guided tours, holographic backgrounds and live stats. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "presh-cyber/obsidian-ctos-map"
   }
 ]
