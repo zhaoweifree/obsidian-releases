@@ -7980,13 +7980,6 @@
     "repo": "aleksey-rowan/obsidian-vim-yank-highlight"
   },
   {
-    "id": "tickticksync",
-    "name": "TickTickSync",
-    "author": "thesamim",
-    "description": "Sync TickTick tasks.",
-    "repo": "thesamim/TickTickSync"
-  },
-  {
     "id": "slash-commander",
     "name": "Slash Commander",
     "author": "alephpiece",
@@ -13513,7 +13506,7 @@
     "id": "enhanced-canvas",
     "name": "Enhanced Canvas",
     "author": "robertttbs",
-    "description": "Syncs Canvas node connections with properties in note, automating document relationship management.",
+    "description": "Syncs Canvas cards and edges into note properties. Adds find in Canvas, text search in images and PDFs, card splitting by headings, adding notes by tag, and auto-resizing cards.",
     "repo": "robertttbs/obsidian-enhanced-canvas"
   },
   {
@@ -56042,13 +56035,6 @@
     "repo": "milad-s5/obsidian-smart-rtl"
   },
   {
-    "id": "yuque-sorting",
-    "name": "yuque-sorting",
-    "author": "CyrusGPF",
-    "description": "Use stable guid identities and a per-folder order list to reproduce Yuque-style document ordering. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cyrusgpf/yuque-sorting"
-  },
-  {
     "id": "writing-better",
     "name": "Writing Better",
     "author": "suffername",
@@ -60543,13 +60529,6 @@
     "repo": "clivoa/spl-syntax"
   },
   {
-    "id": "shared-tex-preamble",
-    "name": "Shared TeX Preamble",
-    "author": "Michael",
-    "description": "Load a LaTeX preamble from one vault file and use its TeX commands and macros in MathJax math notes. It uses only the public API, so it can load on phones and tablets. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/shared-tex-preamble"
-  },
-  {
     "id": "daylio-backup-import",
     "name": "Daylio Backup Import",
     "author": "Michael",
@@ -60996,13 +60975,6 @@
     "author": "Kamil Graczyk",
     "description": "Turn URLs into responsive, Material-inspired card grids in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "g-kamil/pretty-url"
-  },
-  {
-    "id": "pocket-letter-chords",
-    "name": "Pocket Letter Chords",
-    "author": "Michael",
-    "description": "Insert saved text with simultaneous letter keys on a physical keyboard. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/pocket-letter-chords"
   },
   {
     "id": "logwell",
@@ -75272,7 +75244,7 @@
   },
   {
     "id": "dnd-sheet",
-    "name": "DnD Character Sheet",
+    "name": "DnD Database",
     "author": "viktor",
     "description": "Editable DnD 5e character sheets with automatic ability modifiers and dice rolls. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "viktorhugoss197/Plugin-DnD"
@@ -75787,13 +75759,6 @@
     "author": "nik",
     "description": "Sync your MDBList watchlist, lists, watched history and ratings into notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nikonhub/obsidian-mdblist-plugin"
-  },
-  {
-    "id": "sierrastudio-html-editor",
-    "name": "HTMLeditor+",
-    "author": "murasaki_aki",
-    "description": "Open, preview, and visually edit HTML documents, tables, and charts in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "poopoo5194379/HTMLeditor-plus"
   },
   {
     "id": "vault-relay-mix",
@@ -80528,13 +80493,6 @@
     "repo": "lemon695/obsidian-hardware-deck-bridge"
   },
   {
-    "id": "daily-workbench",
-    "name": "Daily Workbench",
-    "author": "beaufang",
-    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "beaufang/daily-workbench"
-  },
-  {
     "id": "agenda-link",
     "name": "Agenda Link",
     "author": "Thomas ",
@@ -81648,13 +81606,6 @@
     "repo": "budmonde/obsidian-category-task-capture"
   },
   {
-    "id": "portable-markdown",
-    "name": "Portable Markdown",
-    "author": "Patrick Boake",
-    "description": "Author, preview, and round-trip Portable Markdown (.pmd) containers across desktop and mobile with lossless section preservation. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "netscr1be/PMD-Tools"
-  },
-  {
     "id": "checkmate-checklists",
     "name": "CheckMate Checklists",
     "author": "davide-lpn",
@@ -82607,6 +82558,13 @@
     "repo": "rockdork/jot-memos"
   },
   {
+    "id": "vault-terminal-for-ai",
+    "name": "Vault Terminal",
+    "author": "KS Kang",
+    "description": "Embedded terminal for using AI CLIs in your vault, with clickable wikilinks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kkskcs/obsidian-vault-terminal"
+  },
+  {
     "id": "mcp-bridge",
     "name": "MCP Bridge",
     "author": "William Hardesty",
@@ -82817,6 +82775,13 @@
     "repo": "strannii-ya/stagecharts"
   },
   {
+    "id": "typing-toolbar",
+    "name": "Typing Toolbar",
+    "author": "yujia",
+    "description": "Floating desktop toolbar and mobile commands: clear formatting, clean spaces, merge lines, visual two-column and foldable callout blocks, wikilink footnote annotations, and custom commands. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rainajia716/obsidian-typing-toolbar"
+  },
+  {
     "id": "event-horizon-screensaver",
     "name": "Event Horizon Screensaver",
     "author": "KomeijiReimu",
@@ -82887,6 +82852,13 @@
     "repo": "dhstone1/obsidian-task-push"
   },
   {
+    "id": "all-files",
+    "name": "All Files",
+    "author": "Adam Tweedie",
+    "description": "Show every file type in the file explorer, and view or edit any file as text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nipsey-cosmo/obsidian-all-files"
+  },
+  {
     "id": "plumage",
     "name": "Plumage",
     "author": "Robert Taylor",
@@ -82955,5 +82927,89 @@
     "author": "presh-cyber",
     "description": "Explore your vault as a glowing city network map with diamond or icon nodes, search, guided tours, holographic backgrounds and live stats. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "presh-cyber/obsidian-ctos-map"
+  },
+  {
+    "id": "video-side-notes",
+    "name": "Video Side Notes",
+    "author": "leeruolin",
+    "description": "在 Obsidian 侧栏一边看网页视频、一边做笔记：左右摆放、时间戳、截图、收藏；学习计时和日报/周报/月报（多P学习内容，Pro）；Pro 解锁全部 AI：DeepSeek/OpenAI、AI课件、撤销整理、行内来源、自定义提示词、AI对话、长期记忆、笔记工具； - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leeruolin/video-notes-obsidian"
+  },
+  {
+    "id": "designnotate",
+    "name": "Designnotate",
+    "author": "ppicos",
+    "description": "Formularios y dependencias de decisiones de diseño en Markdown, compatibles con una IA externa. Requiere Dataview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pablopicose/DesignNotate"
+  },
+  {
+    "id": "code-block-checker",
+    "name": "Code Block Checker",
+    "author": "Atlas Creative",
+    "description": "Find code blocks that never close and turn the rest of a note into code, blocks that run into the next one and misspelled languages, and fix them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-code-block-checker"
+  },
+  {
+    "id": "docflow-toolbar",
+    "name": "DocFlow Toolbar",
+    "author": "党猛",
+    "description": "Add a lightweight editing toolbar with Markdown formatting, optional font sizes, text colors, highlights, a floating selection toolbar, and a format painter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "damer666/docflow-toolbar"
+  },
+  {
+    "id": "shufang",
+    "name": "Shufang",
+    "author": "yuyaoshen",
+    "description": "Reading and movie library: local EPUB shelf and reader with highlights, plus a cover-wall movie/TV library with ratings, reviews, filters, sorting and drag-to-reorder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yys806/OB-Reader"
+  },
+  {
+    "id": "video-tools",
+    "name": "Video Tools",
+    "author": "yujia",
+    "description": "Toolbar for embedded videos on desktop and mobile/iPhone: resize width with slider and presets, capture frame screenshots/snapshots with timestamps as WebP/PNG notes, reveal in Finder/Explorer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rainajia716/obsidian-video-tools"
+  },
+  {
+    "id": "open-sync",
+    "name": "Open Sync",
+    "author": "NianLee",
+    "description": "Sync notes and attachments via WebDAV or S3. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nianlee-official/open-sync"
+  },
+  {
+    "id": "transcriptfetch",
+    "name": "TranscriptFetch",
+    "author": "TranscriptFetch",
+    "description": "Insert transcripts of YouTube, TikTok and Instagram videos into your notes, with timestamps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "transcriptfetch/obsidian-transcriptfetch"
+  },
+  {
+    "id": "anvil-landmarks",
+    "name": "Anvil-Landmarks",
+    "author": "Aventhar",
+    "description": "Turn any picture into a scene you can explore: zoom, pan, layers, measuring, and landmarks that link to notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aventhar/anvil-landmarks"
+  },
+  {
+    "id": "rogenie",
+    "name": "RoGenie",
+    "author": "disinvoke",
+    "description": "Lets RoGenie, the AI agent for Roblox Studio, search and read your notes while it builds your game. A change it suggests waits for you to accept it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "disinvoke/obsidian-rogenie"
+  },
+  {
+    "id": "copilot-voice",
+    "name": "Copilot Voice",
+    "author": "小唐",
+    "description": "Read Copilot chat replies aloud with ElevenLabs or Edge neural voices, and talk back: dictate with local Whisper or Scribe, auto-send, and enjoy hands-free call mode with streaming speech and barge-in. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-copilot-voice"
+  },
+  {
+    "id": "review-card",
+    "name": "ReviewCard",
+    "author": "Zzl",
+    "description": "Spaced repetition and forgetting-curve review planner for Obsidian notes: flexible intervals, active recall, due reminders, and streaks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hsisyphus/Review-Card"
   }
 ]
