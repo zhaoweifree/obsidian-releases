@@ -8204,6 +8204,13 @@
     "repo": "vburzynski/obsidian-task-status"
   },
   {
+    "id": "docxer",
+    "name": "Docxer",
+    "author": "mika-dev",
+    "description": "Import Word files easily. Adds a preview mode for .docx files and the ability to convert them to markdown (.md) files.",
+    "repo": "developer-mike/obsidian-docxer"
+  },
+  {
     "id": "copy-without-links",
     "name": "Strip Internal Links",
     "author": "Adi Ron",
@@ -58380,13 +58387,6 @@
     "repo": "markaschmidt/Rhen-Vault"
   },
   {
-    "id": "rev-view",
-    "name": "Rev-view",
-    "author": "RethinkWu",
-    "description": "Nested kanban view for Bases. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rethinkwu/Rev-view"
-  },
-  {
     "id": "betternotebooks",
     "name": "BetterNoteBooks",
     "author": "Maik Schultheiß",
@@ -62779,7 +62779,7 @@
     "id": "dualtran-translate",
     "name": "DualTran",
     "author": "Seigwen Lee",
-    "description": "Bilingual note translation with a reading view, glossary, folder batch, safe copies and BYOK. Google is free by default. No account, no telemetry. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Bilingual note translation with reading view, copy buttons, table/callout support, glossary, batch, safe copies and BYOK. Google free by default. No account, no telemetry. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "seigwen/dualtran-obsidian"
   },
   {
@@ -65910,13 +65910,6 @@
     "author": "yidachen-14",
     "description": "An infinite whiteboard that opens your native .canvas files, with rich text cards, mind maps, image arranging and full export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yidachen-14/director-canvas"
-  },
-  {
-    "id": "joplin-import",
-    "name": "Joplin Export Import",
-    "author": "Michael",
-    "description": "Import Joplin archives as linked Markdown notes with tags, dates, and local attachments. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/joplin-import"
   },
   {
     "id": "structured-context",
@@ -69788,13 +69781,6 @@
     "author": "AJ",
     "description": "Write flashcards in your notes and review them in Anki. Incremental sync over AnkiConnect, card templates as commands, maths that never breaks, and nothing ever deleted. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arangutambo/obsidian-anki-desk"
-  },
-  {
-    "id": "kordoc-transform",
-    "name": "KorDoc Transform",
-    "author": "everydaymind",
-    "description": "Convert Korean HWP, HWPX and HWPML documents, PDF, Excel, Word and PowerPoint files to Markdown, preview and edit HWPX, and export Markdown to HWPX offline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "everydaymind/obsidian-kordoc-transform"
   },
   {
     "id": "vault-screen-lock",
@@ -75761,6 +75747,13 @@
     "repo": "nikonhub/obsidian-mdblist-plugin"
   },
   {
+    "id": "sierrastudio-html-editor",
+    "name": "HTMLeditor+",
+    "author": "murasaki_aki",
+    "description": "Open, preview, and visually edit HTML documents, tables, and charts in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "poopoo5194379/HTMLeditor-plus"
+  },
+  {
     "id": "vault-relay-mix",
     "name": "Vault Relay Mix",
     "author": "8855080@163.com",
@@ -78827,6 +78820,13 @@
     "repo": "ze-zeone/obsidian-harada-grid"
   },
   {
+    "id": "sketchnote",
+    "name": "Sketchnote",
+    "author": "Holweck",
+    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bigorneau15652/sketchnote-obsidian"
+  },
+  {
     "id": "shortcut-bar",
     "name": "Shortcut Bar",
     "author": "Obsidian TTRPG Community",
@@ -80493,6 +80493,13 @@
     "repo": "lemon695/obsidian-hardware-deck-bridge"
   },
   {
+    "id": "daily-workbench",
+    "name": "Daily Workbench",
+    "author": "beaufang",
+    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "beaufang/daily-workbench"
+  },
+  {
     "id": "agenda-link",
     "name": "Agenda Link",
     "author": "Thomas ",
@@ -81900,6 +81907,13 @@
     "repo": "niche-knack-apps/obsidian-notifier"
   },
   {
+    "id": "md-study-engine",
+    "name": "Mockdown Exams",
+    "author": "kviktor",
+    "description": "Turn lecture notes into timed mock exams. Get feedback from your AI agent, practice weak topics and send missed questions to Anki with AnkiConnect. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kenanwienberg/obsidian-md-study-engine"
+  },
+  {
     "id": "lean-canvas",
     "name": "Lean Canvas",
     "author": "koooyooo",
@@ -82173,13 +82187,6 @@
     "repo": "thehaseebshah/diwan-sync"
   },
   {
-    "id": "mind-outline",
-    "name": "Mind Outline",
-    "author": "rockdorky",
-    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rockdork/mind-outline"
-  },
-  {
     "id": "dbml-layout",
     "name": "DBML Layout",
     "author": "franz",
@@ -82393,7 +82400,7 @@
     "id": "xiaozhitiao",
     "name": "Xiaozhitiao - Note to Image",
     "author": "Yuanfou (元否)",
-    "description": "Copy selected text as an image or export Markdown notes as a long PNG or JPG. Create paginated cards for Xiaohongshu with five styles, local images, highlights, and tables. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export Markdown notes as a bookmarked PDF, a long PNG or JPG, or paginated cards for Xiaohongshu. Copy selected text as an image or save selected passages as a PDF. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yuanfoudev/obsidian-xiaozhitiao"
   },
   {
@@ -82477,7 +82484,7 @@
     "id": "mind-map-embed",
     "name": "Mind Map Embed",
     "author": "automaton-revenue",
-    "description": "Show any note, or one section of it, as a live mind map inside another note or in a tab. Export to SVG and PNG. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Show any note, or one section of it, as a live mind map inside another note or in a tab. The mindmap is drawn from the outline: headings and lists. Export to SVG and PNG. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "automaton-revenue/mind-map-embed"
   },
   {
@@ -82740,6 +82747,13 @@
     "repo": "sjeon87/obsidian-open-pdf-external"
   },
   {
+    "id": "recipe-visualizer",
+    "name": "Recipe Visualizer",
+    "author": "Kumo HQ",
+    "description": "Render and edit interactive recipe diagrams, tables, and cooking timelines from JSON in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "walter0697/recipe-visualizer-plugin-obsidian"
+  },
+  {
     "id": "zk-mindmap",
     "name": "Zettelkasten Mindmap",
     "author": "YvonneW",
@@ -82815,6 +82829,13 @@
     "author": "mancopp",
     "description": "Make selected notes look handwritten on real paper, in any color scheme. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mancopp/paper-and-ink"
+  },
+  {
+    "id": "nearest-time",
+    "name": "Nearest Time",
+    "author": "Kevin Mulholland",
+    "description": "Insert the current time rounded to 1, 5, 10, 15, 30 or 60 minutes (nearest, down or up), with your own format, prefix and suffix. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "27escape/nearest-time-obsidian"
   },
   {
     "id": "base-shortcuts",
@@ -82936,13 +82957,6 @@
     "repo": "leeruolin/video-notes-obsidian"
   },
   {
-    "id": "designnotate",
-    "name": "Designnotate",
-    "author": "ppicos",
-    "description": "Formularios y dependencias de decisiones de diseño en Markdown, compatibles con una IA externa. Requiere Dataview. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "pablopicose/DesignNotate"
-  },
-  {
     "id": "code-block-checker",
     "name": "Code Block Checker",
     "author": "Atlas Creative",
@@ -82985,6 +82999,13 @@
     "repo": "transcriptfetch/obsidian-transcriptfetch"
   },
   {
+    "id": "spooldown",
+    "name": "Spooldown",
+    "author": "Xcelerent Pty Ltd",
+    "description": "Record in the Spooldown app, open its notes there, and see topics and open to-dos from your voice notes in one panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xcelerent/spooldown-obsidian"
+  },
+  {
     "id": "anvil-landmarks",
     "name": "Anvil-Landmarks",
     "author": "Aventhar",
@@ -83011,5 +83032,117 @@
     "author": "Zzl",
     "description": "Spaced repetition and forgetting-curve review planner for Obsidian notes: flexible intervals, active recall, due reminders, and streaks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hsisyphus/Review-Card"
+  },
+  {
+    "id": "post-bases",
+    "name": "Post Bases",
+    "author": "temp176",
+    "description": "Browse notes as social media posts in Bases, with avatars, text previews, and image galleries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "temp176/obsidian-post-bases"
+  },
+  {
+    "id": "youtube-to-note",
+    "name": "YouTube to Note",
+    "author": "Meeran E",
+    "description": "Turn YouTube videos into structured notes from their transcripts, using the AI provider you choose. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "emeeran/youtube-to-note"
+  },
+  {
+    "id": "markdown-crm",
+    "name": "Markdown CRM",
+    "author": "lasagne",
+    "description": "A CRM on plain markdown notes: YAML-configured classes, JSON data tables, timelines, maps, and automatic folder-note filing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lasagne20/obsidian-CRM"
+  },
+  {
+    "id": "zite",
+    "name": "Zite",
+    "author": "Jonathan Chen",
+    "description": "Zotero citations you can copy into Google Docs or Word - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jowch/Zite"
+  },
+  {
+    "id": "my-pretty-links",
+    "name": "My Pretty Links",
+    "author": "sa1fer",
+    "description": "Turn pasted links into preview cards with a cover image, title, description and site icon. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sa1f3r/my-pretty-links"
+  },
+  {
+    "id": "math-callout-sections",
+    "name": "Math Callout Sections",
+    "author": "Alexander Chernyshov",
+    "description": "Split a callout into colored sections by [!type] markers inside the quote, with automatic titles and side-by-side figure blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "checkbg/obsidian-math-callout-sections"
+  },
+  {
+    "id": "video-to-knowledge-companion",
+    "name": "Video2Knowledge Companion",
+    "author": "HAC Eternal",
+    "description": "Capture YouTube transcripts and use a local Video2Knowledge service for transcription and summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eternal-hac/video2knowledge-companion"
+  },
+  {
+    "id": "sidebar-name-peek",
+    "name": "Sidebar Name Peek",
+    "author": "glow",
+    "description": "Expand truncated file, folder, and Folder Git names in place on hover while preserving native clicks, drag, and layout. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-sidebar-name-peek"
+  },
+  {
+    "id": "block-to-base",
+    "name": "Block to Base",
+    "author": "glow",
+    "description": "Add editor blocks to Bases databases from the context menu, with block embeds, folding, note extraction, and optional Dragger actions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-block-to-base"
+  },
+  {
+    "id": "neo-fusion",
+    "name": "Neo Fusion",
+    "author": "glow",
+    "description": "Show compact property summaries in short panes, add keyboard grid navigation to the core slash menu, and move the vault switcher and settings to the left ribbon. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-neo-fusion"
+  },
+  {
+    "id": "pretty-bases-groups",
+    "name": "Pretty Bases Groups",
+    "author": "glow",
+    "description": "Use Pretty Properties colors in Bases group headings and show compact dates, link labels, and group counts in Bases views. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-pretty-bases-groups"
+  },
+  {
+    "id": "hwpx-export",
+    "name": "HWPX Export",
+    "author": "Nanika Studio",
+    "description": "Export notes to real Hancom Hangul .hwpx (OWPML 1.x) files, fully offline. Free: current note export. Pro: batch folders, wikilink/syntax cleanup, frontmatter table, and font/margin presets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nanikastudio/obsidian-hwpx-export"
+  },
+  {
+    "id": "polish-notes",
+    "name": "Polish Notes",
+    "author": "Himanshu Lohaniwal",
+    "description": "Polish rough Markdown notes into structured academic notes with your local Ollama model, with a diff preview and one-step undo. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "himanshulohaniwal/polish-my-fking-notes"
+  },
+  {
+    "id": "confirm-move",
+    "name": "Confirm Move",
+    "author": "glow",
+    "description": "Ask for confirmation with full source and destination paths before moving files or folders to another folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-confirm-move"
+  },
+  {
+    "id": "linktree-folder",
+    "name": "linktree folder",
+    "author": "lxl448080113",
+    "description": "将双链笔记组织成多上级知识树 / Organize linked notes into a multi-parent tree with drag-and-drop sorting. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lxl448080113/linktree-folder"
+  },
+  {
+    "id": "ob-logic",
+    "name": "Logic Schematic",
+    "author": "fengle",
+    "description": "Map causal relationships, track task completion and simulate confidence changes across linked notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fengle992/logic-schematic"
   }
 ]
