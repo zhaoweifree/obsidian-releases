@@ -37587,7 +37587,7 @@
     "name": "Social Network Analysis",
     "author": "fiddlestix27",
     "description": "Performs comprehensive social network analysis on your graph view, including various centrality measures, directional analysis, and graph layout customization. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "fiddlestix27/Obsidian-SNA"
+    "repo": "isaacrits/Obsidian-SNA"
   },
   {
     "id": "tokenbar",
@@ -63903,13 +63903,6 @@
     "repo": "wool0312/obsidian-terminology-replacer"
   },
   {
-    "id": "tlt-timeline-things",
-    "name": "TLT - Timeline + Tasks",
-    "author": "sean-390",
-    "description": "Timeline-first task and message workbench · 以时间线为中心的任务与消息工作台 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sxinyuhoo/TLT-timeline-things"
-  },
-  {
     "id": "markdown-rss",
     "name": "Markdown RSS",
     "author": "xmmw",
@@ -76146,6 +76139,13 @@
     "repo": "daniellaah/OpenPomodoro"
   },
   {
+    "id": "gitsync-lite",
+    "name": "GitSync Lite",
+    "author": "Yusuke Okada",
+    "description": "Sync your vault with GitHub on desktop and mobile using a single access token. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yu2500k/gitsync-lite"
+  },
+  {
     "id": "bulk-web-clipper",
     "name": "Bulk Web Clipper",
     "author": "Ash",
@@ -82894,6 +82894,13 @@
     "repo": "abismalmx/Caligula"
   },
   {
+    "id": "dashboarder",
+    "name": "DashBoarder",
+    "author": "Panny the absurd",
+    "description": "A phone-style home screen for your vault: a 10x5 grid of configurable widgets for notes, files, code, search and more. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "panny-absurdit45/DashBoarder"
+  },
+  {
     "id": "copy-markdown-url",
     "name": "Copy Markdown URL",
     "author": "Piotr Swiecicki",
@@ -82906,6 +82913,13 @@
     "author": "Александр",
     "description": "Spaced repetition flashcards plugin for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "korolev-alexander/obsidian-qa-learner-release"
+  },
+  {
+    "id": "stylishfolders",
+    "name": "Stylish Folders",
+    "author": "Panny the absurd",
+    "description": "Browse your vault as a stylish, colored, collapsible folder hierarchy with custom subfolders, reusable JSON folder templates, quick note creation and one-click sync - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "panny-absurdit45/stylishfolders"
   },
   {
     "id": "smartlib",
@@ -82934,6 +82948,13 @@
     "author": "leeruolin",
     "description": "在 Obsidian 侧栏一边看网页视频、一边做笔记：左右摆放、时间戳、截图、收藏；学习计时和日报/周报/月报（多P学习内容，Pro）；Pro 解锁全部 AI：DeepSeek/OpenAI、AI课件、撤销整理、行内来源、自定义提示词、AI对话、长期记忆、笔记工具； - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leeruolin/video-notes-obsidian"
+  },
+  {
+    "id": "designnotate",
+    "name": "Designnotate",
+    "author": "ppicos",
+    "description": "Formularios y dependencias de decisiones de diseño en Markdown, compatibles con una IA externa. Requiere Dataview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pablopicose/DesignNotate"
   },
   {
     "id": "code-block-checker",
@@ -83179,5 +83200,61 @@
     "author": "artemislin",
     "description": "Turn local MetaTrader 4 records into daily trade journals with interactive chart replay on macOS. Requires a separate read-only MT4 companion. Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "artemislin/mt4-trade-journal-mac"
+  },
+  {
+    "id": "folder-vault-opener",
+    "name": "Folder Vault Opener",
+    "author": "Rishabh Chhangani",
+    "description": "Open any folder as a vault from inside the app, Windows Explorer context menu, or terminal. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rishabh-chhangani/folder-as-vault"
+  },
+  {
+    "id": "automated-dnd-character-sheet",
+    "name": "Automated DnD Character Sheet",
+    "author": "Luke",
+    "description": "Create, level and play DnD 5e characters with built-in 2014 and 2024 SRD options, dice rolls, spells, equipment and editable mechanics. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "thedmscodex/automated-dnd-character-sheet-releases"
+  },
+  {
+    "id": "peptide-journal",
+    "name": "Peptide Journal",
+    "author": "Fred Montan",
+    "description": "Track peptide inventory, log past doses and chart health readings in local Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nostem/peptide-journal"
+  },
+  {
+    "id": "local-web-viewer",
+    "name": "Local Web Viewer",
+    "author": "shanheguanjia-L",
+    "description": "Preview local HTML and XHTML files in a tab and refresh them automatically when the page or its assets change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shanheguanjia-l/local-web-viewer"
+  },
+  {
+    "id": "desheelabs-developer-toolkit-pro",
+    "name": "DesheeLabs Developer Toolkit Pro",
+    "author": "DesheeLabs",
+    "description": "Manage code snippets, build Markdown notes and checklists, format JSON, generate UUIDs and passwords, and encode or decode Base64 locally. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "desheelabs/desheelabs-developer-toolkit-pro"
+  },
+  {
+    "id": "embedded-graph-view",
+    "name": "Embedded Graph View",
+    "author": "Huesagi",
+    "description": "Embed an interactive graph view in any note. Configure it with a built-in panel; the configuration is saved in the note's code block. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "huesagi/embedded-graph-view"
+  },
+  {
+    "id": "lexz-search-spotlight",
+    "name": "Search Spotlight",
+    "author": "LexZ",
+    "description": "Highlight every search hit and selected word in a note, mark the hits on a wider scrollbar, and show them in the outline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tim-mac/ObsidianPluginLexZSearchSpotlight"
+  },
+  {
+    "id": "dnarts-theme-control",
+    "name": "Dnarts Theme Control",
+    "author": "Alyx",
+    "description": "Control the Dnarts theme from the status bar and settings: text brightness (30–100%), 6 palettes, typography presets, Hebrew font & live scale, HTML viewer & Agent Client sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/dnarts-theme-control"
   }
 ]
