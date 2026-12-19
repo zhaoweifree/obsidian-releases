@@ -18909,7 +18909,7 @@
   {
     "id": "kindle-transformation",
     "name": "Kindle Transformation",
-    "author": "tristan0929",
+    "author": "Tj",
     "description": "Elegantly transform Kindle exported HTML notes into beautifully formatted markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tristan0929/Kindle-Transformation"
   },
@@ -63161,20 +63161,6 @@
     "repo": "bufan1024/obsidian-inkstone-annotations"
   },
   {
-    "id": "word-count-property",
-    "name": "Word Count Property",
-    "author": "Michael",
-    "description": "Write word count and reading time properties to notes you choose, for sorting in Bases. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/word-count-property"
-  },
-  {
-    "id": "properties-pdf-export",
-    "name": "Properties in PDF Export",
-    "author": "Michael",
-    "description": "Print note properties, also called frontmatter, as a header in the built-in PDF export. Options set the layout, a hide list and the property order. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/properties-pdf-export"
-  },
-  {
     "id": "chrome-tab-groups",
     "name": "Chrome Tab Groups",
     "author": "马自立",
@@ -69781,6 +69767,13 @@
     "author": "AJ",
     "description": "Write flashcards in your notes and review them in Anki. Incremental sync over AnkiConnect, card templates as commands, maths that never breaks, and nothing ever deleted. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arangutambo/obsidian-anki-desk"
+  },
+  {
+    "id": "kordoc-transform",
+    "name": "KorDoc Transform",
+    "author": "everydaymind",
+    "description": "Convert Korean HWP, HWPX and HWPML documents, PDF, Excel, Word and PowerPoint files to Markdown, preview and edit HWPX, and export Markdown to HWPX offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-kordoc-transform"
   },
   {
     "id": "vault-screen-lock",
@@ -81424,13 +81417,6 @@
     "repo": "rishisidhu/typist"
   },
   {
-    "id": "fast-note-sync-rev",
-    "name": "Fast Note Sync Altered",
-    "author": "InVerse",
-    "description": "Altered fork of Fast Note Sync: real-time vault sync across server, mobile, and web, with modified one-way mirror sync; supports REST and MCP integrations. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sliverwind-ginnokaze/obsidian-fast-note-sync"
-  },
-  {
     "id": "structured-graph",
     "name": "Structured Graph",
     "author": "benaurel",
@@ -82656,13 +82642,6 @@
     "repo": "huseyingayiran/pano-obsidian"
   },
   {
-    "id": "home-library",
-    "name": "Home Library",
-    "author": "robsreads",
-    "description": "Track books you own, read, want to read, and are reading. Search by title, author or ISBN and browse them on shelves as covers or spines. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rob-simp/Home-Librarian"
-  },
-  {
     "id": "ai-cost-prompt-ledger",
     "name": "AI Cost and Prompt Ledger",
     "author": "Huy Dev",
@@ -83069,6 +83048,13 @@
     "repo": "sa1f3r/my-pretty-links"
   },
   {
+    "id": "twinstars-galaxy",
+    "name": "TwinStars Galaxy",
+    "author": "HUYIJIN",
+    "description": "Explore notes and links in a 3D galaxy, follow connections, bookmark stars, and replay the growth of your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "7yuj/obsidian-twinstars-galaxy-"
+  },
+  {
     "id": "math-callout-sections",
     "name": "Math Callout Sections",
     "author": "Alexander Chernyshov",
@@ -83139,10 +83125,59 @@
     "repo": "lxl448080113/linktree-folder"
   },
   {
-    "id": "ob-logic",
-    "name": "Logic Schematic",
-    "author": "fengle",
-    "description": "Map causal relationships, track task completion and simulate confidence changes across linked notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "fengle992/logic-schematic"
+    "id": "fieldnote-capture",
+    "name": "FieldNote",
+    "author": "cwleng",
+    "description": "现场拍记：拍照/选图并把定位链接插入笔记 · Capture photos and insert location links at the cursor - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cwleng-2026/fieldnote-capture"
+  },
+  {
+    "id": "hanxun-aloud",
+    "name": "HanXun Aloud - Edge TTS",
+    "author": "秦简汉埙",
+    "description": "Text to speech (TTS) for your notes with free Edge neural voices. Highlights each sentence as it's read, picks a voice for each sentence's language, and saves notes as MP3. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tylerdurdent/Obsidian-HanXunAloud"
+  },
+  {
+    "id": "ondaero",
+    "name": "Ondaero",
+    "author": "Ondaero",
+    "description": "Preview and sync task checkboxes in selected folders with Ondaero lists. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ondaero/obsidian-ondaero"
+  },
+  {
+    "id": "rune-canvas",
+    "name": "Rune Canvas",
+    "author": "Boninall",
+    "description": "Edit JSON Canvas and Excalidraw drawings with live Markdown, LaTeX, Mermaid, PDF pages, media, autosave, and version history. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "quorafind/rune-canvas"
+  },
+  {
+    "id": "peek-window",
+    "name": "Peek Window",
+    "author": "shali",
+    "description": "Peek at a linked note in a movable floating window, and edit it in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shali-note/peek-window"
+  },
+  {
+    "id": "pomodoro-dial",
+    "name": "Pomodoro Dial",
+    "author": "yasin azizi",
+    "description": "Pomodoro timer with a kitchen-dial interface, daily stats, session log and Persian (RTL) support. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yasinaziziclud-rgb/obsidian-pomodoro"
+  },
+  {
+    "id": "heading-delete",
+    "name": "Heading Delete",
+    "author": "Stefanos Mytilinaios",
+    "description": "Delete headings and their entire sections using commands or shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mystery1747/obsidian-heading-delete"
+  },
+  {
+    "id": "metatrader-journal-mac",
+    "name": "MT4 Trade Journal",
+    "author": "artemislin",
+    "description": "Turn local MetaTrader 4 records into daily trade journals with interactive chart replay on macOS. Requires a separate read-only MT4 companion. Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "artemislin/mt4-trade-journal-mac"
   }
 ]
