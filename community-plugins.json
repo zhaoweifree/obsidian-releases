@@ -17815,6 +17815,13 @@
     "repo": "thdngan/permanent-ink"
   },
   {
+    "id": "kobo-note-sync",
+    "name": "Kobo Note Sync",
+    "author": "kennkyou",
+    "description": "Import highlights and annotations from your Kobo e-reader into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kennkyou/obsidian-kobo-note-sync"
+  },
+  {
     "id": "graph-label-above",
     "name": "Graph Label Above",
     "author": "agilesmagile",
@@ -20072,7 +20079,7 @@
     "id": "local-llm-hub",
     "name": "Local LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with local LLMs (Ollama, LM Studio) with local embeddings RAG, file encryption, edit history, slash commands, and workflow automation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with notes and PDFs, search by meaning, and automate tasks with AI running on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-local-llm-hub"
   },
   {
@@ -21299,6 +21306,13 @@
     "author": "jirayu3141",
     "description": "Photograph handwritten pages and transcribe them into your notes using Google Gemini AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jirayu3141/handwriting-to-text"
+  },
+  {
+    "id": "folder-focus",
+    "name": "Folder Focus",
+    "author": "one-spread2",
+    "description": "Finder-like folder navigation view in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "one-spread/obsidian-folder-focus"
   },
   {
     "id": "learning-system",
@@ -25359,6 +25373,13 @@
     "author": "xwberry",
     "description": "Drag files from file explorer to other applications (local filesystem, browser uploads, email attachments, etc.) with native OS drag handles instead of application URIs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xwberry/obsidian-drag-out"
+  },
+  {
+    "id": "image-workflow",
+    "name": "Image Workflow",
+    "author": "one-spread2",
+    "description": "Click images to enlarge, zoom, copy, download. Copy markdown selections with images embedded as base64 so they paste inline into Gmail, Google Docs, and Slack. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "one-spread/image-workflow"
   },
   {
     "id": "auto-tag-puller",
@@ -30875,13 +30896,6 @@
     "author": "Olivier Rouiller",
     "description": "Open and Embed Google Drive shortcut files (.gdoc, .gsheet, etc.) in a Web View. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "oilandrust/obsidian-gdocs"
-  },
-  {
-    "id": "pimate",
-    "name": "Pimate",
-    "author": "Gorazen",
-    "description": "Pimate embeds Pi Coding Agent into Obsidian as an AI collaborator for your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gorazenxu/pimate"
   },
   {
     "id": "auto-close-oldest-tabs",
@@ -41037,7 +41051,7 @@
     "id": "llm-hub",
     "name": "LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with your notes, search your vault by meaning (RAG), and automate tasks with visual workflows. Choose from Gemini, OpenAI, Claude, OpenRouter, Grok, or local LLMs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with your notes and PDFs, search by meaning, and automate tasks with visual workflows. Choose from cloud AI models, local LLMs, or coding agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-llm-hub"
   },
   {
@@ -53042,7 +53056,7 @@
     "id": "visual-agent-map",
     "name": "Visual Agent Map",
     "author": "Kevin Tsai",
-    "description": "Explore complex questions with visual research maps and AI conversations, keeping results as editable Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn a fuzzy question into a map you can see, with AI that helps you think instead of thinking for you. Start from a question, a topic or a picture; everything stays as editable Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kevcltsai/visual-agent-map"
   },
   {
@@ -62076,20 +62090,6 @@
     "repo": "amoslives/listkeeper"
   },
   {
-    "id": "paragraph-spell-focus",
-    "name": "Paragraph Spell Focus",
-    "author": "Michael",
-    "description": "Limit native spellcheck to the paragraph under the cursor. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/paragraph-spell-focus"
-  },
-  {
-    "id": "bases-descendant-filter",
-    "name": "Bases Descendant Filter",
-    "author": "Michael",
-    "description": "Show Bases results that descend from a root through a note property. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-descendant-filter"
-  },
-  {
     "id": "table-csv-encoding",
     "name": "Table CSV Encoding",
     "author": "Michael",
@@ -68848,7 +68848,7 @@
     "id": "ai-chatbridge",
     "name": "AI ChatBridge",
     "author": "Sundowna",
-    "description": "Import & sync your AI: Proton Lumo, Claude, ChatGPT, Gemini and Hermes chats in your vault, incl. files & artifacts. In 20 languages. (Karpathy LLM Wiki/Second Brain/Project Brain) - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Import & sync your AI chats: Proton Lumo, Claude, ChatGPT, Gemini and Hermes chats in your vault, incl. files & artifacts. In 20 languages. (Karpathy LLM Wiki/Second Brain/Project Brain) - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sundowna/obsidian-ai-chatbridge"
   },
   {
@@ -70570,7 +70570,7 @@
     "id": "logic-tree",
     "name": "Logic Tree",
     "author": "Zhaj jsjs",
-    "description": "Build arguments and decisions as a tree of questions and answers. Five quick questions, your own questions for each tree, automatic layout, made for phone and desktop. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Build arguments and decisions as a tree of questions and answers. Seven quick questions, your own questions for each tree, automatic layout, made for phone and desktop. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jenishcross-max/obsidian-logic-tree"
   },
   {
@@ -77493,7 +77493,7 @@
     "id": "dolith",
     "name": "Dolith",
     "author": "novax414",
-    "description": "Markdown-native task management. Plan with lists, boards, and calendars, and connect your tasks to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Plan your day without moving deadlines. Manage tasks as Markdown notes with lists, boards and calendars. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "novax414/dolith"
   },
   {
@@ -81124,7 +81124,7 @@
   },
   {
     "id": "taxonomy-pdf-triage",
-    "name": "Taxonomy PDF Triage",
+    "name": "Taxonomy Triage",
     "author": "asstrole",
     "description": "Optional AI first pass that proposes taxonomy-colored highlights for PDFs, keeps only quotes verified verbatim against the PDF text layer, and builds colored summary callouts. Bring your own key or a local model. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "asstrole/obsidian-taxonomy-triage"
@@ -81394,6 +81394,13 @@
     "author": "Egor Urban",
     "description": "Interactive Markdown checkboxes in table cells in Live Preview and Reading view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "egor-urban/Table-Checkboxes"
+  },
+  {
+    "id": "mamekeynote",
+    "name": "MameKeyNote",
+    "author": "Nywerya",
+    "description": "Visualize, edit, and export keyboard shortcut maps with modifier layers, KLE custom layouts, and PNG output. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mamekokwai/MameKeyNote"
   },
   {
     "id": "purge",
@@ -83090,13 +83097,6 @@
     "repo": "nanikastudio/obsidian-hwpx-export"
   },
   {
-    "id": "polish-notes",
-    "name": "Polish Notes",
-    "author": "Himanshu Lohaniwal",
-    "description": "Polish rough Markdown notes into structured academic notes with your local Ollama model, with a diff preview and one-step undo. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "himanshulohaniwal/polish-my-fking-notes"
-  },
-  {
     "id": "confirm-move",
     "name": "Confirm Move",
     "author": "glow",
@@ -83209,6 +83209,13 @@
     "repo": "desheelabs/desheelabs-developer-toolkit-pro"
   },
   {
+    "id": "shared-vault-utils",
+    "name": "Shared Vault Utils",
+    "author": "Kian Paimani",
+    "description": "Route attachments of notes in folders you share into an attachment folder inside that shared folder, and move existing ones in. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kianenigma/obsidian-shared-vault-utils"
+  },
+  {
     "id": "embedded-graph-view",
     "name": "Embedded Graph View",
     "author": "Huesagi",
@@ -83270,6 +83277,13 @@
     "author": "Nanika Studio",
     "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
+  },
+  {
+    "id": "brokspace",
+    "name": "Brokspace",
+    "author": "Brokspace",
+    "description": "Search your code, decisions and notes with Brokspace from inside the vault. It runs the brok on this computer; nothing is sent anywhere else. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "brokspace/brok-obsidian"
   },
   {
     "id": "a-timeline",
@@ -83375,5 +83389,75 @@
     "author": "Pamela",
     "description": "Copy the link of the current file (in wikilink format) to the clipboard with a hotkey. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "caffa/Copy-File-Link-Hotkey"
+  },
+  {
+    "id": "neurapress-secondbrain",
+    "name": "NeuraPress SecondBrain",
+    "author": "孟晨",
+    "description": "PARA-based Second Brain for projects, areas, resources, tasks, My Day, inbox triage, archives, and weekly reviews. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tianyaxiang/obsidian-secondbrain"
+  },
+  {
+    "id": "neurapress-mneme",
+    "name": "Mneme Mistake Book",
+    "author": "孟晨",
+    "description": "Spaced-repetition mistake notebook with photo capture, error-cause tracking, exam paper printing, and mastery reports. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tianyaxiang/obsidian-mneme"
+  },
+  {
+    "id": "devella",
+    "name": "Devella",
+    "author": "Bekenweb",
+    "description": "An aesthetic notes canvas: handwriting fonts, sticky notes, washi tape, stickers and notebook pages, with an optional pen. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hadziqmtqn/devella-obsidian"
+  },
+  {
+    "id": "sketchleaf",
+    "name": "Sketchleaf",
+    "author": "frank",
+    "description": "Draw and annotate inline boards in Markdown notes, save strokes as SVG files, and edit a shared board live on two paired devices. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lfu-frank/sketchleaf"
+  },
+  {
+    "id": "media-compare",
+    "name": "Media Compare",
+    "author": "unagitechlab",
+    "description": "Compare two images or videos side by side, with a wipe, or by blinking between them. Step through videos frame by frame and add frame-numbered notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "unagitechlab/media-compare"
+  },
+  {
+    "id": "neurapress",
+    "name": "NeuraPress",
+    "author": "孟晨",
+    "description": "Export Markdown notes to styled PDFs and WeChat Official Account articles with 50+ designer templates and one-click draft publishing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tianyaxiang/obsidian-press"
+  },
+  {
+    "id": "ai-butler",
+    "name": "AI Butler",
+    "author": "ggwwqqshang",
+    "description": "Chat with your notes and canvases using your own AI provider, with sessions, hybrid search, and tool-calling read/write. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ggwwqqshang/obsidian-ai-butler"
+  },
+  {
+    "id": "todo-finder",
+    "name": "Todo Finder",
+    "author": "berenluth",
+    "description": "Browse your vault's folders, showing only notes with unchecked checkboxes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "berenluth/obsidian-todo-finder"
+  },
+  {
+    "id": "glint-publish",
+    "name": "Glint Publish",
+    "author": "Rahmat Ardiansyah",
+    "description": "Publish selected notes to a Glint site hosted on GitHub Pages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "artsbymat/glint-publish"
+  },
+  {
+    "id": "github-phone-sync",
+    "name": "Phone Sync",
+    "author": "Daniel Wu",
+    "description": "Sync your vault on mobile with a GitHub repo through the GitHub API, without git. Works alongside a git plugin on desktop. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "winaduel/obsidian-phone-sync"
   }
 ]
