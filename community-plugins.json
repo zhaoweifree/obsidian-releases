@@ -17917,7 +17917,7 @@
     "name": "Hyvmind Uploader",
     "author": "anshuman-ecc-eth",
     "description": "Upload notes to Hyvmind in two clicks - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "anshuman-ecc-eth/hm-obsidian"
+    "repo": "relatively-autonomous/hm-obsidian"
   },
   {
     "id": "inbox-sync",
@@ -25212,13 +25212,6 @@
     "author": "Jalad",
     "description": "Turn frontmatter in notes designated as contacts into visual contact cards. Browse them with a built-in sidebar panel view or surface them through a Bases view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jalad25/contact-note"
-  },
-  {
-    "id": "mp-publisher",
-    "name": "MP Publisher",
-    "author": "joeytoday",
-    "description": "Preview with custom CSS themes and publish articles to WeChat Official Accounts with one click. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "joeytoday/obsidian-mp-publisher"
   },
   {
     "id": "table-master",
@@ -35756,13 +35749,6 @@
     "repo": "yu-zou/obsidian-auto-numbered-headings"
   },
   {
-    "id": "smart-red",
-    "name": "Smart RED",
-    "author": "Viy1204",
-    "description": "Convert Obsidian notes to Xiaohongshu (RED) style images - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "viy1204/smart-red-public"
-  },
-  {
     "id": "momentum-life",
     "name": "Momentum Life",
     "author": "loud pumpkin",
@@ -38262,13 +38248,6 @@
     "repo": "laughedelic/obsidian-inline-link-suggestions"
   },
   {
-    "id": "media-sidecar-tools",
-    "name": "Media Sidecar Tools",
-    "author": "Gabriel",
-    "description": "Create sidecar notes for media with Ctrl+Click, and hide the original media in file navigation if wanted. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "turingexmachina/obsidian-media-sidecar-tools"
-  },
-  {
     "id": "drag-biolink",
     "name": "Drag Bi-Link",
     "author": "LingXiFox",
@@ -38458,13 +38437,6 @@
     "repo": "obsidian-note-publisher/obsidian-plugin-note-publisher"
   },
   {
-    "id": "note-snooze",
-    "name": "Note Snooze",
-    "author": "Gabriel",
-    "description": "Hide notes from the file explorer until a date specified in a frontmatter property. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "turingexmachina/obsidian-note-snooze"
-  },
-  {
     "id": "vault-loom",
     "name": "Vault Loom",
     "author": "yangzuo0621",
@@ -38568,13 +38540,6 @@
     "author": "Hong SeongChan",
     "description": "Visualize daily time tracking and To-Do lists directly from daily notes with minimal metadata. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "seongchan/DailyWorkLog"
-  },
-  {
-    "id": "url-file-preview",
-    "name": "URL File Preview",
-    "author": "Gabriel",
-    "description": "Preview and edit Windows .url shortcut files — edit the URL inline, open in your default app or the web viewer, and convert to a Markdown note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "turingexmachina/obsidian-url-file-preview"
   },
   {
     "id": "mindmap-plugin-hbd-dang",
@@ -44749,13 +44714,6 @@
     "author": "calmtea",
     "description": "Prevent Android gallery apps from indexing images stored inside your Obsidian vault using .nomedia files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "calmtea5209/Gallery-Excluder"
-  },
-  {
-    "id": "chemedit-universal",
-    "name": "ChemEdit Universal",
-    "author": "Ruzal Sitdikov",
-    "description": "Draw and edit chemical structures (SMILES, MOL) offline on Mobile and Desktop - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ruzx/ChemEdit-Universal"
   },
   {
     "id": "file-outline-plus",
@@ -59160,7 +59118,7 @@
     "id": "seetheforest-atlas",
     "name": "See the Forest Atlas",
     "author": "perrin-yong",
-    "description": "Explore your local notes as an interactive knowledge constellation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Explore your notes in global and local graphs, follow real links, and rediscover a note with two optional star games. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "seetforest/seetheforest-obsidian-plugin"
   },
   {
@@ -60401,13 +60359,6 @@
     "author": "千百慧",
     "description": "Begin on a quiet water surface and turn a thought into a new Canvas. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "circleyan/whiteboat-obsidian-water"
-  },
-  {
-    "id": "ticktick-bridge",
-    "name": "TickTick Bridge",
-    "author": "puria",
-    "description": "A standalone TickTick task bridge for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "puriakazemieh/ticktick-bridge"
   },
   {
     "id": "planning-dashboard",
@@ -81812,7 +81763,7 @@
     "id": "copy-as-file",
     "name": "Copy as File",
     "author": "GJW",
-    "description": "Copy one or more files from the file explorer to the system clipboard for pasting into other apps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Copy notes, PDFs, and images to paste into AI chats, emails, or folders. On mobile, use the share sheet when direct copying is unavailable. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "g-jw/obsidian-copy-as-file"
   },
   {
@@ -82143,6 +82094,13 @@
     "author": "haseebshah",
     "description": "Sync notes and attachments with your own Diwan server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thehaseebshah/diwan-sync"
+  },
+  {
+    "id": "mind-outline",
+    "name": "Mind Outline",
+    "author": "rockdorky",
+    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rockdork/mind-outline"
   },
   {
     "id": "dbml-layout",
@@ -82570,6 +82528,13 @@
     "author": "Alyx",
     "description": "Mark files in the explorer with status indicators and create dated companion notes for any file on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dnarts/personal-file-markers"
+  },
+  {
+    "id": "vault-html-browser",
+    "name": "Vault HTML Browser",
+    "author": "Alyx",
+    "description": "View local HTML files inside your vault with highlights, strikethroughs, comments, reading position sync, and image previews on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/vault-html-browser"
   },
   {
     "id": "talk-to-vault",
@@ -83317,7 +83282,7 @@
     "id": "snapvault-backup",
     "name": "SnapVault",
     "author": "TangYu",
-    "description": "Back up your Obsidian vault on a schedule. Choose full-only or full plus timed incremental backups, local folders or Alibaba Cloud OSS storage, and automatic cleanup of old recovery points to protect your notes from data loss. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A scheduled backup plugin for your Obsidian vault. It supports full backup and incremental backup with customizable backup rules. Support NAT/OSS/LOCATION - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "staycurrent/snapvault"
   },
   {
@@ -83459,5 +83424,68 @@
     "author": "Daniel Wu",
     "description": "Sync your vault on mobile with a GitHub repo through the GitHub API, without git. Works alongside a git plugin on desktop. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "winaduel/obsidian-phone-sync"
+  },
+  {
+    "id": "md-tree-writer",
+    "name": "MD Tree Writer",
+    "author": "AdamZh0u",
+    "description": "Write Markdown as a tree of cards in columns: plan the outline on the left, write the text on the right. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "adamzh0u/md-tree-writer"
+  },
+  {
+    "id": "daily-note-offset",
+    "name": "Daily Note Offset",
+    "author": "GJW",
+    "description": "Choose when today starts for daily notes and Calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "g-jw/obsidian-daily-note-offset"
+  },
+  {
+    "id": "read-my-draft",
+    "name": "Read My Draft",
+    "author": "Iggy Research",
+    "description": "Get 3 to 5 editor's comments on a draft, right under your paragraphs. AI asks questions and points out weak spots, but never rewrites your text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "iggy-research/iggy-research-obsidian"
+  },
+  {
+    "id": "grafo",
+    "name": "Grafo",
+    "author": "José Laylson de Albuquerque Santos",
+    "description": "Escreva à mão, organize tarefas em Kanban, desenhe fluxogramas e redija trabalhos acadêmicos com exportação para Word e PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "laylsondealbuquerque/grafo"
+  },
+  {
+    "id": "painel-do-cofre",
+    "name": "Painel do Cofre",
+    "author": "José Laylson de Albuquerque Santos",
+    "description": "Explore notas e documentos por tags, visualize conexões em um grafo e organize assuntos em coleções Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "laylsondealbuquerque/painel-do-cofre"
+  },
+  {
+    "id": "kgstrata-graph",
+    "name": "KGStrata",
+    "author": "岁寿",
+    "description": "以分层 3D 知识图谱展示标签与文稿的映射关系，由 kgstrata 驱动。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zhouzhouzhouzhouzhouxuan/kgstrata-obsidian"
+  },
+  {
+    "id": "linkwarden-sync",
+    "name": "Linkwarden Sync",
+    "author": "agentoprimus",
+    "description": "Sync links, highlights, tags and collections from your Linkwarden server into notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "agentoprimus/obsidian-linkwarden-sync"
+  },
+  {
+    "id": "agent-workbench",
+    "name": "Agent Workbench",
+    "author": "MYPoems",
+    "description": "Run and supervise coding agents such as Claude Code in terminal widgets on a canvas, with live task steps, file changes, checks and a browser the agent can drive. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mypoems/agent-workbench"
+  },
+  {
+    "id": "ink-garden-free",
+    "name": "Ink Garden Free",
+    "author": "b05u3",
+    "description": "Grow a 3D orchard with your notes and see your writing activity in a local calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "b05u3/ink-garden-free"
   }
 ]
