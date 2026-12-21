@@ -2387,13 +2387,6 @@
     "repo": "qawatake/obsidian-binary-file-manager-plugin"
   },
   {
-    "id": "obsidian-memos",
-    "name": "Thino",
-    "author": "Boninall",
-    "description": "Quickly capture memos and display them in the sidebar with a heatmap. (Closed source)",
-    "repo": "quorafind/Obsidian-Thino"
-  },
-  {
     "id": "para-shortcuts",
     "name": "PARA Shortcuts",
     "author": "goatiful",
@@ -2931,13 +2924,6 @@
     "author": "davfive",
     "description": "Add guitar chords and tabs to your notes with jTab code blocks.",
     "repo": "davfive/obsidian-jtab"
-  },
-  {
-    "id": "obsidian-book-search-plugin",
-    "name": "Book Search",
-    "author": "anpigon",
-    "description": "Create book notes and insert book metadata from providers including Google Books and Naver.",
-    "repo": "anpigon/obsidian-book-search-plugin"
   },
   {
     "id": "obsidian-paste-image-rename",
@@ -4590,13 +4576,6 @@
     "author": "anoopkcn",
     "description": "Reference and citation map for literature review and discovery.",
     "repo": "anoopkcn/obsidian-reference-map"
-  },
-  {
-    "id": "khoj",
-    "name": "Khoj",
-    "author": "khoj-ai",
-    "description": "An AI personal assistant for your digital brain.",
-    "repo": "khoj-ai/khoj"
   },
   {
     "id": "obsidian-custom-file-extensions-plugin",
@@ -44716,6 +44695,13 @@
     "repo": "calmtea5209/Gallery-Excluder"
   },
   {
+    "id": "chemedit-universal",
+    "name": "ChemEdit Universal",
+    "author": "Ruzal Sitdikov",
+    "description": "Draw and edit chemical structures (SMILES, MOL) offline on Mobile and Desktop - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ruzx/ChemEdit-Universal"
+  },
+  {
     "id": "file-outline-plus",
     "name": "File Outline Plus",
     "author": "Anas Sidi",
@@ -58492,13 +58478,6 @@
     "repo": "louis1190/obsidian-mtg-collection-tracker"
   },
   {
-    "id": "shared-tasks",
-    "name": "Shared Tasks",
-    "author": "Andrey Pankov",
-    "description": "Share tasks between vaults, end-to-end encrypted, without uploading your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "openlfcp/obsidian"
-  },
-  {
     "id": "template-derive",
     "name": "Template Derive",
     "author": "江边雁",
@@ -68922,6 +68901,13 @@
     "repo": "artemiadze/prometheus"
   },
   {
+    "id": "better-local-graph",
+    "name": "Better Local Graph",
+    "author": "Pablo Zambrano",
+    "description": "Turn your local graph into live project context: sew related notes, bookmark nodes, explore tags, and expose the graph to AI agents through a built-in MCP server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kapela2017/Better-Local-Graph"
+  },
+  {
     "id": "pdf-preview-print",
     "name": "PDF Preview Print",
     "author": "H9-",
@@ -73155,13 +73141,6 @@
     "author": "lightpurple",
     "description": "Show your assigned Linear issues as a kanban board in daily notes and change their status. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lightpurple/obsidian-linear-board"
-  },
-  {
-    "id": "rudonium-anki-toolkit",
-    "name": "Rudonium Anki Toolkit",
-    "author": "dashiwak",
-    "description": "Sync Markdown flashcards with Anki, review planned changes, and audit decks for missing notes and conflicts. Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dashiwak/rudonium-anki-toolkit"
   },
   {
     "id": "fighting-game-notation",
@@ -78880,7 +78859,7 @@
     "name": "Nostrlish",
     "author": "threenine.io",
     "description": "Publish long form articles to the nostr protocol - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "threenine/obstrlish"
+    "repo": "threenine/nostrlish"
   },
   {
     "id": "code-studio",
@@ -81501,6 +81480,13 @@
     "repo": "viggomeesters/obsidian-money-snapshots"
   },
   {
+    "id": "curio",
+    "name": "Curio",
+    "author": "Saim",
+    "description": "Turn any Obsidian folder or YAML collection into a visual library, calendar, and analytics studio - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "saimdeniz/obsidian-curio"
+  },
+  {
     "id": "atproto-space-sync",
     "name": "ATProto Spaces Sync",
     "author": "David Marcos Mazon",
@@ -82817,13 +82803,6 @@
     "repo": "qordjr2037-ctrl/recall-vault-daily-review"
   },
   {
-    "id": "note-scratchpad",
-    "name": "Note Scratchpad",
-    "author": "Jeff Miller",
-    "description": "Keep a separate scratchpad for every note: quick text and a freehand drawing in the sidebar that follow the note you have open. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gamesinplay/obsidian-note-scratchpad"
-  },
-  {
     "id": "caligula",
     "name": "Caligula",
     "author": "abismalmx",
@@ -83485,7 +83464,63 @@
     "id": "ink-garden-free",
     "name": "Ink Garden Free",
     "author": "b05u3",
-    "description": "Grow a 3D orchard with your notes and see your writing activity in a local calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Grow a 3D orchard from Markdown folders, track your writing goals, and save a PNG postcard of your daily progress. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b05u3/ink-garden-free"
+  },
+  {
+    "id": "tephra",
+    "name": "Tephra",
+    "author": "johnnyjack123",
+    "description": "Chat with an AI agent about the open note. The agent only sees notes you explicitly share, proposes edits for review, comments inline and points with its own cursor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johnnyjack123/obsidian-tephra"
+  },
+  {
+    "id": "agenda-em-blocos",
+    "name": "Agenda em Blocos",
+    "author": "Leonardo",
+    "description": "Plan tasks in Portuguese with a drag-and-drop calendar, recurring time blocks and a Markdown backlog. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leoperez8/agenda"
+  },
+  {
+    "id": "llm-wiki-tools",
+    "name": "LLM Wiki Tools",
+    "author": "Uli Schulze-Eyßing",
+    "description": "Maintain LLM wikis stored as Open Knowledge Format (OKF) bundles: filter and color pages by their properties, review, deprecate, lint and log. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ulise/obsidian-wiki-tools"
+  },
+  {
+    "id": "pure-tasks",
+    "name": "Pure Tasks",
+    "author": "Steve Sorensen",
+    "description": "A clean, Apple Reminders & Todoist-inspired task manager for Obsidian with recurring schedules, reusable throwaway templates, board views, and Apple Reminders Today sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "stevesorensen/obsidian-pure-tasks"
+  },
+  {
+    "id": "biobench",
+    "name": "BioBench",
+    "author": "Ruzal Sitdikov",
+    "description": "Biology lab notebook: edit DNA, RNA and protein sequences, draw plasmid maps, digest and design primers, and keep experiments, samples, strains, cell lines and plasmids in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ruzx/BioBench"
+  },
+  {
+    "id": "legend-for-graph",
+    "name": "Legend For Graph",
+    "author": "G. J. Sidon",
+    "description": "Display a minimal, interactive color legend for Graph View with custom labels, hover previews, click-to-highlight filtering, and concentric rings for multi-group nodes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "georgetw6060/legend-for-graph"
+  },
+  {
+    "id": "gogoga-code-formatter",
+    "name": "gogoga Code Formatter",
+    "author": "jackweigogoga",
+    "description": "Offline code formatting engines for gogoga Code Block. Enable both plugins to format fenced code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jackweigogoga/gogoga-code-formatter"
+  },
+  {
+    "id": "daily-agenda",
+    "name": "Daily Agenda",
+    "author": "Alan",
+    "description": "Turn your daily notes into an agenda with timed and all-day events, a monthly calendar, recurring events and reminders. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "salanmato/obsidian-daily-agenda"
   }
 ]
