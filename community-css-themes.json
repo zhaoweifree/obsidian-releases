@@ -7654,7 +7654,7 @@
   {
     "name": "Vision by daniel",
     "author": "daniel",
-    "repo": "dansodumb/vision-theme",
+    "repo": "danieomai/vision-theme",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
@@ -7970,6 +7970,20 @@
     "name": "AGS Meridian 2",
     "author": "OmeggaDaddy",
     "repo": "omeggadaddy/AGS-Meridian-2",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Techne",
+    "author": "vinny-rodrigues",
+    "repo": "vinianonymous/Techne",
+    "screenshot": "screenshots/image.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Studio Paper",
+    "author": "verf1x",
+    "repo": "verf1x/studio-paper",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }

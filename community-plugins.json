@@ -2387,6 +2387,13 @@
     "repo": "qawatake/obsidian-binary-file-manager-plugin"
   },
   {
+    "id": "obsidian-memos",
+    "name": "Thino",
+    "author": "Boninall",
+    "description": "Quickly capture memos and display them in the sidebar with a heatmap. (Closed source)",
+    "repo": "quorafind/Obsidian-Thino"
+  },
+  {
     "id": "para-shortcuts",
     "name": "PARA Shortcuts",
     "author": "goatiful",
@@ -10131,8 +10138,8 @@
   {
     "id": "most-used",
     "name": "MostUsed",
-    "author": "levi-ivel",
-    "description": "Creates a list from your 100 most commonly used words",
+    "author": "levi",
+    "description": "Graph word frequency in a note, folder, or vault. Filter out noise, share the graph as a PNG, or export the full word list.",
     "repo": "levi-ivel/MostUsed"
   },
   {
@@ -15757,6 +15764,13 @@
     "repo": "kotaindah55/animated-cursor"
   },
   {
+    "id": "simple-anki-sync",
+    "name": "Simple Anki Sync",
+    "author": "lukmay",
+    "description": "Simple way to sync basic flashcards with Anki with zero time tweaking settings and 100 % of your time learning.",
+    "repo": "lukmay/simple-anki-sync"
+  },
+  {
     "id": "copy-path",
     "name": "Copy Path",
     "author": "shumadrid",
@@ -20363,13 +20377,6 @@
     "repo": "saltyfireball/obsidian-sfb-open-in-new-tab"
   },
   {
-    "id": "focus-mode-pro",
-    "name": "Focus Mode Pro",
-    "author": "mvru",
-    "description": "Premium Focus Mode plugin with File Finder and Tab Switcher. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mvru/focus-mode-pro"
-  },
-  {
     "id": "notebook-mindmap-to-canvas",
     "name": "NotebookLM Mindmap to Canvas",
     "author": "ayv4zyan",
@@ -24299,7 +24306,7 @@
   {
     "id": "simple-merge",
     "name": "SimpleMerge",
-    "author": "mss051",
+    "author": "Massimo Sabba",
     "description": "Merges linked notes into a single document, keeping them perfectly synced and formatted. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mss051/obsidian-simple-merge"
   },
@@ -26629,9 +26636,9 @@
   },
   {
     "id": "bp-wiki-starter",
-    "name": "BP-Wiki Starter",
+    "name": "BP-Wiki ADE",
     "author": "Jie Huang",
-    "description": "Create bilingual starter vaults for knowledge work with 12 templates, setup guides, and optional BP-Wiki Pro upgrade paths. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Build a local AI workbench with source-preserving intake, project handoffs, and review-first governance. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "michael-uplive021/bp-wiki-starter"
   },
   {
@@ -30702,13 +30709,6 @@
     "repo": "sec-ml/obsidian-auto-file-extension"
   },
   {
-    "id": "kanban-pro-boards",
-    "name": "Kanban for Professionals",
-    "author": "Icarian Systems",
-    "description": "Local-first Kanban / project boards. Reads and writes the same on-disk board format used by the community Kanban plugin. Includes optional paid Pro features. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "icarian-systems/kanban-pro-plugin"
-  },
-  {
     "id": "calendar-list",
     "name": "Calendar List",
     "author": "Sebastien",
@@ -33985,6 +33985,13 @@
     "repo": "ichenh/obsidian-math-chords"
   },
   {
+    "id": "inline-properties",
+    "name": "Inline Properties",
+    "author": "fr4nc0i5",
+    "description": "Reference note properties as inline variables anywhere in your vault using {{variable}} syntax. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fr4nc0i5/obsidian-inline-properties"
+  },
+  {
     "id": "orion",
     "name": "Orion",
     "author": "Thive-N",
@@ -35775,6 +35782,13 @@
     "author": "Yu Zou",
     "description": "Automatically numbers headings in your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yu-zou/obsidian-auto-numbered-headings"
+  },
+  {
+    "id": "smart-red",
+    "name": "Smart RED",
+    "author": "Viy1204",
+    "description": "Convert Obsidian notes to Xiaohongshu (RED) style images - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viy1204/smart-red-public"
   },
   {
     "id": "momentum-life",
@@ -47119,7 +47133,7 @@
   {
     "id": "final-craft",
     "name": "Final Craft",
-    "author": "Domenico Pozzetti",
+    "author": "Rheithron Projects",
     "description": "Compile screenplays from Markdown notes using industry standard rules. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rheithron/final-craft"
   },
@@ -60361,13 +60375,6 @@
     "repo": "xcloud-ai/xu-git-pull"
   },
   {
-    "id": "remnote-json-import",
-    "name": "RemNote JSON Import",
-    "author": "Michael",
-    "description": "Import RemNote JSON notes with parent links and references. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/remnote-json-import"
-  },
-  {
     "id": "diaro-backup-import",
     "name": "Diaro Backup Import",
     "author": "Michael",
@@ -60401,6 +60408,13 @@
     "author": "千百慧",
     "description": "Begin on a quiet water surface and turn a thought into a new Canvas. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "circleyan/whiteboat-obsidian-water"
+  },
+  {
+    "id": "ticktick-bridge",
+    "name": "TickTick Bridge",
+    "author": "puria",
+    "description": "A standalone TickTick task bridge for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "puriakazemieh/ticktick-bridge"
   },
   {
     "id": "planning-dashboard",
@@ -62095,13 +62109,6 @@
     "author": "amoslives",
     "description": "Turn any GitHub list, awesome list or best-of list into a sortable, filterable table in your vault: two notes per list, a verdict on every repo, security advisories, and star history kept on a schedule. Works on mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "amoslives/listkeeper"
-  },
-  {
-    "id": "table-csv-encoding",
-    "name": "Table CSV Encoding",
-    "author": "Michael",
-    "description": "Export Markdown tables to UTF-8 CSV files with a preview. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/table-csv-encoding"
   },
   {
     "id": "replay",
@@ -66734,7 +66741,7 @@
     "id": "atrium",
     "name": "Atrium",
     "author": "Sebastien",
-    "description": "An Obsidian OS: A homepage, workspace, and beautiful place to work, built around your notes and useful modules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "An Obsidian OS: A modular homepage, workspace, and beautiful place to work, built around your notes and useful tools. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sebshq/obsidian-atrium"
   },
   {
@@ -68304,6 +68311,13 @@
     "author": "Tony Peonio",
     "description": "Search, compile and edit your notes with a fully local AI agent powered by Ollama. Every change is shown as a diff for approval before it is written. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tonypeonio/obsidian-local-vault-agent"
+  },
+  {
+    "id": "vault-index-search",
+    "name": "Vault Index Search",
+    "author": "L'Atelier",
+    "description": "Recherche plein texte dans le vault via SQLite FTS4 (index construit par l'indexeur CLI associé). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "atelier-recherche/obsidian-indexer"
   },
   {
     "id": "svg-studio",
@@ -73213,6 +73227,13 @@
     "repo": "lightpurple/obsidian-linear-board"
   },
   {
+    "id": "rudonium-anki-toolkit",
+    "name": "Rudonium Anki Toolkit",
+    "author": "dashiwak",
+    "description": "Sync Markdown flashcards with Anki, review planned changes, and audit decks for missing notes and conflicts. Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dashiwak/rudonium-anki-toolkit"
+  },
+  {
     "id": "fighting-game-notation",
     "name": "Fighting Game Notation",
     "author": "Jeremy Farmer",
@@ -75168,9 +75189,9 @@
   {
     "id": "latex-bridge",
     "name": "LaTeX Bridge",
-    "author": "tokarievnikitas",
+    "author": "akirakurose",
     "description": "Clean up pasted LaTeX, edit formulas with a live preview, and write readable pseudocode. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tokarievnikitas/latex-bridge"
+    "repo": "akirakurose/latex-bridge"
   },
   {
     "id": "dnd-sheet",
@@ -75248,13 +75269,6 @@
     "author": "zihoou",
     "description": "Open and create daily, weekly, and monthly notes from a theme-aware popup calendar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zihoou/daily-notes-calendar"
-  },
-  {
-    "id": "living-stone",
-    "name": "Living Stone",
-    "author": "viacai",
-    "description": "在Obsidian中阅读md格式的书报：书库在左栏，支持全库检索；阅读器在标签页，支持全文检索、记住阅读进度和历史，纲目在滑轨上以圆点定位等。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "viacai/living-stone"
   },
   {
     "id": "table-studio",
@@ -76496,6 +76510,13 @@
     "repo": "kier0nb/project-time-tracker"
   },
   {
+    "id": "atlas-portrait-stage",
+    "name": "Portrait Stage for Atlas VTT",
+    "author": "Wil",
+    "description": "Visual novel portraits over the Atlas VTT player view: spotlight, saved scenes, the game system's conditions with effects, and a turn portrait with health in combat. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wilastrea/portrait-stage-for-atlas-vtt"
+  },
+  {
     "id": "prismatica-recall",
     "name": "Prismatica Recall",
     "author": "br1ghtburn",
@@ -76914,13 +76935,6 @@
     "author": "Marcus Wu",
     "description": "Render HTML files embedded in your notes as framed cards: isolated content, measured height, and a resizeable expanded viewer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "astudymachine/obsidian-html-frame"
-  },
-  {
-    "id": "daily-letters",
-    "name": "Daily Letters",
-    "author": "gockroft",
-    "description": "Set up and track a daily writing goal. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gcockroft/daily-letters"
   },
   {
     "id": "tab-hover-preview",
@@ -78755,6 +78769,13 @@
     "author": "Eba",
     "description": "Arrange consecutive {col} list items in responsive columns. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ebawak-fekede/obsidian-list-nested-tables"
+  },
+  {
+    "id": "songfolio",
+    "name": "Songfolio",
+    "author": "Pedro",
+    "description": "Render guitar songs with chords, lyrics, strumming patterns and tablature from one code block. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nastase/songfolio"
   },
   {
     "id": "ima-notes-sync",
@@ -81239,7 +81260,7 @@
     "name": "Vision Journal",
     "author": "daniel",
     "description": "A quiet trade journal in glass. Log every trade as a Markdown note, review it with guided questions, and read your edge at a glance: P&L, win rate and the habits behind them. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dansodumb/vision-obsidian"
+    "repo": "danieomai/vision-obsidian"
   },
   {
     "id": "study-map",
@@ -81604,6 +81625,13 @@
     "author": "davide-lpn",
     "description": "Turn notes into reusable checklists: checked items move to a Done section, each section sorted A to Z or kept in your own order. Autocomplete reuses existing items, so no duplicates. Drag and drop, check all, mobile ready. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "davide-lpn/CheckMate-Checklists"
+  },
+  {
+    "id": "kanban-extended",
+    "name": "Kanban Extended",
+    "author": "lyz",
+    "description": "Single-file Markdown Kanban board with priority swimlanes, table view, and lightweight timeline for personal development. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yzforge/kanban-extended"
   },
   {
     "id": "anvil-tools",
@@ -81991,6 +82019,13 @@
     "repo": "zengkaimin/SproutMap"
   },
   {
+    "id": "fastviz",
+    "name": "FastViz",
+    "author": "LieuxC",
+    "description": "Interactive 2D/3D math plots, sandboxed HTML demos, and pipeline schedules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lieuxc/obsidian-fastviz"
+  },
+  {
     "id": "paste-kit",
     "name": "Paste Kit",
     "author": "elab-studio",
@@ -82166,13 +82201,6 @@
     "repo": "thehaseebshah/diwan-sync"
   },
   {
-    "id": "mind-outline",
-    "name": "Mind Outline",
-    "author": "rockdorky",
-    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rockdork/mind-outline"
-  },
-  {
     "id": "dbml-layout",
     "name": "DBML Layout",
     "author": "franz",
@@ -82273,7 +82301,7 @@
   {
     "id": "notion-style-bullets",
     "name": "Notion Style Bullets",
-    "author": "Sway",
+    "author": "Chen Yang Diep",
     "description": "Style nested bullet lists with alternating filled circles, hollow circles, and squares in Reading view and Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "09cd/notion-style-bullets"
   },
@@ -82887,6 +82915,13 @@
     "repo": "qordjr2037-ctrl/recall-vault-daily-review"
   },
   {
+    "id": "note-scratchpad",
+    "name": "Note Scratchpad",
+    "author": "Jeff Miller",
+    "description": "Keep a separate scratchpad for every note: quick text and a freehand drawing in the sidebar that follow the note you have open. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gamesinplay/obsidian-note-scratchpad"
+  },
+  {
     "id": "caligula",
     "name": "Caligula",
     "author": "abismalmx",
@@ -83022,7 +83057,7 @@
   {
     "id": "copilot-voice",
     "name": "Copilot Voice",
-    "author": "小唐",
+    "author": "tide",
     "description": "Read Copilot chat replies aloud with ElevenLabs or Edge neural voices, and talk back: dictate with local Whisper or Scribe, auto-send, and enjoy hands-free call mode with streaming speech and barge-in. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tiderecmyk/obsidian-copilot-voice"
   },
@@ -83489,6 +83524,13 @@
     "repo": "winaduel/obsidian-phone-sync"
   },
   {
+    "id": "alexs-protector",
+    "name": "Alexs Protector",
+    "author": "Alex",
+    "description": "Encrypt your entire vault, including files and folders, into a single password-protected AES-256-GCM archive with recovery key, auto-lock, and backups. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alexcaen/Alexs-Protector"
+  },
+  {
     "id": "md-tree-writer",
     "name": "MD Tree Writer",
     "author": "AdamZh0u",
@@ -83748,10 +83790,143 @@
     "repo": "jrayas/obsidian-calm-page-companion"
   },
   {
+    "id": "highlight-ask",
+    "name": "Highlight Ask",
+    "author": "BitToBlaze",
+    "description": "在边栏查看高亮、添加批注和追问。Review highlights, add annotations, and ask follow-up questions in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bittoblaze/obsidian-highlight-ask"
+  },
+  {
     "id": "ku-agent",
     "name": "KU Agent",
     "author": "qishang",
     "description": "全能笔记助手 KU Agent：合并 RAG 引用问答、向量索引检索、笔记整理整合、多智能体 agentic 编辑与「拆解→确认→执行」任务编排。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "qishangjh/ku-agent"
+  },
+  {
+    "id": "open-in-anur",
+    "name": "Open in Anur",
+    "author": "HeyAnurAI",
+    "description": "Open your vault or the current note in Anur, a mind map you think on and get work done on with your coding agent. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "heyanurai/obsidian-anur"
+  },
+  {
+    "id": "mirror-diary-portrait",
+    "name": "Mirror Diary Portrait",
+    "author": "zam",
+    "description": "Analyze dated Markdown diary entries to reveal emotional patterns, relationships, and personal discipline themes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zhang-shoushou/obsidian-mirror-diary-portrait"
+  },
+  {
+    "id": "tts-reader",
+    "name": "TTS Reader",
+    "author": "gnuhpc",
+    "description": "Read Markdown notes and PDFs aloud with real-time word-level highlighting, a floating player, per-document resume, an audio disk cache, and pluggable TTS backends (Edge Neural, Readify AI, OpenAI, DashScope, Web Speech), plus MP3/WAV export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gnuhpc/tts-reader"
+  },
+  {
+    "id": "note-page-navigation",
+    "name": "Note Page Navigation",
+    "author": "joeljhou",
+    "description": "Browse Markdown notes in the same folder with previous and next cards at the bottom of each note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "joeljhou/note-page-navigation"
+  },
+  {
+    "id": "chat-emoji-picker",
+    "name": "Chat Emoji Picker",
+    "author": "tide",
+    "description": "Add a categorized emoji picker to Copilot chat, insert emoji at the caret, and remember recent selections locally without network requests. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-chat-emoji-picker"
+  },
+  {
+    "id": "grok-bot-launcher",
+    "name": "Desktop Launcher",
+    "author": "tide",
+    "description": "Launch Windows apps from the ribbon or command palette, open Gemini in a main-editor tab, and apply an optional purple starlight theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-grok-bot-launcher"
+  },
+  {
+    "id": "open-in-morz",
+    "name": "Open in Morz",
+    "author": "cumany",
+    "description": "Open notes or vaults in Morz at the same line, and export as PDF, Word, HTML, or Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cumany/obsidian-open-in-morz"
+  },
+  {
+    "id": "table-categories",
+    "name": "Table Categories",
+    "author": "ARPMAN",
+    "description": "Format a table by hand, save its look as a category, and every table in that category follows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jdaehler/table-categories"
+  },
+  {
+    "id": "atlas-books",
+    "name": "Atlas VTT - Books",
+    "author": "Fabian Urbanek",
+    "description": "PDF books you own inside Atlas VTT: make tokens and maps from their pages and show handouts to your players. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "atlas-vtt/atlas-books"
+  },
+  {
+    "id": "logic-schematic",
+    "name": "Logic Schematic",
+    "author": "fengle",
+    "description": "Map causal relationships, track task completion and simulate confidence changes across linked notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fengle992/obsidian-logic-schematic"
+  },
+  {
+    "id": "rheticus-star-map",
+    "name": "Rheticus Star Map",
+    "author": "Rheticus App",
+    "description": "See your vault as a brain full of stars: folders as neurons, notes as stars, and links as threads between them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rheticus-app/rheticus-star-map"
+  },
+  {
+    "id": "vocabulary-lab",
+    "name": "Vocabulary Lab",
+    "author": "canomo",
+    "description": "Collect English words and phrases in Markdown notes, review their original context, and search your vocabulary with optional AI definitions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "canomo-code/vocabulary-lab"
+  },
+  {
+    "id": "with-agent",
+    "name": "with Agent",
+    "author": "YOKOYAMA Taku",
+    "description": "Chat with Claude Code, Codex, Gemini CLI, or Cursor in a sidebar that keeps your open note attached. A checklist shows what each agent still needs, and past chats can be searched and archived. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "seekseep/with-agent"
+  },
+  {
+    "id": "branch-vault",
+    "name": "Branch Vault",
+    "author": "Ivan",
+    "description": "Synchronize vault files with a GitHub branch on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "careock/branch-vault"
+  },
+  {
+    "id": "svg-concept",
+    "name": "Draw SVG Concept",
+    "author": "Alyx",
+    "description": "Illustrate the original selection with OpenAI or Gemini and insert a lossless WebP above the current cursor line. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dnarts/svg-concept"
+  },
+  {
+    "id": "link-boomerang",
+    "name": "Link Boomerang",
+    "author": "everydaymind",
+    "description": "Hold Alt and tap the bracket keys to select text around the cursor. Release Alt to turn it into a link and carry on typing where you were. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-link-boomerang"
+  },
+  {
+    "id": "sr-companion",
+    "name": "SR Companion",
+    "author": "Brunno dos Santos",
+    "description": "Bounded random N-card review sessions and conflict-free study statistics for Spaced Repetition. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "squiter/obsidian-sr-companion"
+  },
+  {
+    "id": "taros-tarot-daily-journal",
+    "name": "Tarot Daily Journal",
+    "author": "Taro Schenker",
+    "description": "Draw today's tarot card, insert three-card spreads, render daily card code blocks, and search all 78 Rider-Waite-Smith card meanings offline in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taroschenker/obsidian-taros-tarot"
   }
 ]
