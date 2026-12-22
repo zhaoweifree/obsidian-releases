@@ -8021,5 +8021,26 @@
     "repo": "markuslitz/obsidian-chronicle",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Erdfox",
+    "author": "Bo Jordan",
+    "repo": "bojordan/erdfox-obsidian",
+    "screenshot": "screenshots/desert-muted.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Lycoris",
+    "author": "tssvett",
+    "repo": "godviolance/obsidian-lycoris",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Moonbloom",
+    "author": "Moonbloom",
+    "repo": "moonbloom-theme/obsidian",
+    "screenshot": "assets/screenshot-hq.png",
+    "modes": ["dark", "light"]
   }
 ]
