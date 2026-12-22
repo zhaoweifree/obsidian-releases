@@ -701,6 +701,13 @@
     "modes": ["light"]
   },
   {
+    "name": "AnuPpuccin",
+    "author": "anuppuccin",
+    "repo": "anuppuccin/AnuPpuccin",
+    "screenshot": "preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Oldsidian Purple",
     "author": "ltctceplrm",
     "repo": "ltctceplrm/oldsidian-purple",
@@ -6714,13 +6721,6 @@
     "modes": ["dark"]
   },
   {
-    "name": "Dark Glass",
-    "author": "Oleksii Mazurenko",
-    "repo": "oleksiimazurenko/obsidian-dark-glass",
-    "screenshot": "screenshot.png",
-    "modes": ["dark"]
-  },
-  {
     "name": "TwoShadesOfGrey",
     "author": "Ash Otis",
     "repo": "ashotis/TwoShadesOfGrey",
@@ -8000,5 +8000,12 @@
     "repo": "yurirevinor/GitHub-Strict-Light",
     "screenshot": "screenshot.jpg",
     "modes": ["light"]
+  },
+  {
+    "name": "Muninn",
+    "author": "liang",
+    "repo": "qwq060620/obsidian-muninn-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
