@@ -75036,7 +75036,7 @@
     "id": "canvas-lod",
     "name": "Canvas Pro",
     "author": "yuzu",
-    "description": "Draw, annotate, organize nested canvases, and study with FSRS spaced repetition. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Text-aware ink, nested canvases, live card embeds, and spaced repetition. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "asyuzual/obsidian-canvas-pro"
   },
   {
@@ -79930,7 +79930,7 @@
     "name": "Nebula Chromatic",
     "author": "quinn",
     "description": "Explore note links as rotating folder orbits with adjustable colors and rendering detail. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "quinnj0nes/nebula-chromatic"
+    "repo": "quinnjonesdev/nebula-chromatic"
   },
   {
     "id": "callout-composer",
@@ -83587,13 +83587,6 @@
     "repo": "mypoems/agent-workbench"
   },
   {
-    "id": "ink-garden-free",
-    "name": "Ink Garden Free",
-    "author": "b05u3",
-    "description": "Grow a 3D orchard from Markdown folders, track your writing goals, and save a PNG postcard of your daily progress. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "b05u3/ink-garden-free"
-  },
-  {
     "id": "tephra",
     "name": "Tephra",
     "author": "johnnyjack123",
@@ -83923,10 +83916,157 @@
     "repo": "squiter/obsidian-sr-companion"
   },
   {
+    "id": "chordpro-songs",
+    "name": "ChordPro Songs",
+    "author": "ttschnz",
+    "description": "View, edit and transpose ChordPro song files: drag chords, show chord tones and key signatures, play in another key, export to PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ttschnz/obsidian-chordpro-plugin"
+  },
+  {
+    "id": "bibliography",
+    "name": "Bibliography",
+    "author": "Massimo Sabba",
+    "description": "Cite PDFs, Word files and web pages from a local library in any CSL style, with footnotes, bibliographies, smart paste and copy to Word. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mss051/obsidian-bibliography"
+  },
+  {
     "id": "taros-tarot-daily-journal",
     "name": "Tarot Daily Journal",
     "author": "Taro Schenker",
     "description": "Draw today's tarot card, insert three-card spreads, render daily card code blocks, and search all 78 Rider-Waite-Smith card meanings offline in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "taroschenker/obsidian-taros-tarot"
+  },
+  {
+    "id": "argus-graph",
+    "name": "Argus Graph",
+    "author": "thor040175",
+    "description": "A focus graph shaped like an eye: the active note is the pupil, its links and backlinks glow as fibres with light flowing in link direction. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "thor040175/argus-graph"
+  },
+  {
+    "id": "web-three-coverage-crypto",
+    "name": "web3coverage crypto",
+    "author": "web3coverage",
+    "description": "Show crypto prices, news and token unlocks from web3coverage in your notes, and insert a market brief. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "web3coverage/obsidian-web3coverage-crypto"
+  },
+  {
+    "id": "bases-stream",
+    "name": "Stream for Bases",
+    "author": "don-hans1",
+    "description": "Adds an editable Stream view to Bases with smart post titles, timestamps, bottom properties, and compact vertical sizing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hanswug/obsidian-bases-stream"
+  },
+  {
+    "id": "osynced",
+    "name": "osynced",
+    "author": "edv-bartl",
+    "description": "Self-hosted sync for your vault with your own server. Line-wise merge, conflicts stay inline in the note, no conflict files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "edv-bartl/osynced-plugin"
+  },
+  {
+    "id": "hexlore",
+    "name": "HexLore",
+    "author": "alemode",
+    "description": "Build hex-crawl maps linked to your campaign notes and show players a live map in their browser that reveals only what they have found. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alemode/hexlore-obsidian-plugin"
+  },
+  {
+    "id": "patchwork-boards",
+    "name": "Patchwork Boards",
+    "author": "alemode",
+    "description": "Compose boards of fixed-size pages from live references to notes and PDF regions, and export them to PDF or PNG. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alemode/obsidian-plugin-patchwork"
+  },
+  {
+    "id": "studio-vault",
+    "name": "Studio Vault",
+    "author": "John Hesch",
+    "description": "Plan, make and get paid for your videos, podcasts and newsletters, all in your notes. Paid: needs a Studio Vault key. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "b0xfan/studio-vault"
+  },
+  {
+    "id": "pie-dashboard",
+    "name": "Pie Dashboard",
+    "author": "Pie Of Mind",
+    "description": "Build drag-and-drop dashboards from more than 130 widgets, fed by your notes, Bases, Dataview or connected services such as Notion, Airtable and Google Sheets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pieofmind/pie-dashboard-obsidian"
+  },
+  {
+    "id": "nimbus",
+    "name": "Nimbus",
+    "author": "Swapnil Patil",
+    "description": "Give ChatGPT, Claude, and other AI apps access to your vault through Nimbus, with live sync across devices, presence, edit locks, and conflict merging. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "swapnilsubhashpatil/nimbus-obsidian"
+  },
+  {
+    "id": "tandemsync",
+    "name": "TandemSync",
+    "author": "glaucolucena",
+    "description": "Sync your vault in real time with your own server, with live co-editing, version history and conflict-safe syncing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "glaucolucena/tandemsync"
+  },
+  {
+    "id": "ink-garden",
+    "name": "Ink Garden",
+    "author": "b05u3",
+    "description": "Grow a 3D orchard as you write, track your progress, and back up selected notes to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "b05u3/ink-garden"
+  },
+  {
+    "id": "interleaf",
+    "name": "Interleaf",
+    "author": "Dylan Shade",
+    "description": "View, navigate, edit, and optionally sync .leaf Bible study annotations (highlights, margin notes, cross-references, chains, rules, and reading logs). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dpshde/obsidian-interleaf"
+  },
+  {
+    "id": "image-annotator-plus",
+    "name": "Image Annotator Plus",
+    "author": "shiba-inu",
+    "description": "Annotate images in your vault with rectangles, arrows, text, freehand marks, and pasted pictures, then save the result as a PNG. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shiba-inu-09/image-annotator-plus"
+  },
+  {
+    "id": "table-vault-roller",
+    "name": "Table Vault Roller",
+    "author": "Kaz",
+    "description": "Switch between spreadsheets, filter entries, and roll dice inside Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kaz7274/Table-Vault-Roller"
+  },
+  {
+    "id": "cross-vault-links",
+    "name": "Cross-Vault Links",
+    "author": "Tuckn",
+    "description": "Open links in another vault by adding a short prefix to a WikiLink. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tuckn/obsidian-cross-vault-links"
+  },
+  {
+    "id": "pipelinevault",
+    "name": "PipelineVault",
+    "author": "Daniel Yang",
+    "description": "Client pipeline and follow-up OS inside your vault: stages, health scores, weighted forecast, follow-up queue. Free for 10 clients; Pro and Team license keys unlock more. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "danielenglish19960118/pipelinevault"
+  },
+  {
+    "id": "note-router",
+    "name": "Note Router",
+    "author": "mattmasc",
+    "description": "File notes by name, tags, or frontmatter using ordered rules and folder templates. Preview and undo batches, or enable automatic filing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mattmasc/note-router"
+  },
+  {
+    "id": "study-rounds",
+    "name": "Study Rounds",
+    "author": "poyeshsoftware",
+    "description": "Review game results in Markdown with per-opponent scores, unfinished games and line-specific feedback. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "poyeshsoftware/study-rounds"
+  },
+  {
+    "id": "zzmind",
+    "name": "ZZMind",
+    "author": "Minoru Furusawa",
+    "description": "Edit mind maps from the keyboard, kept as plain Markdown lists. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "getperf/ZZMind"
   }
 ]
