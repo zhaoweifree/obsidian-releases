@@ -2936,7 +2936,7 @@
     "id": "obsidian-book-search-plugin",
     "name": "Book Search",
     "author": "anpigon",
-    "description": "Create book notes and insert book metadata from providers including Google Books and Naver.",
+    "description": "Create book notes and insert book metadata from Open Library, Google Books and Kakao.",
     "repo": "anpigon/obsidian-book-search-plugin"
   },
   {
@@ -37191,6 +37191,13 @@
     "repo": "nejmlabs/obsidian-ripple"
   },
   {
+    "id": "local-html-browser",
+    "name": "Local HTML Browser",
+    "author": "pranavshantagiri2",
+    "description": "Run local file:// HTML apps with full browser behavior — SPAs, hash routes, and live page tabs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pranavshantagiri/obsidian-browser-plugin"
+  },
+  {
     "id": "status-words",
     "name": "StatusWords",
     "author": "zimabx",
@@ -58282,13 +58289,6 @@
     "repo": "tunahanaltintop/xwiki-publisher"
   },
   {
-    "id": "dot-kanban",
-    "name": "dot-kanban",
-    "author": "deepika",
-    "description": "Kanban board of the vault's tasks, one column per checkbox status, configured by dot-kanban code blocks. Works with the Tasks plugin's formats. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "deepika-public/dot-kanban"
-  },
-  {
     "id": "code-emphasis",
     "name": "Code Emphasis",
     "author": "elfmedy",
@@ -59806,13 +59806,6 @@
     "author": "TenW",
     "description": "Connect Eagle assets with Obsidian notes and canvases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ten-w/OE-Link"
-  },
-  {
-    "id": "knowledge-topography",
-    "name": "Knowledge Topography",
-    "author": "joffoo",
-    "description": "Interactive semantic topographic contour map for your Obsidian vault. Explore note density, clusters, and peaks as a living landscape. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "joffoo/obsidian-knowledge-topography"
   },
   {
     "id": "atmos",
@@ -62841,9 +62834,9 @@
   {
     "id": "tag-ontology",
     "name": "Tag Ontology",
-    "author": "namhyun ko",
+    "author": "tag-ontology",
     "description": "Build a tag-based knowledge graph for your LLM Wiki. Link tags like notes with parent, child, and related relationships. Explore them in 2D/3D graphs, mind maps, and tree views. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "namhyeonko/obsidian-tag-ontology"
+    "repo": "tag-ontology/obsidian-tag-ontology"
   },
   {
     "id": "ryphos",
@@ -68514,13 +68507,6 @@
     "author": "tony",
     "description": "把碎片经历榨成四类节点（能力/证据/风险/资源），长出一棵会生长的决策树；本地优先、不提供心理诊断。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tonyltz1215/life-decision-tree"
-  },
-  {
-    "id": "gogoga-table",
-    "name": "gogoga Table",
-    "author": "jackweigogoga",
-    "description": "Notion-style tables for Markdown: click a cell to edit, resize columns, color cells. Files stay plain Markdown tables. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jackweigogoga/gogoga-table"
   },
   {
     "id": "vault-quote",
@@ -75523,6 +75509,13 @@
     "repo": "shreyasdamase/obsidian-html-viewer"
   },
   {
+    "id": "passagewise",
+    "name": "Passagewise",
+    "author": "formchime",
+    "description": "Import ebook highlights into one note per book, without duplicates, and without overwriting your writing. Compatible with Kindle, Kobo, and KOReader export files. Works on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "formchime/passagewise"
+  },
+  {
     "id": "daily-note-rollup",
     "name": "Daily Note Rollup",
     "author": "Atlas Creative",
@@ -80752,13 +80745,6 @@
     "repo": "asstrole/obsidian-taxonomy-notetaker"
   },
   {
-    "id": "hdldiagram",
-    "name": "HDLDiagram",
-    "author": "wichayen",
-    "description": "Render VHDL-inspired engineering block diagrams (system, circuit, FPGA) from hdldiagram code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wichayen/HDLDiagram"
-  },
-  {
     "id": "kompteur",
     "name": "Kompteur",
     "author": "yghore",
@@ -81333,6 +81319,13 @@
     "repo": "yong-tso/obsidian-rclone-sync"
   },
   {
+    "id": "typist",
+    "name": "Typist",
+    "author": "rishisidhu",
+    "description": "Experience distraction-free writing on a typewriter, right inside your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rishisidhu/typist"
+  },
+  {
     "id": "fast-note-sync-rev",
     "name": "Fast Note Sync Altered",
     "author": "InVerse",
@@ -81534,6 +81527,13 @@
     "author": "Budmonde Duinkharjav",
     "description": "Open the TaskNotes creation form from Obsidian Bases and save tasks to the selected folder. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "budmonde/obsidian-category-task-capture"
+  },
+  {
+    "id": "portable-markdown",
+    "name": "Portable Markdown",
+    "author": "Patrick Boake",
+    "description": "Author, preview, and round-trip Portable Markdown (.pmd) containers across desktop and mobile with lossless section preservation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "netscr1be/PMD-Tools"
   },
   {
     "id": "checkmate-checklists",
@@ -84140,6 +84140,13 @@
     "repo": "s-titanium-74/obsidian-pcloud-clearsync"
   },
   {
+    "id": "composure-companion",
+    "name": "Composure Companion",
+    "author": "Robert Taylor",
+    "description": "Get the most from the Composure theme. Pick each note's style and width from a menu, style callouts, quotes and images, change every theme setting on one page, and keep Properties tidy. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rztaylor/composure-companion"
+  },
+  {
     "id": "finance-plot",
     "name": "Finance Plot",
     "author": "ani9476",
@@ -84236,5 +84243,47 @@
     "author": "thor040175",
     "description": "Manage parts, assemblies, parts lists and drawings of Blender projects, with a structure tree, 3D views and revision comparison. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/blendwerk"
+  },
+  {
+    "id": "opal-tools",
+    "name": "Opal",
+    "author": "János Földvárszki",
+    "description": "Query notes, plan tasks, calculate table formulas and draw diagrams on local canvases. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "clssck/opal"
+  },
+  {
+    "id": "persian-rtl",
+    "name": "Persian RTL",
+    "author": "yasin azizi",
+    "description": "راست‌چین هوشمند متن فارسی در ویرایشگر و حالت خواندن - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yasinaziziclud-rgb/obsidian-persian-rtl"
+  },
+  {
+    "id": "os-hotkeys",
+    "name": "OS Hotkeys",
+    "author": "Dajhiro",
+    "description": "Keep a separate hotkey profile per operating system (Windows, macOS, Linux) and switch automatically. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dajhiro/obsidian-os-hotkeys"
+  },
+  {
+    "id": "tidylinks",
+    "name": "TidyLinks",
+    "author": "Finn-Christopher Krause",
+    "description": "TidyLinks gives you a calm, visual board to organize and manage your bookmarks directly in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "finnxwz/tidylinks"
+  },
+  {
+    "id": "loremonkey-sessions",
+    "name": "LoreMonkey Sessions",
+    "author": "loremonkey",
+    "description": "Browse the tabletop RPG session recaps, people, and places that the LoreMonkey app writes into your vault, and add the latest recap to your prep notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "scottjacobs/loremonkey-sessions"
+  },
+  {
+    "id": "somafm-radio",
+    "name": "SomaFM Radio",
+    "author": "Jane",
+    "description": "Listen to SomaFM radio stations with favorites, live track history, auto-reconnect, sleep timer, and status bar controls. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jarry5/somafm-obsidian-radio"
   }
 ]
