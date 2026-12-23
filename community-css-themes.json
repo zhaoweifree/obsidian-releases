@@ -2129,6 +2129,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Modern GenZ Vibedose",
+    "author": "omkar-4",
+    "repo": "omkar-4/Modern-GenZ-Vibedose",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Minimalists Paradise",
     "author": "bellebasso",
     "repo": "bellebasso/Minimalists-Paradise",
@@ -8112,5 +8119,33 @@
     "repo": "kaveeshagimw/midnight-library-obsidian-theme",
     "screenshot": "images/screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Cedar Ember",
+    "author": "glowghoxt",
+    "repo": "glowyghost/obsidian-cedar-ember",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Notes Inspired",
+    "author": "Junaid A.",
+    "repo": "junaidanjum/obsidian-notes-inspired",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Pigment",
+    "author": "Zane Robinson",
+    "repo": "proseandpigment-app/pigment-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "PRTS OS (Arknights)",
+    "author": "lordovskij",
+    "repo": "kirilllordovskij/obsidian-prts-os-arknights",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
   }
 ]
