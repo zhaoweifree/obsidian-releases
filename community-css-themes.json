@@ -708,6 +708,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Ultra Lobster",
+    "author": "bless her",
+    "repo": "ble-ss/Ultra-Lobster",
+    "screenshot": "preview_thumb.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Oldsidian Purple",
     "author": "ltctceplrm",
     "repo": "ltctceplrm/oldsidian-purple",
@@ -1728,6 +1735,13 @@
     "repo": "hariiy-sys/Obsidian-Minimal-Edge",
     "screenshot": "minimal-edge.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "AMOLED Serenity",
+    "author": "darthdemono",
+    "repo": "darthdemono/AMOLED-Serenity",
+    "screenshot": "AMOLED-Serenity-sm.png",
+    "modes": ["dark"]
   },
   {
     "name": "Hackthebox",
@@ -4141,7 +4155,7 @@
     "name": "ForestRest",
     "author": "fengmz",
     "repo": "fengmz/ForestRest",
-    "screenshot": "images/preview-light-16x9.png",
+    "screenshot": "images/banner-light.webp",
     "modes": ["dark", "light"]
   },
   {
@@ -8146,6 +8160,34 @@
     "author": "lordovskij",
     "repo": "kirilllordovskij/obsidian-prts-os-arknights",
     "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "Crumbs Journal",
+    "author": "zoanun",
+    "repo": "zoanun/crumbs-journal",
+    "screenshot": "screenshots/cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Work Notebook",
+    "author": "SonDaPury",
+    "repo": "sondapury/work-notebook-theme-obsidian",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Kraft Paper",
+    "author": "icyn-588",
+    "repo": "icyn-588/obsidian-kraft-paper",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Astryx",
+    "author": "waveco",
+    "repo": "brankoslavkov/astryx-obsidian",
+    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark"]
   }
 ]
