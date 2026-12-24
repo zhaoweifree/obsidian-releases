@@ -9170,6 +9170,13 @@
     "repo": "rveciana/obsidian-cooklang"
   },
   {
+    "id": "contextual-note-templating",
+    "name": "Contextual note templating",
+    "author": "balibaloo",
+    "description": "Prompts for values and templates to create notes.",
+    "repo": "balibaloo/obsidian-contextual-note-templating"
+  },
+  {
     "id": "vault-transfer",
     "name": "Vault Transfer",
     "author": "imaginaryprogramming",
@@ -40173,6 +40180,13 @@
     "repo": "oemer-kara/clang-format-obsidian-code-blocks"
   },
   {
+    "id": "git-history",
+    "name": "Git History",
+    "author": "Chris Oguntolu",
+    "description": "Manage Git repositories with an intuitive UI: interactive commit graph, source control panel, and diff viewer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chrisurf/obsidian-git-history"
+  },
+  {
     "id": "manuscript-export",
     "name": "Manuscript Export",
     "author": "Dr3pi",
@@ -64071,6 +64085,13 @@
     "repo": "ashotis/vDocs"
   },
   {
+    "id": "chart-hands",
+    "name": "Chart Hands",
+    "author": "everydaymind",
+    "description": "Render Plotly charts from code blocks and give LLM agents tools to write and check them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-chart-hands"
+  },
+  {
     "id": "organise-tasks",
     "name": "Organise Tasks",
     "author": "davison",
@@ -71561,6 +71582,13 @@
     "repo": "amitgiri0001/tidy-notes"
   },
   {
+    "id": "verbex",
+    "name": "Verbex",
+    "author": "everydaymind",
+    "description": "AI agent for document work that uses your vault as its workspace: grounded answers, tool-based facts, and edits you approve and can restore. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-verbex"
+  },
+  {
     "id": "path-to-prod",
     "name": "Path to Prod",
     "author": "Alexandre Charbit",
@@ -72371,6 +72399,13 @@
     "author": "Steven Zilberberg",
     "description": "Turn an hourly rate or annual salary into an hourly, daily, weekly, monthly, quarterly, and annual pay table. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "srz2/Obsidian-Salary-Calculator"
+  },
+  {
+    "id": "specgit",
+    "name": "specgit",
+    "author": "FnFirst",
+    "description": "Collaborate in real time and auto-sync your vault (notes, Canvas, Bases) to GitHub. Edit notes live on desktop, mobile, browser, or with agents, comment inline, and review or publish, solo or team. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fnfirst/specgit-obsidian"
   },
   {
     "id": "local-plantuml",
@@ -73904,6 +73939,13 @@
     "author": "HoseinTanha",
     "description": "Track daily Quran recitation by page or surah with a khatm progress map, goals, streaks and reports. Persian interface, data stored in your own notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tanhahoseine-stack/Quran_teacher"
+  },
+  {
+    "id": "fleeting-notes-capture",
+    "name": "Fleeting Notes Capture",
+    "author": "duany",
+    "description": "快速记录闪念笔记，支持按月/周/年归档，支持手机端。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duany2026/obsidian-fleeting-notes"
   },
   {
     "id": "flightclub-markdown",
@@ -82817,6 +82859,13 @@
     "repo": "panny-absurdit45/stylishfolders"
   },
   {
+    "id": "egov-law-sync",
+    "name": "e-Gov Law Sync",
+    "author": "onoshu",
+    "description": "Sync Japanese statutes from e-Gov Law API v2 into per-article Markdown notes with index and ledger. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shuseiono/egov-law-sync"
+  },
+  {
     "id": "smartlib",
     "name": "SmartLib",
     "author": "logiforce",
@@ -83177,7 +83226,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "Private, offline voice to text on desktop and mobile, in 14 languages. More accurate speech transcription than Whisper, and fast even on a phone - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "More accurate than Whisper, even on your phone. Free, private voice typing and speech-to-text on desktop and mobile. Your voice never leaves your device - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -84318,7 +84367,7 @@
     "id": "tommyuan-canvas-enhancer",
     "name": "Tommyuan Canvas Enhancer",
     "author": "Tommyuan",
-    "description": "Enhance Obsidian Canvas with rich styles, split or merge text nodes, lock group membership, tidy layout, minimap, precise search, HD PNG export, bilingual settings, and custom toolbar order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Enhance Obsidian Canvas with node and edge styles, group domain-mode titles, live zoom %, stronger edge snapping, split/merge text, locked groups, tidy layout, minimap, search, and HD PNG export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tommyuan404/tommyuan-canvas-enhancer"
   },
   {
@@ -84553,10 +84602,87 @@
     "repo": "alfonsom/photo-gallery"
   },
   {
+    "id": "wiki-export",
+    "name": "Wiki Export",
+    "author": "octillerage",
+    "description": "Save a searchable offline wiki as a ZIP archive on Windows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "octillerage/wiki-export"
+  },
+  {
     "id": "astra-sky-claude",
     "name": "Astra Sky",
     "author": "cryptain",
     "description": "Explore notes as stars on a 3D planet, follow connections through it, and record a tour of your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aduritespirit/astra-sky"
+  },
+  {
+    "id": "armageddon-graph",
+    "name": "Armageddon Graph",
+    "author": "Mahdi Valizadeh",
+    "description": "Cinematic 3D knowledge graph with Big Bang intro animation, Galactic Cosmos & Bio-Luminescent Neural Network styles, spherical glowing nodes, Obsidian tag color sync, and live manual controls. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "white-wolf-dv/armageddon-graph"
+  },
+  {
+    "id": "journal-prayer",
+    "name": "Journal and Prayer",
+    "author": "Josias Strobel",
+    "description": "Daily journal with sections, calendar and search, plus prayer lists with rounds and answered prayers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "josiastrobel/journal-prayer"
+  },
+  {
+    "id": "blind-link",
+    "name": "Blind Link",
+    "author": "phoenixbirdy",
+    "description": "Create links and embeds that stay hidden from Graph view. Keep regular links for the connections that matter, and use blind links for easy navigation between secondary notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "phoenixbirdy/blind-link"
+  },
+  {
+    "id": "prosper-social",
+    "name": "Prosper Social",
+    "author": "Tom Lemarchand",
+    "description": "Send your notes to Prosper Social as article drafts, with headings, lists, links and formatting. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "prosper-social/obsidian-prosper-social"
+  },
+  {
+    "id": "cult-canvas-plus",
+    "name": "Cult Canvas Plus",
+    "author": "Mil_leR",
+    "description": "Whiteboard canvas with auto-snapping arrows, self-healing collapsed Scheme links callouts in Markdown notes, arrow-label relations, JSON graph export, and mobile support. Fork of Cult Canvas. Needs Advanced Canvas. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lmillerl/obsidian-cult-canvas-plus"
+  },
+  {
+    "id": "larprary",
+    "name": "Larprary",
+    "author": "echo4eva",
+    "description": "Save links, posts, videos, PDFs and EPUBs as plain notes in your vault, then browse, read and annotate them in a table or on a visual wall. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "echo4eva/larprary"
+  },
+  {
+    "id": "classbinder",
+    "name": "Classbinder",
+    "author": "Niklas Teich",
+    "description": "Grade book for teachers: record grades per class and subject, calculate term grades exactly and explain every result. Everything stays local in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cmb-teich/obsidian-classbinder"
+  },
+  {
+    "id": "persian-birthdays",
+    "name": "Persian Birthdays",
+    "author": "singhaf9270",
+    "description": "Displays and reminds upcoming Jalali birthdays at the bottom of the Persian Calendar panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/persian-birthday"
+  },
+  {
+    "id": "cryptomator-symlink-fix",
+    "name": "Cryptomator Symlink Fix",
+    "author": "wogong",
+    "description": "Show folders linked from a Cryptomator mount on Windows, which otherwise stay hidden in the file explorer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wogong/obsidian-cryptomator-symlink-fix"
+  },
+  {
+    "id": "heading-ticks",
+    "name": "Heading Ticks",
+    "author": "necromanceren",
+    "description": "A slim rail of tick marks on the left edge of the editor: one tick per H1-H3 heading. Hover a tick for a preview of the section, click it to jump straight to the heading. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "necromanceren/heading-ticks"
   }
 ]
