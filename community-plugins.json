@@ -1176,13 +1176,6 @@
     "repo": "oen/liquid-template"
   },
   {
-    "id": "metaedit",
-    "name": "MetaEdit",
-    "author": "chhoumann",
-    "description": "Manage your metadata.",
-    "repo": "chhoumann/MetaEdit"
-  },
-  {
     "id": "obsidian-static-file-server",
     "name": "Static File Server",
     "author": "elias-sundqvist",
@@ -60196,7 +60189,7 @@
     "id": "colors-for-folders-files-and-tabs",
     "name": "Colors for Folders Files and Tabs",
     "author": "jhojanl",
-    "description": "Bring your vault to life with custom folder colors that flow to files and tab icons. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Color a folder, and its files and tab icons follow. Bring your vault to life with a custom palette, colored file explorer icons and matching tabs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jhojanl/obsidian-plugin-colors-for-folders-files-and-tabs"
   },
   {
@@ -63119,13 +63112,6 @@
     "repo": "zarnuq/HTMLWorks"
   },
   {
-    "id": "sports",
-    "name": "Sports",
-    "author": "Trainvent",
-    "description": "Synchronize your training from spreadsheets and turn it into calendars, workout logs, and goal notes, with optional Garmin Connect support. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "trainvent/obsidian-sports-plugin-releases"
-  },
-  {
     "id": "theme-view-studio",
     "name": "Theme View Studio",
     "author": "rosswang",
@@ -64341,7 +64327,7 @@
     "name": "Stellar Graph 3D",
     "author": "noekk-werft",
     "description": "Explore your notes as a glowing 3D galaxy: comets along links, time travel, spiral mode, routes, constellations and more. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "thor040175/stellar-graph-3d"
+    "repo": "noekk-werft/stellar-graph-3d"
   },
   {
     "id": "outlook-drop-importer",
@@ -65545,7 +65531,7 @@
     "name": "DSGVO Guard",
     "author": "noekk-werft",
     "description": "Find personal data such as IBANs, tax IDs and API keys in your vault, redact it with a single undo, and block risky Git commits. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "thor040175/dsgvo-guard"
+    "repo": "noekk-werft/dsgvo-guard"
   },
   {
     "id": "solo-oracle",
@@ -69774,13 +69760,6 @@
     "author": "LLLLAAAA",
     "description": "Compare local notes with a WebDAV folder and inspect content conflicts without changing your files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "llllaaaa2333/vault-content-sync"
-  },
-  {
-    "id": "icon-file-type",
-    "name": "Icon File Type",
-    "author": "Nuno Ricardo",
-    "description": "Show file-type icons in the file explorer for Office documents, PDFs, images, audio, video, archives and code files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nunomotaricardo/obsidian-icon-file-type"
   },
   {
     "id": "wikiwurzel",
@@ -83477,7 +83456,7 @@
   {
     "id": "epub-reader",
     "name": "EPUB File Reader",
-    "author": "Juan Adolfo Bustillos Alatorre",
+    "author": "juadolfob",
     "description": "Read EPUB books in Obsidian on desktop and mobile, shown the way the book is made, with your reading place saved in the vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "juadolfob/obsidian-epub-reader"
   },
@@ -83682,7 +83661,7 @@
     "name": "Argus Graph",
     "author": "noekk-werft",
     "description": "A focus graph shaped like an eye: the active note is the pupil, its links and backlinks glow as fibres with light flowing in link direction. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "thor040175/argus-graph"
+    "repo": "noekk-werft/argus-graph"
   },
   {
     "id": "web-three-coverage-crypto",
@@ -84067,7 +84046,7 @@
     "name": "Blendwerk",
     "author": "noekk-werft",
     "description": "Manage parts, assemblies, parts lists and drawings of Blender projects, with a structure tree, 3D views and revision comparison. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "thor040175/blendwerk"
+    "repo": "noekk-werft/blendwerk"
   },
   {
     "id": "opal-tools",
@@ -85162,6 +85141,13 @@
     "repo": "misterg3079/vault-home"
   },
   {
+    "id": "korean-book-search-yes-twenty-four",
+    "name": "Korean Book Search YES24",
+    "author": "shin-young-in",
+    "description": "Search YES24 for the book in a note's title, pick the edition from the results, and fill the note's frontmatter with its details. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "younginshin115/korean-book-search-yes24"
+  },
+  {
     "id": "ai-context-markdown-bundle",
     "name": "AI Context and Markdown Bundle Exporter",
     "author": "Yuktix Labs",
@@ -85218,6 +85204,13 @@
     "repo": "founden-bot/slashtype-obsidian"
   },
   {
+    "id": "markdown-plus",
+    "name": "Markdown Plus",
+    "author": "Muhtasham Nawr al-Mahmud",
+    "description": "Numbered figures and references, citations, attributes, containers, richer lists and tables, and localized numbers for Obsidian notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mnalmahmud/obsidian-markdown-plus"
+  },
+  {
     "id": "soc-desk",
     "name": "SOC Desk",
     "author": "Mohammed Farhan Aslam",
@@ -85230,5 +85223,40 @@
     "author": "Yona",
     "description": "Color folders and nested branches in the file explorer. Choose from 20 styles or match icon colors from Iconic. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "whoisyonaa/folderful"
+  },
+  {
+    "id": "tabletop-print",
+    "name": "Tabletop Print",
+    "author": "Daniel",
+    "description": "Print battle maps at true 1-inch scale across several pages, and turn token art into paper minis, as PDFs in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "plain-shop-tools/tabletop-print"
+  },
+  {
+    "id": "polaris-planner",
+    "name": "Polaris Planner",
+    "author": "edgeshift",
+    "description": "Show today's tasks together with the one-year goal they lead to. Japanese interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kuma8088/obsidian-polaris-planner"
+  },
+  {
+    "id": "places-maptoolkit",
+    "name": "Places - Maptoolkit",
+    "author": "bobstanton",
+    "description": "Use Maptoolkit vector maps in Places. Add an API key for search, elevation, routing and track matching. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/places-maptoolkit"
+  },
+  {
+    "id": "places-overture",
+    "name": "Places - Overture Maps",
+    "author": "bobstanton",
+    "description": "Search Overture Maps by name or coordinates and query local place data with VaultQuery. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/places-overture"
+  },
+  {
+    "id": "shelf-sync",
+    "name": "Shelf Sync",
+    "author": "Anej Lah",
+    "description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "adonnisss/shelf-sync"
   }
 ]
