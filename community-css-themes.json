@@ -7610,13 +7610,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Mex",
-    "author": "高树魏",
-    "repo": "emanon4/obsidian-mex-theme",
-    "screenshot": "screenshot.png",
-    "modes": ["light"]
-  },
-  {
     "name": "Monograph",
     "author": "baguma03",
     "repo": "baguma03/obsidian-theme-monograph",
@@ -8199,7 +8192,7 @@
   },
   {
     "name": "skepvox",
-    "author": "Thiago Oliveira",
+    "author": "skepvox",
     "repo": "skepvox/obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
@@ -8231,5 +8224,47 @@
     "repo": "chandlertee/obsidian-theme-1bit",
     "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Blue Topaz x ITS",
+    "author": "洛",
+    "repo": "taotaoleju/obsidian-blue-topaz-x-its",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Saori Neobrutalism",
+    "author": "Saori",
+    "repo": "innerwork-saori/obsidian-saori-neobrutalism",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Saori Sticky",
+    "author": "Saori",
+    "repo": "innerwork-saori/obsidian-saori-sticky",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Fluent Islands",
+    "author": "Justinian Erdmier",
+    "repo": "justinianerdmier/Erdmier.ObsidianTheme.FluentIslands",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Saori Retro Messenger",
+    "author": "Saori",
+    "repo": "innerwork-saori/obsidian-saori-retro-messenger",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["light"]
+  },
+  {
+    "name": "Saori Green Bubble",
+    "author": "Saori",
+    "repo": "innerwork-saori/obsidian-saori-green-bubble",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark"]
   }
 ]
