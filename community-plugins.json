@@ -26568,7 +26568,7 @@
     "id": "iso-me-maps",
     "name": "Whereday Maps",
     "author": "codybontecou",
-    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads Google Timeline, GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "codybontecou/whereday-maps"
   },
   {
@@ -29855,6 +29855,13 @@
     "repo": "banbianzhang/Image-insert-hotkey"
   },
   {
+    "id": "system-recording",
+    "name": "System Recording",
+    "author": "Yuto Takagi",
+    "description": "Record system audio (Zoom, Meet, Teams) and save as M4A in your vault - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yut0takagi/obsidian-system-recording"
+  },
+  {
     "id": "copsilot",
     "name": "Co-Ober",
     "author": "player-Muteki",
@@ -30130,8 +30137,8 @@
   {
     "id": "sage",
     "name": "Sage",
-    "author": "networkgestalt",
-    "description": "Generate linked concept notes from selected text in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "author": "nicholasjroy",
+    "description": "Generate linked concept notes from selected text using the Anthropic API. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nicholasjroy/obsidian-sage"
   },
   {
@@ -31463,13 +31470,6 @@
     "author": "usero2-endofday",
     "description": "An Obsidian plugin that superpowers your native File Explorer (Navigate Pane) with advanced features like inline heading navigation, powerful multi-term filtering, custom icons, and extensive appearan - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "usero2/obsidian-plugins-enhance-navigate-pane"
-  },
-  {
-    "id": "name-guard",
-    "name": "NameGuard",
-    "author": "astroyhs",
-    "description": "Strictly enforce vault-wide unique note names. Blocks new notes (and moves/renames) that would collide with an existing name, so shortest-format links are never silently rewritten. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "astroyhs/NameGuard"
   },
   {
     "id": "csv-tsv-viewer",
@@ -59682,6 +59682,13 @@
     "repo": "schoettle-cmd/caldera"
   },
   {
+    "id": "vtable",
+    "name": "Vtable",
+    "author": "vmsimab",
+    "description": "Create and edit enhanced tables within native Markdown documents, featuring unique functions such as cell merging. Convert between Markdown and HTML formats whilst ensuring a smooth editing experience - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ming145/Vtable"
+  },
+  {
     "id": "clarity-ledger",
     "name": "Clarity Ledger",
     "author": "kelon0522",
@@ -63609,13 +63616,6 @@
     "repo": "jrayas/type-to-remember"
   },
   {
-    "id": "paragraph-enter",
-    "name": "Paragraph Enter",
-    "author": "Michael",
-    "description": "Press Enter once to start a new paragraph, and use Shift-Enter for a line break. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/paragraph-enter"
-  },
-  {
     "id": "graph-wallpaper",
     "name": "Graph Wallpaper",
     "author": "Kibeom Lee",
@@ -64339,7 +64339,7 @@
   {
     "id": "stellar-graph",
     "name": "Stellar Graph 3D",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Explore your notes as a glowing 3D galaxy: comets along links, time travel, spiral mode, routes, constellations and more. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/stellar-graph-3d"
   },
@@ -65543,7 +65543,7 @@
   {
     "id": "dsgvo-guard",
     "name": "DSGVO Guard",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Find personal data such as IBANs, tax IDs and API keys in your vault, redact it with a single undo, and block risky Git commits. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/dsgvo-guard"
   },
@@ -66022,13 +66022,6 @@
     "author": "Elliott Park",
     "description": "Learn the basics and build your first LLM Wiki with a pixel cat that walks your workspace, points at what to click, waits until you have done it and helps if you get stuck. No AI key needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elliott-json-park/obsidian-llm-wiki-tutor"
-  },
-  {
-    "id": "github-sync-zev",
-    "name": "GitHub Sync - Zev",
-    "author": "Zev",
-    "description": "Connect GitHub folders, sync notes offline, and save standalone vaults with linked Markdown reading views. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "princewth/Obsidian-GitHub_Sync_Zev"
   },
   {
     "id": "qing-shan-typora",
@@ -68145,13 +68138,6 @@
     "repo": "kovalevtech/obsidian-rock-sync"
   },
   {
-    "id": "lecture-companion",
-    "name": "Lecture Companion",
-    "author": "Tony Peonio",
-    "description": "Record lectures with live local transcription (whisper.cpp), pull the day's slides from Canvas LMS, and summarize with Ollama into your course notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tonypeonio/obsidian-lecture-companion"
-  },
-  {
     "id": "permanent-links",
     "name": "Permanent Links",
     "author": "Michael Naumov",
@@ -68442,7 +68428,7 @@
     "id": "avificator",
     "name": "AVIFicator",
     "author": "wflm",
-    "description": "Convert images you add to notes to AVIF with ImageMagick, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert added images to AVIF and rename them by note title and date. Requires ImageMagick. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wflm/obsidian-avificator"
   },
   {
@@ -73106,13 +73092,6 @@
     "author": "Keylime",
     "description": "Turn obsidian into your ultimate local first conlanger's toolkit. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "keylimevi/Langscape"
-  },
-  {
-    "id": "duo-optimize",
-    "name": "Duo Optimize",
-    "author": "GINJILISM",
-    "description": "Fixes for Obsidian Mobile on foldable phones like iPhone Duo: tap protection for the sidebar swipe, a layout guard for phone/tablet mode mix-ups, a hideable tab bar with floating buttons, and per-device settings. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ginjilism/duo-optimize"
   },
   {
     "id": "pineapple-english",
@@ -81137,13 +81116,6 @@
     "repo": "leekh4232/obsidian-masthead-controls"
   },
   {
-    "id": "orrery-smoked-prism",
-    "name": "Orrery Smoked Prism",
-    "author": "air_yan",
-    "description": "Apply a smoked optical UI with cosmic horizon aurora, prismatic cursor rim lighting, and a local vault analytics dashboard with a knowledge orbit map. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "air-yan/orrery-smoked-prism"
-  },
-  {
     "id": "outline-selection",
     "name": "Outline Selection",
     "author": "chichichichichichi",
@@ -82134,7 +82106,7 @@
     "id": "cipher-sync",
     "name": "Cipher Sync",
     "author": "Denis Kudinov",
-    "description": "Give your AI agents your vault over MCP, even with your devices off, and sync it across devices in real time: self-hosted, end-to-end encrypted, through your own zero-knowledge server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your vault across devices in real time and give your AI agents access to it over MCP. Self-hosted, end-to-end encrypted: your server cannot read the notes unless you turn AI access on. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/cipher-sync"
   },
   {
@@ -82169,7 +82141,7 @@
     "id": "xiaozhitiao",
     "name": "Xiaozhitiao - Note to Image",
     "author": "Yuanfou (元否)",
-    "description": "Export Markdown notes as a bookmarked PDF, a long PNG or JPG, or paginated cards for Xiaohongshu. Copy selected text as an image or save selected passages as a PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export Markdown notes as images to share: a long PNG or JPG, or paginated cards for Xiaohongshu (RedNote). Copy selected text as an image. Save notes as a bookmarked PDF, or selections as a PDF. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yuanfoudev/obsidian-xiaozhitiao"
   },
   {
@@ -82913,13 +82885,6 @@
     "author": "glow",
     "description": "Use Pretty Properties colors in Bases group headings and show compact dates, link labels, and group counts in Bases views. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hibernalglow/obsidian-pretty-bases-groups"
-  },
-  {
-    "id": "hwpx-export",
-    "name": "HWPX Export",
-    "author": "Nanika Studio",
-    "description": "Export notes to real Hancom Hangul .hwpx (OWPML 1.x) files, fully offline. Free: current note export. Pro: batch folders, wikilink/syntax cleanup, frontmatter table, and font/margin presets. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nanikastudio/obsidian-hwpx-export"
   },
   {
     "id": "confirm-move",
@@ -83715,7 +83680,7 @@
   {
     "id": "argus-graph",
     "name": "Argus Graph",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "A focus graph shaped like an eye: the active note is the pupil, its links and backlinks glow as fibres with light flowing in link direction. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/argus-graph"
   },
@@ -84100,7 +84065,7 @@
   {
     "id": "blendwerk",
     "name": "Blendwerk",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Manage parts, assemblies, parts lists and drawings of Blender projects, with a structure tree, 3D views and revision comparison. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/blendwerk"
   },
@@ -84752,7 +84717,7 @@
     "id": "bases-folio",
     "name": "Bases Folio",
     "author": "Dylan Joya",
-    "description": "Create interactive Gantt timelines and export styled PDF, Excel (.xlsx), HTML, SVG, and CSV reports from Bases on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Plan projects inside Bases with an interactive Gantt, synced Kanban board, dependencies, workload heatmap, and PDF, Excel (.xlsx), HTML, SVG, PNG, CSV, and Calendar (.ics) exports. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "drylson/bases-folio"
   },
   {
@@ -84945,6 +84910,13 @@
     "repo": "semiquant/obsidian-right-column"
   },
   {
+    "id": "practical-pkm-wrapped",
+    "name": "Practical PKM Wrapped",
+    "author": "Mike Schmitz",
+    "description": "Your year in your vault: notes, words, streaks, links and your note-taking personality, with a card you can share. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobbleheadjoe/vault-wrapped"
+  },
+  {
     "id": "sky-layer",
     "name": "Sky Layer",
     "author": "LaRosa Johnson",
@@ -85011,7 +84983,7 @@
     "id": "avificator-standalone",
     "name": "AVIFicator Standalone",
     "author": "wflm",
-    "description": "Convert images you add to notes to AVIF on desktop and mobile without installing anything else, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert added images to AVIF and rename them by note title and date. Works on desktop and mobile with no ImageMagick needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wflm/obsidian-avificator-standalone"
   },
   {
@@ -85027,6 +84999,13 @@
     "author": "chenyr",
     "description": "Browse folders, revisit notes and write daily entries from a customizable island home with animal companions. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "chenyueru13579-pie/knowledge-island-home"
+  },
+  {
+    "id": "booksark",
+    "name": "BooksArk",
+    "author": "noah-tran",
+    "description": "Export a note or a folder of notes as an EPUB ebook, with pictures, links, and footnotes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noah-tran/booksark-obsidian"
   },
   {
     "id": "expand-sidebars-outward",
@@ -85160,5 +85139,96 @@
     "author": "orchidboy92jerry",
     "description": "Overlay live multi-agent read/write pulse beams and real bot avatars directly onto Obsidian's native Graph View. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "orchidboyjerry-coder/bigbboy-agent-pulse-ui"
+  },
+  {
+    "id": "gitweave",
+    "name": "GitWeave",
+    "author": "posido",
+    "description": "Sync vault folders or your entire vault with GitHub, GitLab, and Forgejo repositories using atomic commits, secret scanning, visual diffs, and note history. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "posido/GitWeave"
+  },
+  {
+    "id": "jhola",
+    "name": "Jhola",
+    "author": "Abu Huraira",
+    "description": "Instant QR-code millisecond LAN sync and AES-256-GCM encrypted vault transfer between Desktop and Mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhme9-cmyii44/jhola-obsidian-plugin"
+  },
+  {
+    "id": "shelf-home",
+    "name": "Vault Home",
+    "author": "Grant Floyd",
+    "description": "Turn your vault into a library. Your topics become books on a shelf, and a calm home screen brings back today's note, forgotten ideas, and the topics you've left alone too long. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "misterg3079/vault-home"
+  },
+  {
+    "id": "ai-context-markdown-bundle",
+    "name": "AI Context and Markdown Bundle Exporter",
+    "author": "Yuktix Labs",
+    "description": "Bundle notes, folders, and [[wikilinks]] into one token-counted Markdown or XML prompt for ChatGPT, Claude, and Gemini — 100% locally with API secret redaction. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yuktixlabs/ai-context-markdown-bundle"
+  },
+  {
+    "id": "mind-sweeper",
+    "name": "Mind Sweeper",
+    "author": "ug-kitamura",
+    "description": "Edit notes as a mind map. Headings, lists and text become nodes, and every change is written straight back to the Markdown file. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ug-kitamura/mind-sweeper"
+  },
+  {
+    "id": "fieldmerge",
+    "name": "Fieldmerge",
+    "author": "Paperwork Tools",
+    "description": "Fill your own Word (.docx) templates from note properties: invoice, contract, letter or certificate. Free one note at a time. Paid mail merge covers a folder or base. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ahulax/fieldmerge"
+  },
+  {
+    "id": "paper-sets",
+    "name": "Paper Sets",
+    "author": "Paperwork Tools",
+    "description": "Turn exam, test or quiz questions in a note into a printable Word (.docx) paper or worksheet with an answer key. One paper and its key are free. A license unlocks shuffled versions A to F. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ahulax/paper-sets"
+  },
+  {
+    "id": "glasspane",
+    "name": "Glasspane",
+    "author": "Sapphire",
+    "description": "Put refractive glass with its own wallpaper behind the notes you pick, and shape the look of the rest of the workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sapphirealpha/glasspane"
+  },
+  {
+    "id": "yap-voice-dictation",
+    "name": "Yap",
+    "author": "Founden",
+    "description": "Local on-device voice dictation and vault audio transcription with custom words and note-title spelling. No API key or cloud upload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "founden-bot/yap-obsidian"
+  },
+  {
+    "id": "prisme",
+    "name": "Prisme",
+    "author": "Pedro Azevedo",
+    "description": "Integrated elements, like the rays in a prism. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pedromagnobr/prisme"
+  },
+  {
+    "id": "slashtype",
+    "name": "Slashtype",
+    "author": "Founden",
+    "description": "Expand /keyword text snippets in your notes and optionally sync one library across desktop, browser, and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "founden-bot/slashtype-obsidian"
+  },
+  {
+    "id": "soc-desk",
+    "name": "SOC Desk",
+    "author": "Mohammed Farhan Aslam",
+    "description": "Case board, shift handover, indicator lookup, threat intel and phishing analysis for daily SOC work. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "m0farhan/SOC-Desk"
+  },
+  {
+    "id": "folderful",
+    "name": "Folderful",
+    "author": "Yona",
+    "description": "Color folders and nested branches in the file explorer. Choose from 20 styles or match icon colors from Iconic. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "whoisyonaa/folderful"
   }
 ]
