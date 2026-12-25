@@ -7535,7 +7535,7 @@
     "id": "backlink-cache",
     "name": "Backlink Cache",
     "author": "Michael Naumov",
-    "description": "Points to its successor, Advanced Metadata Cache, and does nothing else.",
+    "description": "Deprecated: install Advanced Metadata Cache instead. Points to it and does nothing else.",
     "repo": "mnaoumov/obsidian-backlink-cache"
   },
   {
@@ -9114,13 +9114,6 @@
     "repo": "onesvat/obsidian-pomodoro-planner"
   },
   {
-    "id": "bookfusion",
-    "name": "BookFusion",
-    "author": "bookfusion",
-    "description": "Import your PDF highlights & annotations from BookFusion into your vault.",
-    "repo": "bookfusion/obsidian-plugin"
-  },
-  {
     "id": "mxmind",
     "name": "Mxmind Mindmap",
     "author": "webceoboy",
@@ -9625,13 +9618,6 @@
     "repo": "ryanhalliday/obsidian-reverse-prompter"
   },
   {
-    "id": "current-folder-notes-pamphlet",
-    "name": "Current Folder Notes",
-    "author": "Pamela",
-    "description": "Shows a list of notes in the current folder, and allows you to filter the titles to include or exclude notes.",
-    "repo": "caffa/Obsidian-Current-Folder-Note-Display-Plugin"
-  },
-  {
     "id": "univer",
     "name": "Univer",
     "author": "dream-num",
@@ -10113,6 +10099,13 @@
     "author": "alincoop",
     "description": "Generate simple ASCII charts.",
     "repo": "alincoop/obsidian-tinychart"
+  },
+  {
+    "id": "note-chain",
+    "name": "Note Chain",
+    "author": "zigholding",
+    "description": "Thoughts as river, notes as chain. Add prev and next notes to a notes, and order files by the chain in File Explorer.",
+    "repo": "zigholding/obsidian-notechain-plugin"
   },
   {
     "id": "s3agle",
@@ -14532,13 +14525,6 @@
     "repo": "shumadrid/obsidian-git-changelog"
   },
   {
-    "id": "xiaohongshu-importer",
-    "name": "Xiaohongshu Importer",
-    "author": "bnchiang96",
-    "description": "Import Xiaohongshu (RedNote) notes with media and categorization.",
-    "repo": "bonchiang96/xiaohongshu-importer"
-  },
-  {
     "id": "node-factor",
     "name": "Node Factor",
     "author": "calfmoon",
@@ -14733,13 +14719,6 @@
     "author": "slateblua",
     "description": "Get MathJax syntax suggestions from natural language.",
     "repo": "slateblua/mathtype"
-  },
-  {
-    "id": "progress-tracker",
-    "name": "ProgressTracker",
-    "author": "vannamhh",
-    "description": "Track task completion with a visual progress bar in your sidebar, auto update column Kanban",
-    "repo": "vannamhh/progress-tracker"
   },
   {
     "id": "easy-copy",
@@ -34548,7 +34527,7 @@
     "id": "pencil",
     "name": "Pencil",
     "author": "rcanand",
-    "description": "Infinite whiteboard for handwriting with Apple Pencil. Supports pencils, erasers, colors, and works on iPad, desktop, and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Handwrite and sketch with Apple Pencil, stylus, mouse, or finger, on an infinite whiteboard or directly inside your notes. Export drawings to PDF, PNG, or SVG. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rcanand/obsidian-pencil"
   },
   {
@@ -38568,6 +38547,13 @@
     "author": "Dylan Wright",
     "description": "Render lazy lookbacks of any daily-note section from previous years, months, or custom intervals — collapsed until expanded, far lighter than native embeds. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dyllonwright/Obsidian-Daily-Note-Lookback-Plugin"
+  },
+  {
+    "id": "slop-chop",
+    "name": "slop-chop",
+    "author": "dcadolph",
+    "description": "Chop AI slop from your notes. The rules engine runs locally in the app; your text never leaves the vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dcadolph/slop-chop-obsidian"
   },
   {
     "id": "workbuddian",
@@ -46221,6 +46207,13 @@
     "repo": "albertaizic/obsidian-issues"
   },
   {
+    "id": "pokemon-collection",
+    "name": "Pokemon Collection Manager",
+    "author": "erni",
+    "description": "Manage a Pokémon TCG collection inside your vault using the TCGdex API. Search cards, track variants, prices and view a dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "erni0k/PokeObsidian"
+  },
+  {
     "id": "gdrive-bisync",
     "name": "OmniSync GDrive",
     "author": "donespeak",
@@ -52537,7 +52530,7 @@
   {
     "id": "note-snapshots",
     "name": "Note Snapshots",
-    "author": "Aphasia",
+    "author": "aphasialog",
     "description": "Per-note version control with meaningful history. Save snapshots with names, diffs, and all attachments. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aphasialog/obsidian-note-snapshots"
   },
@@ -54085,14 +54078,14 @@
     "id": "typography-as-you-type",
     "name": "Typography as You Type",
     "author": "siulved54",
-    "description": "Converts quotes to curly quotes, dashes to en and em dashes, and periods to an ellipsis as you type. Substitutions keep out of code, math, wikilinks, frontmatter and URLs, and Backspace right afterwards restores exactly what you typed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn straight quotes, double hyphens and three dots into real typography as you type. Your code stays untouched, and Backspace undoes it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/smart-typography-plugin"
   },
   {
     "id": "text-format",
     "name": "Text Case and Cleanup",
     "author": "siulved54",
-    "description": "Converts the selection between upper, lower, title, sentence and capitalized case, or cycles through them. Also joins wrapped lines, rejoins words split across a line break, strips invisible characters and turns links into plain text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Fix one line and apply the same fix to the rest. Change case, clean up text pasted from a PDF, sort lines and tidy whole notes in one step. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/text-format"
   },
   {
@@ -54848,7 +54841,7 @@
     "id": "section-numbering",
     "name": "Section Numbering",
     "author": "siulved54",
-    "description": "Numbers your headings as an outline (1, 1.1, 1.2) and renumbers them when sections move. Links to a renumbered heading, in the note and across the vault, are rewritten so they keep working. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Number your headings (1, 1.1, 1.2) and keep them right when you move sections. Links keep working, and your notes can stay untouched. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/section-numbering"
   },
   {
@@ -57438,7 +57431,7 @@
     "id": "update-radar",
     "name": "Update Radar",
     "author": "siulved54",
-    "description": "Checks your installed community add-ons for updates in the background, shows release notes and flags abandoned ones. A successor to the unmaintained Update Tracker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Update your community add-ons without fear: see what changes first, go back in one click if something breaks, and spot the abandoned ones. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/community-update-checker"
   },
   {
@@ -57809,7 +57802,7 @@
     "id": "dataview-to-bases",
     "name": "Dataview to Bases",
     "author": "siulved54",
-    "description": "Convert Dataview queries into Bases blocks, and report which queries in your vault can be converted. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert Dataview queries into native Bases tables in one step, and see which ones in your vault can move. Undo brings the original back. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/dataview-to-bases"
   },
   {
@@ -62492,7 +62485,7 @@
     "id": "book-studio",
     "name": "Book Studio",
     "author": "siulved54",
-    "description": "Turn notes into a print-ready paperback PDF and an EPUB 3, entirely on your device. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn your notes into a real book: a print-ready paperback PDF and an EPUB for ebook stores. Your manuscript never leaves your device. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/book-studio"
   },
   {
@@ -66171,13 +66164,6 @@
     "repo": "maggiewyzw/obsidian-gcal-daily"
   },
   {
-    "id": "logseq-style-tasks",
-    "name": "Logseq Style Tasks",
-    "author": "马自立",
-    "description": "Keyword tasks for Logseq-style journals: todos: blocks, priority shorthand, keyword cycle groups with their own hotkeys, animated keyword icons and task sounds. A fork of TODOseq. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matsurimw/logseq-style-tasks"
-  },
-  {
     "id": "word-exporter",
     "name": "Word Exporter",
     "author": "Isaac Behrens",
@@ -68330,7 +68316,7 @@
     "id": "papersync",
     "name": "Papersync",
     "author": "Papersync",
-    "description": "Sync handwritten scans from Google Drive, iCloud Drive, or any synced folder into your vault as Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn handwritten pages into Markdown notes. The Papersync app reads handwriting with AI (OCR). Each scan syncs from Google Drive, iCloud Drive, Dropbox, OneDrive, Syncthing, or any synced folder. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "papersync/obsidian-papersync"
   },
   {
@@ -75617,7 +75603,7 @@
     "id": "book-props",
     "name": "Book Props",
     "author": "YukiItoh",
-    "description": "Keep one note per book with editions, ownership, and wishes, and check them on bookstore pages through the companion browser extension. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep one note per book with editions, ownership, and wishes, and check them on Japanese bookstore pages through the companion browser extension. The interface is in Japanese. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yukiito1999/book-props"
   },
   {
@@ -82183,7 +82169,7 @@
     "id": "cipher-sync",
     "name": "Cipher Sync",
     "author": "Denis Kudinov",
-    "description": "Sync your vault across devices in real time through your own server, with end-to-end encryption and access for your AI agents over MCP. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Give your AI agents your vault over MCP, even with your devices off, and sync it across devices in real time: self-hosted, end-to-end encrypted, through your own zero-knowledge server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/cipher-sync"
   },
   {
@@ -82267,7 +82253,7 @@
     "id": "icon-atlas",
     "name": "Icon Atlas",
     "author": "Denis Kudinov",
-    "description": "Icons for files and folders from a curated collection of over 20,000 icons in twelve packs. Folders and file types get fitting icons automatically. Everything is bundled and works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Folder icons and file icons from a curated collection of over 20,000 in twelve packs. Fitting icons appear automatically; pick any other yourself or let your AI agent set it. Bundled, works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/icon-atlas"
   },
   {
@@ -84269,7 +84255,7 @@
     "id": "visual-problem-solving-frameworks",
     "name": "Visual Problem-Solving Frameworks",
     "author": "Takuro Niitsuma",
-    "description": "Turn bullet lists into problem-solving frameworks (issue trees, concept maps with causal loops, fishbones, funnels, concentric circles, cycles and 2×2 matrices) and edit them from either the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn bullet lists into issue trees, concept maps with causal loops, fishbones, funnels, concentric circles, cycles, 2×2 matrices and Venn diagrams, and edit them from the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "otakumesi/obsidian-visual-problem-solving-frameworks"
   },
   {
@@ -84535,7 +84521,7 @@
     "id": "blind-link",
     "name": "Blind Link",
     "author": "phoenixbirdy",
-    "description": "Create links and embeds that stay hidden from Graph view. Keep regular links for the connections that matter, and use blind links for easy navigation between secondary notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep your Graph view clean and focused. Use regular links for core structure, and blind links for associative navigation - following your thought flow without noise. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "phoenixbirdy/blind-link"
   },
   {
@@ -84826,11 +84812,32 @@
     "repo": "zhenghaomao59-boop/obsidian-share-as-html"
   },
   {
+    "id": "lumon-view",
+    "name": "Lumon View",
+    "author": "Muaz Ahmed",
+    "description": "A Severance-inspired workstation for your vault. Explore notes as a zoomable CRT field, with folders as department bins. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "molarmuaz/lumon-view"
+  },
+  {
     "id": "drive-image-viewer",
     "name": "google-drive-image-viewer",
     "author": "朱騏 (Chi Chu)",
     "description": "View private Google Drive photos in your notes without saving image attachments to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vizance/google-drive-image-viewer"
+  },
+  {
+    "id": "emberwick-search",
+    "name": "Emberwick Search",
+    "author": "johnnyjack123",
+    "description": "Adds semantic matches from the local Emberwick Runtime to the search pane: notes that match the meaning, not only the words. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johnnyjack123/emberwick-search"
+  },
+  {
+    "id": "page-styles",
+    "name": "Page Styles",
+    "author": "wotmccr",
+    "description": "Give any note or folder its own look: pick a style from the right-click menu, or let an AI agent write one as a plain CSS file. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wotmccr/page-styles"
   },
   {
     "id": "chinese-super-studio",
@@ -84842,7 +84849,7 @@
   {
     "id": "save-external-file",
     "name": "Save External File",
-    "author": "ela",
+    "author": "qpooi",
     "description": "Save externally opened files and Markdown attachments into the current vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "qqeopp/obsidian-save-external-file"
   },
@@ -84999,5 +85006,47 @@
     "author": "syedalihashmi784",
     "description": "Select a word or sentence to see its translation in a small popup. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "syedalihashmi784/language-peek"
+  },
+  {
+    "id": "ampup-memory",
+    "name": "AmpUp Memory",
+    "author": "AmpUp",
+    "description": "Ask your notes anything. Turns your vault into a memory of dated facts and answers from it, with links to the notes each answer came from. Uses Claude, OpenAI or any compatible API. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fullatron/ampup-memory-obsidian"
+  },
+  {
+    "id": "zdic-lookup",
+    "name": "Zdic Lookup",
+    "author": "denuo",
+    "description": "Look up Chinese characters and words in Zdic from a sidebar, with definitions, pronunciation, and stroke order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "david-yang-hobby/zdic-lookup"
+  },
+  {
+    "id": "claude-mem",
+    "name": "Claude-Mem",
+    "author": "ajsai47",
+    "description": "Search, recall, and save persistent cross-session AI agent memory scoped to your Obsidian vault via the local Claude-Mem worker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ajsai47/obsidian-claude-mem"
+  },
+  {
+    "id": "avificator-standalone",
+    "name": "AVIFicator Standalone",
+    "author": "wflm",
+    "description": "Convert images you add to notes to AVIF on desktop and mobile without installing anything else, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wflm/obsidian-avificator-standalone"
+  },
+  {
+    "id": "diagram-print-pdf",
+    "name": "InkPlot PDF",
+    "author": "aigeeklaogao",
+    "description": "Export Markdown notes to polished A4 PDFs with crisp vector Mermaid diagrams, automatic scaling, repeating table headers, and offline rendering. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "53248550/inkplot-pdf"
+  },
+  {
+    "id": "knowledge-island-home",
+    "name": "Knowledge Island Home",
+    "author": "chenyr",
+    "description": "Browse folders, revisit notes and write daily entries from a customizable island home with animal companions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chenyueru13579-pie/knowledge-island-home"
   }
 ]
