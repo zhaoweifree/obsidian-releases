@@ -44236,7 +44236,7 @@
     "id": "sircatx-toolkit",
     "name": "Sircatx Toolkit",
     "author": "sircatx",
-    "description": "提供阅读模式锁定、行内代码复制等可独立配置的 Obsidian 增强功能。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Search notes by title, alias, property, or pinyin. Set desktop and mobile homepages, add mobile shortcuts, lock Reading view, copy inline code, and track when notes change. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sircatx/sircatx-toolkit"
   },
   {
@@ -44504,13 +44504,6 @@
     "author": "again",
     "description": "朗读当前笔记，或用大模型概括后朗读。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jhm531/obsidian-voice-notes"
-  },
-  {
-    "id": "places-freeroute",
-    "name": "Places - FreeRoute",
-    "author": "bobstanton",
-    "description": "Routing provider for Places using FreeRoute, with directions, isochrones, and track snapping. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bobstanton/places-freeroute"
   },
   {
     "id": "places-geoapify",
@@ -50736,13 +50729,6 @@
     "repo": "vanabel/obsidian-geogebra"
   },
   {
-    "id": "pkm-assistant",
-    "name": "PKM Assistant",
-    "author": "Jakub Dziura",
-    "description": "Build AI agents that live in your vault: persistent memory, skills, sub-agents and MCP tools. Works with local models (Ollama, LM Studio) or cloud providers. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jdhole/pkm-assistant"
-  },
-  {
     "id": "qiaomu-ai-rss",
     "name": "Qiaomu AI RSS",
     "author": "向阳乔木",
@@ -56427,13 +56413,6 @@
     "repo": "slm080913-max/obsidian-word-table-sync"
   },
   {
-    "id": "voice-aloud",
-    "name": "Voice Aloud",
-    "author": "aloneatwar",
-    "description": "逐句朗读笔记：点击句子从该句开始连读，多 TTS 供应商账号，预取 + 哈希缓存无缝衔接，桌面与移动端可用。Read notes aloud sentence by sentence with multi-provider TTS, prefetching and hash-based caching. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "aloneatwar/obsidian-voice-aloud"
-  },
-  {
     "id": "collab-notes",
     "name": "Collab Notes",
     "author": "avtarasov210",
@@ -60051,13 +60030,6 @@
     "author": "miaobo",
     "description": "Minimalist lightweight real-time wpm monitor for Obsidian with stats dashboard - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "atmiaobo/clastic-flow"
-  },
-  {
-    "id": "loose-json",
-    "name": "Loose JSON",
-    "author": "cynthia-ding",
-    "description": "Format loose JSON, copy JavaScript values, decode stringified fields, repair JSON, and extract log data offline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cynthia2023xy/obsidian-loose-json"
   },
   {
     "id": "daymark-chinese-calendar",
@@ -66108,6 +66080,13 @@
     "repo": "maggiewyzw/obsidian-gcal-daily"
   },
   {
+    "id": "logseq-style-tasks",
+    "name": "Logseq Style Tasks",
+    "author": "马自立",
+    "description": "Keyword tasks for Logseq-style journals: todos: blocks, priority shorthand, keyword cycle groups with their own hotkeys, animated keyword icons and task sounds. A fork of TODOseq. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/logseq-style-tasks"
+  },
+  {
     "id": "word-exporter",
     "name": "Word Exporter",
     "author": "Isaac Behrens",
@@ -68122,6 +68101,13 @@
     "author": "Tim Kovalev",
     "description": "Sync your vault through your own server, with full git history, conflict-aware merges and optional MCP access for AI agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kovalevtech/obsidian-rock-sync"
+  },
+  {
+    "id": "lecture-companion",
+    "name": "Lecture Companion",
+    "author": "Tony Peonio",
+    "description": "Record lectures with live local transcription (whisper.cpp), pull the day's slides from Canvas LMS, and summarize with Ollama into your course notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tonypeonio/obsidian-lecture-companion"
   },
   {
     "id": "permanent-links",
@@ -79215,7 +79201,7 @@
     "id": "omd-home",
     "name": "OMD Home",
     "author": "Jacquelin Ruan",
-    "description": "Capture webpages and files as Markdown, then review the saved notes in one Inbox. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Capture webpages and supported files as Markdown, review them in one Inbox, and find the original source. Local-first, with optional AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "omd-local/obsidian-omd-home"
   },
   {
@@ -80183,6 +80169,13 @@
     "author": "lemon695",
     "description": "Trigger allowlisted vault commands from hardware macro decks (MiraBox StreamDock, Stream Deck) with strict focused-window routing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lemon695/obsidian-hardware-deck-bridge"
+  },
+  {
+    "id": "daily-workbench",
+    "name": "Daily Workbench",
+    "author": "beaufang",
+    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "beaufang/daily-workbench"
   },
   {
     "id": "agenda-link",
@@ -81758,13 +81751,6 @@
     "author": "InkCommons",
     "description": "Create and replay handwriting sketches as InkML attachments. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "inkcommons/inkcommons-obsidian"
-  },
-  {
-    "id": "essorn-calendar",
-    "name": "EssorN Calendar",
-    "author": "EssorN",
-    "description": "Plan your day in a sidebar timeline. Create, reschedule, edit, and complete Markdown tasks in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "hhhynnn/EssorN-calendar"
   },
   {
     "id": "slipbox-clusters",
@@ -84532,13 +84518,6 @@
     "repo": "norbertbakk/litbar"
   },
   {
-    "id": "localix-code",
-    "name": "Localix Code",
-    "author": "Localix Lab",
-    "description": "Chat with your coding agents beside your notes: Claude Code, Codex or any agent of the Agent Client Protocol, run by localixd on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "localixai/localix-code"
-  },
-  {
     "id": "life-crumbs",
     "name": "Life Crumbs",
     "author": "zoanun",
@@ -85253,10 +85232,73 @@
     "repo": "bobstanton/places-overture"
   },
   {
+    "id": "community-share-register",
+    "name": "Community Share Register",
+    "author": "Adam Warne",
+    "description": "Manage community society share registers, member records, officers, transactions, reconciliation and local backups. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "adamwarne/community-share-register"
+  },
+  {
     "id": "shelf-sync",
     "name": "Shelf Sync",
     "author": "Anej Lah",
     "description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "adonnisss/shelf-sync"
+  },
+  {
+    "id": "read-faster",
+    "name": "Read Faster",
+    "author": "juadolfob",
+    "description": "A moving highlight that sets your reading pace, over your notes and over books opened with EPUB File Reader. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "juadolfob/obsidian-read-faster"
+  },
+  {
+    "id": "oblish",
+    "name": "vocablab",
+    "author": "Jing",
+    "description": "Look up words in local and web dictionaries, save vocabulary, and practice dictation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nchuyj/Oblish"
+  },
+  {
+    "id": "docready-export",
+    "name": "DocReady Export",
+    "author": "Med Errachak",
+    "description": "Write in Obsidian. Deliver in Word. Export to Word and PDF with embedded notes, [@key] citations, .bib References, and correct Arabic RTL. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "errachakmed-png/docready-export"
+  },
+  {
+    "id": "canvas-overlay",
+    "name": "Canvas Overlay",
+    "author": "onnestly",
+    "description": "Open the original Canvas in a movable desktop overlay with animated reveal and adjustable transparency. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "onnestly/canvas-overlay"
+  },
+  {
+    "id": "canvas-wheel-zoom",
+    "name": "Canvas Wheel Zoom",
+    "author": "onnestly",
+    "description": "Set the native Canvas mouse-wheel behavior to zoom. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "onnestly/canvas-wheel-zoom"
+  },
+  {
+    "id": "miau-decks",
+    "name": "Miau Decks",
+    "author": "miau-apps",
+    "description": "Gerenciador visual de decks de Magic para Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "claralimasilva/miau-decks"
+  },
+  {
+    "id": "font-studio",
+    "name": "Font Studio",
+    "author": "MDfox",
+    "description": "Pair fonts, tune typography for notes and Canvas, and switch between portable presets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mdfox-chaoszone/obsidian-font-studio"
+  },
+  {
+    "id": "ariadne-nsd",
+    "name": "AriadneNSD",
+    "author": "Seil Suh",
+    "description": "Draw and edit Nassi-Shneiderman diagrams (structograms) in your notes. Diagrams are saved as SVG files, so they show as pictures even where the editor is not installed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "reddiana/AriadneNSD"
   }
 ]
