@@ -1176,6 +1176,13 @@
     "repo": "oen/liquid-template"
   },
   {
+    "id": "metaedit",
+    "name": "MetaEdit",
+    "author": "chhoumann",
+    "description": "Manage your metadata.",
+    "repo": "chhoumann/MetaEdit"
+  },
+  {
     "id": "obsidian-static-file-server",
     "name": "Static File Server",
     "author": "elias-sundqvist",
@@ -18928,6 +18935,13 @@
     "repo": "gloamfox/obsidian-smart-scribe"
   },
   {
+    "id": "semantic-auto-linker",
+    "name": "Semantic Auto-Linker",
+    "author": "ysf-ad",
+    "description": "Suggest missing wiki-links, preview graph impact, and explore your vault as a local semantic space. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ysf-ad/semantic-auto-linker"
+  },
+  {
     "id": "vitepress-theme",
     "name": "VitePress Theme",
     "author": "weizwz",
@@ -32525,7 +32539,7 @@
     "id": "lumina",
     "name": "Lumina",
     "author": "Lumina",
-    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, Antigravity, OpenCode, Gemini, OpenAI GPT, Codex, Ollama & Local LLMs. RAG, Semantic Vector Search, Inline Diff, YouTube/PDF/Web Summary, Voice & Tags. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "All-in-one AI assistant for Obsidian (BYOK & Local LLMs). Chat with Claude Code, Gemini, GPT & Ollama, plus local RAG, Deep Research, Daily Note AI, YouTube/PDF summaries, Voice & MCP agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lumina-apps/obsidian-lumina"
   },
   {
@@ -47901,6 +47915,13 @@
     "repo": "jmshinhwa/readystack-obsidian-meeting-notes"
   },
   {
+    "id": "tome-connector",
+    "name": "Tome Connector",
+    "author": "tome-vtt",
+    "description": "Sends statblocks, maps, props, encounters and characters to a Tome server, and compiles a folder of notes into a PDF for its reference library. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tome-vtt/tome-connector"
+  },
+  {
     "id": "justftables",
     "name": "JustFTables",
     "author": "codeforge11",
@@ -56413,6 +56434,13 @@
     "repo": "slm080913-max/obsidian-word-table-sync"
   },
   {
+    "id": "voice-aloud",
+    "name": "Voice Aloud",
+    "author": "aloneatwar",
+    "description": "逐句朗读笔记：点击句子从该句开始连读，多 TTS 供应商账号，预取 + 哈希缓存无缝衔接，桌面与移动端可用。Read notes aloud sentence by sentence with multi-provider TTS, prefetching and hash-based caching. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aloneatwar/obsidian-voice-aloud"
+  },
+  {
     "id": "collab-notes",
     "name": "Collab Notes",
     "author": "avtarasov210",
@@ -63084,6 +63112,13 @@
     "repo": "zarnuq/HTMLWorks"
   },
   {
+    "id": "sports",
+    "name": "Sports",
+    "author": "Trainvent",
+    "description": "Synchronize your training from spreadsheets and turn it into calendars, workout logs, and goal notes, with optional Garmin Connect support. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "trainvent/obsidian-sports-plugin-releases"
+  },
+  {
     "id": "theme-view-studio",
     "name": "Theme View Studio",
     "author": "rosswang",
@@ -63901,6 +63936,13 @@
     "author": "AfzGit",
     "description": "Makes embedded notes seamless: shifts their headings, integrates them into the Outline view, and adds optional embed appearance controls. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "afzgit/obsidian-seamless-note-embed"
+  },
+  {
+    "id": "luo-publish",
+    "name": "Gaozhou Publish",
+    "author": "yu luo",
+    "description": "本地知识库入库 + 多平台填草稿（自动发布默认关闭） - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "luoyu9702-dotcom/luo-publish"
   },
   {
     "id": "vdocs",
@@ -70775,6 +70817,13 @@
     "author": "jackiechan24",
     "description": "Independent Obsidian studio for Xiaohongshu cover/detail PNGs with multiple templates, local images, draggable custom modules, and high-resolution export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jackiechan24/xhs_card_studio"
+  },
+  {
+    "id": "deepseek-vault-agent",
+    "name": "DeepSeek Vault Agent",
+    "author": "任阿福",
+    "description": "Speak or type — DeepSeek plans, searches the web, reads links, and writes notes or folders in your vault. Bring your own key; runs on iPhone. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raf-159357/deepseek-vault-agent"
   },
   {
     "id": "recurrent-dates",
@@ -77966,13 +78015,6 @@
     "repo": "husainlive/firebase-sync"
   },
   {
-    "id": "character-relation-helper",
-    "name": "Character Relation Helper",
-    "author": "grace-shanghai",
-    "description": "拖入小说即可在本地初筛人物与关系，确认后生成可编辑的原生画布；也可手写关系声明，自动推断中文称呼的反向、检查称呼冲突并按事件推算年龄。内置 218 条关系词表，可自定义，不联网、不收集数据。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "grace-shanghai/character-relation-helper"
-  },
-  {
     "id": "astra-graph",
     "name": "Astra Graph",
     "author": "mithil",
@@ -81088,6 +81130,13 @@
     "repo": "leekh4232/obsidian-masthead-controls"
   },
   {
+    "id": "orrery-smoked-prism",
+    "name": "Orrery Smoked Prism",
+    "author": "air_yan",
+    "description": "Apply a smoked optical UI with cosmic horizon aurora, prismatic cursor rim lighting, and a local vault analytics dashboard with a knowledge orbit map. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "air-yan/orrery-smoked-prism"
+  },
+  {
     "id": "outline-selection",
     "name": "Outline Selection",
     "author": "chichichichichichi",
@@ -83345,7 +83394,7 @@
     "id": "osbase-cms",
     "name": "osBase CMS",
     "author": "Henry Zehe",
-    "description": "Realtime website editor, right from your Obsidian vault. Edit a note and your site shows it as soon as it syncs, no republishing. Pages, posts and menus live in your own Supabase. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Realtime website editor, right in your vault. Write pages and posts as notes and your site shows every edit without republishing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "knifflig/osbase-cms"
   },
   {
@@ -84723,7 +84772,7 @@
   {
     "id": "drive-image-viewer",
     "name": "google-drive-image-viewer",
-    "author": "朱騏 (Chi Chu)",
+    "author": "Chi Chu",
     "description": "View private Google Drive photos in your notes without saving image attachments to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vizance/google-drive-image-viewer"
   },
@@ -85001,6 +85050,13 @@
     "repo": "iamzay18/quiet-toolbar"
   },
   {
+    "id": "fantasy-globe",
+    "name": "Fantasy Globe",
+    "author": "yggdrasil124",
+    "description": "Offline 3D globe for fantasy worlds, with map layers, timeline, and pins linked to Markdown notes. Brain-dump capture, import & organize, and phone-friendly controls for sporadic worldbuilding. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yggdrasil124/fantasy-globe"
+  },
+  {
     "id": "plan-year-month-day",
     "name": "Plan-Year-Month-Day",
     "author": "Jie Tang",
@@ -85020,6 +85076,13 @@
     "author": "lambient",
     "description": "Sync notes and attachments with your own Baidu Netdisk developer app. Includes a Simplified Chinese interface and guide. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "averwyn/obsidian-panbridge"
+  },
+  {
+    "id": "smartmemory",
+    "name": "SmartMemory",
+    "author": "smartmemory",
+    "description": "Turn your vault into a knowledge graph with entity extraction, multi-hop search, and contradiction detection. Requires a SmartMemory account (free tier available). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "smartmemory/smart-memory-obsidian"
   },
   {
     "id": "inline-audio-loop",
@@ -85109,7 +85172,7 @@
     "id": "jhola",
     "name": "Jhola",
     "author": "Abu Huraira",
-    "description": "Instant QR-code millisecond LAN sync and AES-256-GCM encrypted vault transfer between Desktop and Mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your Obsidian notes between laptop and phone by scanning a QR code — fast, private, free, and no cloud needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abhme9-cmyii44/jhola-obsidian-plugin"
   },
   {
@@ -85246,6 +85309,13 @@
     "repo": "adonnisss/shelf-sync"
   },
   {
+    "id": "local-custom-emojis",
+    "name": "emoji-kaomoji",
+    "author": "evgene-kopylov",
+    "description": "Emoji toolkit for Obsidian: search and insert standard emoji, text symbols, kaomoji, skin tones and optional custom image collections. Works fully offline; the note stays as plain text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "evgene-kopylov/obsidian-emoji-kaomoji"
+  },
+  {
     "id": "read-faster",
     "name": "Read Faster",
     "author": "juadolfob",
@@ -85298,7 +85368,105 @@
     "id": "ariadne-nsd",
     "name": "AriadneNSD",
     "author": "Seil Suh",
-    "description": "Draw and edit Nassi-Shneiderman diagrams (structograms) in your notes. Diagrams are saved as SVG files, so they show as pictures even where the editor is not installed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Draw NS diagrams (Nassi-Shneiderman diagrams, structograms, Struktogramme): structured flowcharts for algorithms, pseudocode and control flow. A visual editor that saves plain SVG pictures. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "reddiana/AriadneNSD"
+  },
+  {
+    "id": "hypepaper",
+    "name": "HypePaper",
+    "author": "hypepaper",
+    "description": "Turn an arXiv link into a note with the paper's summary, key ideas and code. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ca1773130n/hypepaper-obsidian"
+  },
+  {
+    "id": "monomind-sync-for-notion",
+    "name": "Monomind Sync for Notion",
+    "author": "Monomind AI Lab",
+    "description": "Push a note to Notion, pull it back, or keep the two in sync, one page at a time. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "monomind-ai-lab/sync-for-notion"
+  },
+  {
+    "id": "mindword-mindmap",
+    "name": "MindWord Mindmap",
+    "author": "TimiKays",
+    "description": "在当前 Markdown 笔记中查看并编辑思维导图，改动实时写回同一份笔记。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "timikays/mindword-obsidian-plugin"
+  },
+  {
+    "id": "inline-mindmap",
+    "name": "Inline Mindmap",
+    "author": "samuel-zhao",
+    "description": "Render an indented list inside a mindmap code block as a mind map. Click the map to edit the list, move the cursor away to see the map again. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "samuelzhaoy/obsidian-inline-mindmap"
+  },
+  {
+    "id": "mermaid-lightbox",
+    "name": "Mermaid Lightbox",
+    "author": "Monomind AI Lab",
+    "description": "Open Mermaid diagrams in a zoomable, pannable lightbox with toolbar controls, keyboard shortcuts, and an optional Zinc theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "monomind-ai-lab/mermaid-lightbox"
+  },
+  {
+    "id": "lab-wellplate",
+    "name": "Lab Wellplate",
+    "author": "Moqi Gui",
+    "description": "Create and edit lab well plates in notes, fill multiple wells at once, and paste ranges from spreadsheets. Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sethmoqi/lab-wellplate"
+  },
+  {
+    "id": "seu-pulse",
+    "name": "SEU Pulse",
+    "author": "Skylar Tylor",
+    "description": "Find Southeast University notices, explore campus policies and manage tasks with optional DeepSeek assistance. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pieceofcorn/seu-pulse"
+  },
+  {
+    "id": "miao",
+    "name": "Miao",
+    "author": "Fenix",
+    "description": "Write alongside AI agents in your notes, discuss selected passages, and chat across your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gofenix/miao"
+  },
+  {
+    "id": "acronym-check",
+    "name": "Acronym Check",
+    "author": "Jonathan Naylor",
+    "description": "Find acronyms that are never explained, used before they are explained, or explained but used only once. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jonathannaylor/acronym-check"
+  },
+  {
+    "id": "cloudflare-sync",
+    "name": "Cloudflare Sync",
+    "author": "Logykk",
+    "description": "Simple, automatic vault synchronisation using a Cloudflare Worker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "logykk/obsidian-cloudflare-sync"
+  },
+  {
+    "id": "vaultscape",
+    "name": "Vaultscape",
+    "author": "Ruben nielsen",
+    "description": "Set a scene behind your notes: 63 moving styles such as a black hole, a fjord or a town at night, or your own pictures and videos, all with their own sliders. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ruuuuuubi/vaultscape"
+  },
+  {
+    "id": "voxdraft",
+    "name": "VoxDraft",
+    "author": "xuqi",
+    "description": "Record your voice, transcribe it, polish the text with the AI model of your choice, and insert it at your cursor or into a new note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "github441/VoxDraft"
+  },
+  {
+    "id": "relationmap",
+    "name": "RelationMap",
+    "author": "RelationMap",
+    "description": "Turn your character notes into a relationship map you can arrange, keep and share. Reads links in your properties, including the Relations format. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "unibrighter/obsidian-relationmap"
+  },
+  {
+    "id": "vaultscapes",
+    "name": "Vaultscapes - Second Brain Visualizer",
+    "author": "Cris Lottz",
+    "description": "Draw your vault as a 3D galaxy, a brain or a synoptic chart: every note placed by its parent links, with a review of the weak spots in your hierarchy. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "crislottz/vaultscapes"
   }
 ]
