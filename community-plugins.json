@@ -61201,13 +61201,6 @@
     "repo": "jeff-stapleton/git-sync"
   },
   {
-    "id": "selfsync-cloud",
-    "name": "Selfsync Cloud",
-    "author": "Masson17",
-    "description": "Hosted sync for your vault with end-to-end encryption and no lost edits: automatic merges, conflict copies, deleted file recovery and file history. Requires a Selfsync Cloud account. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "darkildo/selfsync-cloud"
-  },
-  {
     "id": "speed-graph",
     "name": "Speed Graph",
     "author": "Anthirayas",
@@ -61878,13 +61871,6 @@
     "author": "Elia Scotto",
     "description": "Record and replay your writing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eliascotto/obsidian-replay"
-  },
-  {
-    "id": "task-format-bridge",
-    "name": "Task Format Bridge",
-    "author": "Michael",
-    "description": "Preview and convert task date fields between emoji and Dataview syntax. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/task-format-bridge"
   },
   {
     "id": "aurora-clock",
@@ -62895,20 +62881,6 @@
     "repo": "matsurimw/obsidian-chrome-tab-groups"
   },
   {
-    "id": "bases-date-backlinks",
-    "name": "Date Property Backlinks",
-    "author": "Michael",
-    "description": "Show notes whose date properties match a daily note in an auto-built Bases view. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-date-backlinks"
-  },
-  {
-    "id": "bases-view-tabs",
-    "name": "Bases View Tabs",
-    "author": "Michael",
-    "description": "Switch between Base views from a visible tab strip with keyboard navigation. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-view-tabs"
-  },
-  {
     "id": "anchored-sort",
     "name": "Anchored Sort",
     "author": "mehmet",
@@ -62921,13 +62893,6 @@
     "author": "scstc",
     "description": "Export shareable Markdown with PicList-hosted images while preserving local notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scstc/mark-to-go"
-  },
-  {
-    "id": "date-property-alerts",
-    "name": "Date Property Alerts",
-    "author": "Michael",
-    "description": "Get notices when date properties in a filtered base come due. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/date-property-alerts"
   },
   {
     "id": "logseq-style-alias",
@@ -69774,6 +69739,13 @@
     "author": "LLLLAAAA",
     "description": "Compare local notes with a WebDAV folder and inspect content conflicts without changing your files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "llllaaaa2333/vault-content-sync"
+  },
+  {
+    "id": "icon-file-type",
+    "name": "Icon File Type",
+    "author": "Nuno Ricardo",
+    "description": "Show file-type icons in the file explorer for Office documents, PDFs, images, audio, video, archives and code files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nunomotaricardo/obsidian-icon-file-type"
   },
   {
     "id": "wikiwurzel",
@@ -81896,7 +81868,7 @@
     "id": "kasten",
     "name": "Kasten",
     "author": "Rémy Cassagne",
-    "description": "Open a desk over your vault, in the style of an old library card catalogue: today's daily note, orphans to file, notes created each month, recent and most cited notes, and shelves of your own. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A new way to explore your vault, in one tab: home page, folders, graph of links, project boards and timelines, statistics, and an assistant that answers from your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "remyshift/kasten-obsidian"
   },
   {
@@ -84315,6 +84287,13 @@
     "repo": "protonotarios/simple-code-file-viewer"
   },
   {
+    "id": "fenced-applets",
+    "name": "Fenced Applets",
+    "author": "Jeuk Hwang",
+    "description": "Run a note as a small sandboxed React app over the SQLite and Markdown files you choose. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jeukhwang/fenced-applets"
+  },
+  {
     "id": "mantra-svara",
     "name": "Mantra Svara",
     "author": "Oleksandr Popov",
@@ -85498,6 +85477,13 @@
     "repo": "hardik-sankhla/kasturi-pdf-studio"
   },
   {
+    "id": "aura-music-player",
+    "name": "Aura Music Player",
+    "author": "moonlit-pixel",
+    "description": "A persistent, customizable music player with playlists and note-embedded controls. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "moonlit-pixel/aura-music-player"
+  },
+  {
     "id": "marginalia-review",
     "name": "Marginalia Review",
     "author": "lyons09",
@@ -85510,6 +85496,13 @@
     "author": "chihara61",
     "description": "Store and study classical Chinese texts with multiple editions, sourced commentary, personal notes, scoped search, and portable JSON export and import. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "chihara61/yuandian-workbench"
+  },
+  {
+    "id": "orbisync",
+    "name": "Orbisync",
+    "author": "Rob Hackney",
+    "description": "Keep your vault the same on all your devices. One code, no account, no cloud storage. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "omasque/orbisync"
   },
   {
     "id": "replay-focus-clock",
@@ -85545,5 +85538,26 @@
     "author": "jeymoss",
     "description": "Copy absolute filesystem paths of hovered, clicked, multi-selected, or active files and folders in File Explorer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jeymoss/obsidian-quick-copy-path"
+  },
+  {
+    "id": "yapcam-teleprompter",
+    "name": "YapCam Teleprompter",
+    "author": "Founden",
+    "description": "Read the note you are in from a teleprompter, see how long it takes out loud, and start from ready-made video scripts in six languages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "founden-bot/yapcam-obsidian"
+  },
+  {
+    "id": "crisp-craft",
+    "name": "Crisp Craft",
+    "author": "letschips",
+    "description": "Style dividers, headings, quotes, callouts, images, attachments, and tables in Reading view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "letschips/crisp-craft"
+  },
+  {
+    "id": "blacklight",
+    "name": "Blacklight",
+    "author": "Jonathan ROUQUETTE",
+    "description": "Shows links generated by Dataview blocks in graph, backlinks and outgoing links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jorouquette/obsidian-blacklight"
   }
 ]

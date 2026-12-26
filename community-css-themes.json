@@ -5776,13 +5776,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Gallery Marginalia",
-    "author": "Michael",
-    "repo": "theluckystrike/notemods-theme-gallery-marginalia",
-    "screenshot": "images/light.jpg",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Seojae",
     "author": "kim jaehyun",
     "repo": "takjakim/obsidian-seojae",
@@ -8341,6 +8334,27 @@
     "name": "Paper and Ink",
     "author": "max0528",
     "repo": "maxchoi528/paper-and-ink-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Vernier",
+    "author": "max0528",
+    "repo": "maxchoi528/vernier-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Datum",
+    "author": "max0528",
+    "repo": "maxchoi528/datum-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Halide",
+    "author": "max0528",
+    "repo": "maxchoi528/halide-theme",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
