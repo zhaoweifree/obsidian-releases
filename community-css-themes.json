@@ -8462,5 +8462,26 @@
     "repo": "caetanofacco/azul-profundo-obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "Skeuomorphic",
+    "author": "A B",
+    "repo": "husicahusicahusica/Web2-FrutigerAero-Skeuomorphic",
+    "screenshot": "preview.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Entropic",
+    "author": "Aswinshankar",
+    "repo": "raknah/obsidian-entropic",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Offprint",
+    "author": "cerob",
+    "repo": "cerob/offprint",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
