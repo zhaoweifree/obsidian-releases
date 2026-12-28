@@ -8483,5 +8483,26 @@
     "repo": "cerob/offprint",
     "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Nightcap",
+    "author": "Omar Mohamed",
+    "repo": "omardoescode/nightcap",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Vaultscape",
+    "author": "Ruben nielsen",
+    "repo": "ruuuuuubi/vaultscape-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Preprint",
+    "author": "cerob",
+    "repo": "cerob/preprint",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
