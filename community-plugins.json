@@ -18676,6 +18676,13 @@
     "repo": "rockbenben/bring-obsidian-to-front"
   },
   {
+    "id": "privacy-mosaic",
+    "name": "Privacy mosaic",
+    "author": "ivicaudaxw2",
+    "description": "Privacy-focused blur and mosaic masking for text and images using ++content++ syntax. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ivicaudaxw2/obsidian-privacy-mosaic"
+  },
+  {
     "id": "vaultcrypt",
     "name": "VaultCrypt",
     "author": "romejoe",
@@ -20009,7 +20016,7 @@
     "id": "local-llm-hub",
     "name": "Local LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with notes and PDFs, search by meaning, and automate tasks with AI running on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with your notes and PDFs using local AI. Search by meaning, build and test ontologies, and automate tasks with visual workflows. Works with Ollama, LM Studio, vLLM, and AnythingLLM. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-local-llm-hub"
   },
   {
@@ -39564,6 +39571,13 @@
     "repo": "wanguliux/workout-block"
   },
   {
+    "id": "lmath",
+    "name": "LMath",
+    "author": "Lenin",
+    "description": "Graph functions, systems, derivatives and integrals in interactive blocks, explore the unit circle, and typeset vector notation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lubriedev/lmath"
+  },
+  {
     "id": "manushelf",
     "name": "Manushelf",
     "author": "ivan94",
@@ -40988,7 +41002,7 @@
     "id": "llm-hub",
     "name": "LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with your notes and PDFs, search by meaning, and automate tasks with visual workflows. Choose from cloud AI models, local LLMs, or coding agents. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with your notes and PDFs on desktop, iOS, and Android. Search by meaning, build and test ontologies, and automate tasks with visual workflows. Desktop also supports local LLMs and coding agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-llm-hub"
   },
   {
@@ -49530,6 +49544,13 @@
     "author": "acewan",
     "description": "Chat with your local pi coding agent. Pi runs on your machine; this plugin provides the UI and exposes your vault over a local HTTP endpoint so pi can read it via curl. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "acewan-kai/obsidian-pi-chat"
+  },
+  {
+    "id": "ai-agent-panel",
+    "name": "Gummy Agent Panel",
+    "author": "Yoav Aharoni",
+    "description": "Claude Code inside your vault, with cards for sensitive actions and vault tools for links, properties and backlink-safe renames. Unofficial; uses the Claude Code CLI you install and log in to. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yoava/obsidian-gummy-agent-panel"
   },
   {
     "id": "tidy-paste",
@@ -58520,13 +58541,6 @@
     "repo": "xmisio72/tts-chapter-reader"
   },
   {
-    "id": "pion",
-    "name": "Pion",
-    "author": "j",
-    "description": "Run the Pi coding agent in your vault with two isolated modes: a configurable study coach and daily coding. Sharing credentials but never context. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "solren-zhen/obsidian-pion"
-  },
-  {
     "id": "outline-math",
     "name": "Outline Math",
     "author": "lzjin426",
@@ -59736,13 +59750,6 @@
     "author": "TenW",
     "description": "Connect Eagle assets with Obsidian notes and canvases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ten-w/OE-Link"
-  },
-  {
-    "id": "knowledge-topography",
-    "name": "Knowledge Topography",
-    "author": "joffoo",
-    "description": "Interactive semantic topographic contour map for your Obsidian vault. Explore note density, clusters, and peaks as a living landscape. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "joffoo/obsidian-knowledge-topography"
   },
   {
     "id": "atmos",
@@ -69084,7 +69091,7 @@
   },
   {
     "id": "ask-your-notes",
-    "name": "Ask Your Notes",
+    "name": "NoteMind",
     "author": "haochen12",
     "description": "Chat with any OpenAI-compatible LLM using your notes as context. @-mention notes, streaming replies, copy, insert and regenerate. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "haochen12/obsidian-ask-your-notes"
@@ -69676,6 +69683,13 @@
     "author": "Lennart Friebel",
     "description": "Personal relationship tracker and social CRM to track contact cadence, birthdays, and touchpoints with friends and family. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yaloalo/obsidian_relationship_radar"
+  },
+  {
+    "id": "vellum",
+    "name": "Vellum",
+    "author": "Zaviel",
+    "description": "Lay out app screens on real device frames, in your vault. Each screen is a small JSON file your coding agent reads, edits and builds from; its changes wait for your review. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zelvet-velvet/vellum"
   },
   {
     "id": "artoo-veetoo",
@@ -73262,13 +73276,6 @@
     "repo": "exploitedblackduck/visual-gantt-bases"
   },
   {
-    "id": "collaboration",
-    "name": "Collaboration",
-    "author": "9o",
-    "description": "Self-Hosted Real-time end-to-end encrypted shared folders collaboration for Obsidian - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "9ostudio/obsidian-collaboration-client"
-  },
-  {
     "id": "navbar-composer",
     "name": "Navbar Composer",
     "author": "volodymyrkoval",
@@ -74646,6 +74653,13 @@
     "author": "AiurArtanis",
     "description": "Open native search in a floating window, preview matches, and use Quick Search with a Chinese input method. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aiurartanis/Obsidian-Float-Search-Window"
+  },
+  {
+    "id": "super-csv-editor",
+    "name": "Super CSV Editor",
+    "author": "@SuperSkypper",
+    "description": "Edit CSV files in a spreadsheet grid with fast cell editing and keyboard navigation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "superskypper/Super-CSV-Editor"
   },
   {
     "id": "publy",
@@ -76144,13 +76158,6 @@
     "author": "Kieron",
     "description": "Log time against your projects and show totals in dashboards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kier0nb/project-time-tracker"
-  },
-  {
-    "id": "atlas-portrait-stage",
-    "name": "Portrait Stage for Atlas VTT",
-    "author": "Wil",
-    "description": "Visual novel portraits over the Atlas VTT player view: spotlight, saved scenes, the game system's conditions with effects, and a turn portrait with health in combat. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wilastrea/portrait-stage-for-atlas-vtt"
   },
   {
     "id": "prismatica-recall",
@@ -82936,6 +82943,13 @@
     "repo": "tim-mac/ObsidianPluginLexZSearchSpotlight"
   },
   {
+    "id": "persian-select-helper",
+    "name": "Persian Select Helper",
+    "author": "yasin azizi",
+    "description": "انتخاب بهتر متن فارسی/راست‌به‌چپ با ماوس، پشتیبانی از نیم‌فاصله و نوار ابزار شناور (کپی، بریدن، چسباندن، بولد و ...). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yasinaziziclud-rgb/obsidian-persian-text-selector"
+  },
+  {
     "id": "dnarts-theme-control",
     "name": "Dnarts Theme Control",
     "author": "Alyx",
@@ -82960,7 +82974,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "Offline voice transcription and dictation, even on your phone. Free, private speech to text that runs local on desktop and mobile. No cloud: your voice never leaves your device - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "More accurate than Whisper, even on your phone. Dictate notes with free, local speech to text. Private voice typing and transcription on desktop and mobile - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -83804,6 +83818,13 @@
     "repo": "mio0721/feishu-sync-hub"
   },
   {
+    "id": "arc-relay",
+    "name": "Arc Relay",
+    "author": "Marc R",
+    "description": "Turn your vault into a JARVIS-inspired workspace. Rotate a 3D globe of linked notes, trace paths between ideas and find files fast with a keyboard console. Includes the blue Signal theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "karmani-mr/arc-relay"
+  },
+  {
     "id": "tray-for-one",
     "name": "Tray for One",
     "author": "Kflho",
@@ -84063,18 +84084,18 @@
     "repo": "didrod205/mindline"
   },
   {
+    "id": "ancla",
+    "name": "Ancla",
+    "author": "Mac",
+    "description": "Save links as light visual cards with their cover, title and description. Sort them into collections, drag to swap, and keep them offline in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "macpmx/ancla"
+  },
+  {
     "id": "pencil-marks",
     "name": "Pencil Marks",
     "author": "jin",
     "description": "Highlight and underline text in Reading view with a mouse on Mac or Apple Pencil on iPad. Export marked passages and comments to a new note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b613jk-code/pencil-marks"
-  },
-  {
-    "id": "inkpages",
-    "name": "InkPages",
-    "author": "Yuri Corilo",
-    "description": "Handwriting notebooks for pen tablets and e-ink: write on PDFs, design ruled pages, mix in typed text boxes, shapes, tags and links, recognize handwriting, and export to PDF. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "corilo/obsidian-inkpages"
   },
   {
     "id": "baidu-netdisk-library",
@@ -84253,10 +84274,10 @@
   },
   {
     "id": "link-brain-actions",
-    "name": "Link Brain Actions",
+    "name": "Light Web Archive",
     "author": "cybermist123",
     "description": "Archive Xiaohongshu favorites, browse saved posts, search locally, and optionally ask AI questions with source links. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cybermist123/link-brain"
+    "repo": "cybermist123/light-web-archive"
   },
   {
     "id": "aiql",
@@ -84530,6 +84551,13 @@
     "author": "Iskan",
     "description": "Read selected Markdown and PDF text with local VoXtream3. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mister-iskan/voxtream_tts_obsidian"
+  },
+  {
+    "id": "handout-maker",
+    "name": "Handout Maker",
+    "author": "Kelpline",
+    "description": "Turn notes into player handouts for D&D and other TTRPGs: letters, wanted posters, treasure maps, newspapers, potions, item cards. Print them at real size or show them on a second screen. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kelpline/handout-maker"
   },
   {
     "id": "lumin-review",
@@ -85099,6 +85127,13 @@
     "repo": "yuktixlabs/ai-context-markdown-bundle"
   },
   {
+    "id": "mind-sweeper",
+    "name": "Mind Sweeper",
+    "author": "ug-kitamura",
+    "description": "Edit notes as a mind map. Headings, lists and text become nodes, and every change is written straight back to the Markdown file. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ug-kitamura/mind-sweeper"
+  },
+  {
     "id": "fieldmerge",
     "name": "Fieldmerge",
     "author": "Paperwork Tools",
@@ -85253,6 +85288,13 @@
     "repo": "onnestly/canvas-wheel-zoom"
   },
   {
+    "id": "miau-decks",
+    "name": "Miau Decks",
+    "author": "miau-apps",
+    "description": "Gerenciador visual de decks de Magic para Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "claralimasilva/miau-decks"
+  },
+  {
     "id": "font-studio",
     "name": "Font Studio",
     "author": "MDfox",
@@ -85272,6 +85314,13 @@
     "author": "hypepaper",
     "description": "Turn an arXiv link into a note with the paper's summary, key ideas and code. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ca1773130n/hypepaper-obsidian"
+  },
+  {
+    "id": "privacy-guard",
+    "name": "Privacy Guard",
+    "author": "chinazph666",
+    "description": "Automatically opens a blank tab and hides sidebars and search after a period of inactivity to prevent accidental exposure of your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chinazph666/obsidian-privacy-guard"
   },
   {
     "id": "monomind-sync-for-notion",
@@ -85638,13 +85687,6 @@
     "repo": "staycurrent/snapvault-sync"
   },
   {
-    "id": "habit-stamps",
-    "name": "Habit Stamps",
-    "author": "i-whammy",
-    "description": "Shows habits recorded in daily notes, as task checkboxes or properties, as a done or not done heatmap. No other plugin needed. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "i-whammy/obsidian-habit-heatmap-plugin"
-  },
-  {
     "id": "markdump",
     "name": "Markdump",
     "author": "Chris E",
@@ -85970,7 +86012,7 @@
     "id": "xinshangshenghua",
     "name": "Bloomemento",
     "author": "ivicaudaxw2",
-    "description": "Collect fanfiction, fan art, and video edits from five platforms. Import X likes in batches, automatically match posts to titles on your shelf, and skip duplicates. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "心上生花 (Bloomemento) 跨五个平台收藏同人文、绘画与剪辑，按原作整理，随时重温。支持批量导入 X 喜欢、自动匹配原作和去重。 Collect fanworks across five platforms. Import X likes in batches, automatically match original works, and skip duplicates. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ivicaudaxw2/Bloomemento"
   },
   {
@@ -86091,5 +86133,131 @@
     "author": "k-tech-Lab",
     "description": "Sync your vault with GitHub from one button. Enter your repository URL, name and email once. Works with the Git community plugin, or a GitSync shortcut on iPhone and iPad. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/K-Tech-Sync-Buttons"
+  },
+  {
+    "id": "inside-tab-terminal",
+    "name": "inside-tab-terminal",
+    "author": "somebodil",
+    "description": "A terminal inside the tab of a note, below its text. Each tab has its own, and it goes with the tab. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "somebodil/inside-tab-terminal"
+  },
+  {
+    "id": "date-tab",
+    "name": "DateTab",
+    "author": "Jace",
+    "description": "Press Tab after the Korean word for today to link it to your daily note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "0xd669/obsidian-date-tab"
+  },
+  {
+    "id": "afterglow-cinema",
+    "name": "Afterglow",
+    "author": "Alex",
+    "description": "Keep a film diary, track rewatches on a calendar and design movie tickets from your favorite frames. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hu2849901083-source/Afterglow"
+  },
+  {
+    "id": "daygrid",
+    "name": "Daygrid",
+    "author": "i-whammy",
+    "description": "Shows habits recorded in daily notes, as task checkboxes or properties, as a done or not done heatmap. No other plugin needed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "i-whammy/obsidian-daygrid-plugin"
+  },
+  {
+    "id": "vim-ime",
+    "name": "Vim IME",
+    "author": "jito",
+    "description": "Use Vim normal mode without switching off your input method. Korean keys act as the Latin keys at the same position. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "baleen37/obsidian-vim-ime"
+  },
+  {
+    "id": "my-tags",
+    "name": "My Tags",
+    "author": "Muhammad Kamel",
+    "description": "Styles and navigates tags, including in mixed Arabic and English text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muhammadkamel/my-tags"
+  },
+  {
+    "id": "doski",
+    "name": "Doski",
+    "author": "Artem",
+    "description": "Plan tasks on Kanban boards, in lists and on a Gantt chart. Track recurring work, deadlines and progress across boards. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "troydiflex/Doski"
+  },
+  {
+    "id": "to-do",
+    "name": "To Do",
+    "author": "blake-348592",
+    "description": "Plan Markdown tasks by project, start date and deadline. Capture tasks, manage checklists and review your week in one view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "blake-348592/to-do"
+  },
+  {
+    "id": "student-tracker",
+    "name": "Launo Grade Tracker",
+    "author": "Sean Caguiwa",
+    "description": "Track courses, grades, deadlines and a student budget in plain Markdown notes. Works with GPA, GWA, percentage, QPI or your own scale. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "seanyooo/student-tracker"
+  },
+  {
+    "id": "foliolark-papers",
+    "name": "Boann",
+    "author": "zijian",
+    "description": "Read Zotero PDFs beside Markdown notes, search highlights across papers, and copy excerpts with links back to the source. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zjgao-spin/boann"
+  },
+  {
+    "id": "image-system-revert",
+    "name": "Image System Revert",
+    "author": "prometheus-maker",
+    "description": "Click an image in Live Preview to reveal its Markdown link, as before 1.13. Optionally block the built-in fullscreen image viewer and drag-resize handles, so other image plugins work again. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "prometheus-maker/image-system-revert"
+  },
+  {
+    "id": "moonxi-html-share",
+    "name": "MoonXi HTML Share",
+    "author": "moonxi",
+    "description": "Preview, edit, search, and share HTML documents with permanent auto-syncing links, custom slugs, and optional passwords. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "moonxi/obsidian-html-share"
+  },
+  {
+    "id": "hugo-local-links",
+    "name": "Hugo Local Links",
+    "author": "Jie Tang",
+    "description": "Insert Hugo permalinks by title and open linked Markdown files locally without changing published URLs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tang-jay/obsidian-hugo"
+  },
+  {
+    "id": "sidebar-spaces",
+    "name": "Sidebar Spaces",
+    "author": "Jimmy Zhang",
+    "description": "Swipe between Arc-like spaces in your sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "j1mmy2hang/obsidian-sidebar-spaces"
+  },
+  {
+    "id": "seen-and-noted",
+    "name": "Seen and Noted",
+    "author": "sofiane-77",
+    "description": "Track movies, TV shows, series and anime in your notes: watchlist, episode tracker, ratings, reviews and film diary. Posters and release dates from TMDB, stats, imports from Letterboxd, IMDb and Trakt - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sofiane-77/obsidian-seen-and-noted"
+  },
+  {
+    "id": "baton",
+    "name": "Baton",
+    "author": "Duane Bollig",
+    "description": "Chat with Claude and Gemini about your notes, and switch between them mid-conversation without losing context. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duanebollig/baton"
+  },
+  {
+    "id": "code-block-autocomplete",
+    "name": "Code Block Autocomplete",
+    "author": "Jinheui Ha",
+    "description": "Autocomplete keywords and HTML/JSX tags in code blocks: JavaScript, TypeScript, React, CSS, Python, SQL, Bash and more. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noma98/code-block-autocomplete"
+  },
+  {
+    "id": "tab-parent-folder",
+    "name": "tab-parent-folder",
+    "author": "somebodil",
+    "description": "Show the parent folder in the names of tabs, such as work/plan, to tell files of the same name apart. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "somebodil/tab-parent-folder"
   }
 ]
