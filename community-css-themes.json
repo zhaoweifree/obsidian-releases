@@ -1297,7 +1297,7 @@
   },
   {
     "name": "Neovim",
-    "author": "Slava M.",
+    "author": "Viacheslav Maksimov",
     "repo": "slavafyi/obsidian-neovim",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
@@ -1896,6 +1896,13 @@
     "repo": "inc44/OLED.Black",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "Zen",
+    "author": "laughmaker",
+    "repo": "laughmaker/Zen",
+    "screenshot": "cover.png",
+    "modes": ["dark", "light"]
   },
   {
     "name": "Sei",
@@ -8451,8 +8458,8 @@
   },
   {
     "name": "Skeuomorphic",
-    "author": "A B",
-    "repo": "husicahusicahusica/Web2-FrutigerAero-Skeuomorphic",
+    "author": "ab",
+    "repo": "likemusicwithh/Web2-FrutigerAero-Skeuomorphic",
     "screenshot": "preview.png",
     "modes": ["dark", "light"]
   },
@@ -8524,6 +8531,34 @@
     "author": "HamidReza Ashkiyan",
     "repo": "hamidrezaashkiyan/obsidian-vscode-islands",
     "screenshot": "assets/preview-dark.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Coffee Folio",
+    "author": "regawaras",
+    "repo": "regawaras/coffee-folio",
+    "screenshot": "coffee-folio.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Seychelles Dusk",
+    "author": "Matthew",
+    "repo": "matthew-pot/obsidian-seychelles-dusk",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Cardigan",
+    "author": "Trong Nguyen",
+    "repo": "trongawesome/cardigan-obsidian-theme",
+    "screenshot": "screenshots/hero.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "true",
+    "author": "daniel",
+    "repo": "danieomai/true-obsidian-theme",
+    "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
 ]
