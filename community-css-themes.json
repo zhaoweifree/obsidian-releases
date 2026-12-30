@@ -3132,7 +3132,7 @@
   {
     "name": "Monokai Syntax",
     "author": "darkings",
-    "repo": "darkings/Obsidian-MonokaiSyntax",
+    "repo": "4x1ons/Obsidian-MonokaiSyntax",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   },
@@ -8495,7 +8495,7 @@
     "name": "Preprint",
     "author": "cerob",
     "repo": "cerob/preprint",
-    "screenshot": "screenshots/screenshot.png",
+    "screenshot": "screenshots/screenshot.webp",
     "modes": ["dark", "light"]
   },
   {

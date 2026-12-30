@@ -8554,6 +8554,13 @@
     "repo": "digitorum/obsidian-templayted-daily-notes"
   },
   {
+    "id": "aloud-tts",
+    "name": "Aloud",
+    "author": "adrianlyjak",
+    "description": "Speak text from your notes. Converts text to speech in real-time using lifelike voices from OpenAI.",
+    "repo": "adrianlyjak/obsidian-aloud-tts"
+  },
+  {
     "id": "better-export-pdf",
     "name": "Better Export PDF",
     "author": "l1xnan",
@@ -12073,13 +12080,6 @@
     "author": "olillin",
     "description": "Render mathematical graphs.",
     "repo": "olillin/obsidian-kale-graph"
-  },
-  {
-    "id": "unearthed-app",
-    "name": "Unearthed (Kindle and KOReader Sync)",
-    "author": "unearthed-app",
-    "description": "Auto Sync Kindle Highlights and Daily Reflection via Unearthed",
-    "repo": "unearthed-app/unearthed-obsidian"
   },
   {
     "id": "typefully",
@@ -44611,13 +44611,6 @@
     "repo": "bobstanton/places-utilities"
   },
   {
-    "id": "vicinity-graph",
-    "name": "Vicinity Graph",
-    "author": "Nickolay Kondratyev",
-    "description": "A richer local graph of the notes near your active note — a folder-grouped alternative to the built-in local graph. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nickolay-kondratyev/obsidian-vicinity-graph-plugin"
-  },
-  {
     "id": "places-valhalla",
     "name": "Places - Valhalla",
     "author": "bobstanton",
@@ -45876,6 +45869,13 @@
     "author": "zhouchanggui",
     "description": "Connect an Obsidian vault to BrainPost to automatically capture and sync notes across web and apps. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zhouchangui/brainpost-obsidian"
+  },
+  {
+    "id": "folder-space",
+    "name": "Folder Space",
+    "author": "MatheusZarkov",
+    "description": "Focus on a folder in the file explorer, or turn any folder into a saved Space that opens as its own tab in the left sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matheuszarkov/folder-space"
   },
   {
     "id": "deepharness",
@@ -75411,13 +75411,6 @@
     "repo": "shaojiuli/thoughtnote-canvas"
   },
   {
-    "id": "git-sync-encrypted",
-    "name": "Git Sync Encrypted",
-    "author": "Kara",
-    "description": "Fork of Git Sync (livan116/github-valut-sync, MIT) with end-to-end encryption: AES-256-GCM, per-device keys, smart incremental sync. Sync your vault across all devices using your own GitHub account. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "hinatara/Git-Sync-Encrypted"
-  },
-  {
     "id": "diagram-studio",
     "name": "Diagram Studio",
     "author": "tjuliu",
@@ -79331,6 +79324,13 @@
     "repo": "fjordor-dev/configdeck"
   },
   {
+    "id": "tasktime",
+    "name": "TaskTime",
+    "author": "Ajay Zapadiya",
+    "description": "Plan tasks from daily and weekly notes in day, week, and month calendars. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ajay126z/task-time"
+  },
+  {
     "id": "folder-hush",
     "name": "Folder Hush",
     "author": "zuojinxin",
@@ -81809,13 +81809,6 @@
     "repo": "vicmosin/obsidian-synced-up"
   },
   {
-    "id": "kasten",
-    "name": "Kasten",
-    "author": "Rémy Cassagne",
-    "description": "A new way to explore your vault, in one tab: home page, folders, graph of links, project boards and timelines, statistics, and an assistant that answers from your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "remyshift/kasten-obsidian"
-  },
-  {
     "id": "concentric-graph",
     "name": "Onion Graph",
     "author": "xzxttkx",
@@ -82995,7 +82988,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "More accurate than Whisper, even on your phone. Dictate notes with free, local speech to text. Private voice typing and transcription on desktop and mobile - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "More accurate than Whisper, even on your iPhone or Android. Dictate notes with free, local speech to text. Private voice typing and transcription on desktop and mobile - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -83979,13 +83972,6 @@
     "repo": "elbtalkessel/obsidian-fresheye"
   },
   {
-    "id": "plaindo",
-    "name": "GTD-txt",
-    "author": "plaindo",
-    "description": "Edit GTD.txt lists with highlighting, tag completion, syntax checks, and links to projects and prerequisites. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "herenowgr/PlainDo-obsidian"
-  },
-  {
     "id": "lonosync",
     "name": "LonoSync",
     "author": "lonoxx",
@@ -84117,6 +84103,13 @@
     "author": "jin",
     "description": "Highlight and underline text in Reading view with a mouse on Mac or Apple Pencil on iPad. Export marked passages and comments to a new note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b613jk-code/pencil-marks"
+  },
+  {
+    "id": "inkpages",
+    "name": "InkPages",
+    "author": "Yuri Corilo",
+    "description": "Handwriting notebooks for pen tablets and e-ink: write on PDFs, design ruled pages, mix in typed text boxes, shapes, tags and links, recognize handwriting, and export to PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "corilo/obsidian-inkpages"
   },
   {
     "id": "baidu-netdisk-library",
@@ -86940,6 +86933,13 @@
     "repo": "xtesla369/canvas-image-quick-rename"
   },
   {
+    "id": "peaceful",
+    "name": "Peaceful",
+    "author": "jediswear",
+    "description": "Resolve sync conflicts line by line. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jediswear/peaceful"
+  },
+  {
     "id": "igdb-sync",
     "name": "IGDB Sync",
     "author": "erblack",
@@ -86968,10 +86968,94 @@
     "repo": "justgregb/obsidian-rock-paper-reader"
   },
   {
+    "id": "pptx-exporter",
+    "name": "PPTX Exporter",
+    "author": "crismonstudio",
+    "description": "Export Markdown notes to editable PowerPoint PPTX presentations without Pandoc, Marp, or other external tools. Optional theme packs available. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "isaneslctxuy/pptx-exporter"
+  },
+  {
     "id": "progress-roadmap",
     "name": "Progress Roadmap",
     "author": "Asutosh Maharana",
     "description": "Turns a checklist of linked notes into a roadmap with progress bars and a Continue button. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "asutosh29/progress-roadmap"
+  },
+  {
+    "id": "navigation-graph",
+    "name": "Navigation Graph",
+    "author": "Frida Skalmold",
+    "description": "Create domains, assign note types, and link your notes with different link types, all by drag and drop. Navigate your vault visually on a clean graph. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "heraskalmold/navigation-graph"
+  },
+  {
+    "id": "property-hooks",
+    "name": "Property Hooks",
+    "author": "Gabriel Lima",
+    "description": "Run shell commands when a note's property changes, including when a Bases Kanban card moves between columns. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ewilazarus/obsidian-property-hooks"
+  },
+  {
+    "id": "clearpace",
+    "name": "ClearPace",
+    "author": "Xavier Lasierra",
+    "description": "Plan races from 5K to marathon with science-based methods and compare the plan with the runs you did, all as notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xavierlasierra/clearpace"
+  },
+  {
+    "id": "meinys-kanban",
+    "name": "Meinys Kanban",
+    "author": "Meiny",
+    "description": "Simple Kanban boards stored as plain Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ameiny/meinys-kanban"
+  },
+  {
+    "id": "canvas-copy-image",
+    "name": "Canvas Copy Image",
+    "author": "Pablo",
+    "description": "Copy images from canvas cards, the file list and image tabs with a right-click. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "msa206/canvas-copy-image"
+  },
+  {
+    "id": "agent-file-check",
+    "name": "Agent File Check",
+    "author": "machinebout",
+    "description": "Check CLAUDE.md and AGENTS.md files for broken imports, quoted or backslash paths, and files that are too long. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/agent-file-check"
+  },
+  {
+    "id": "lowpoint-cash-flow",
+    "name": "Lowpoint Cash Flow",
+    "author": "machinebout",
+    "description": "Forecast your cash for the next 13 weeks from a simple code block and see the week your cash runs lowest. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-cash-flow"
+  },
+  {
+    "id": "declutter-sidebar",
+    "name": "Declutter Sidebar",
+    "author": "Fellow Mind",
+    "description": "Choose which tabs load in the left and right sidebars at startup. Tabs you turn off stay away, and their commands still open them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sirnii/obsidian-declutter-sidebar"
+  },
+  {
+    "id": "vault-git",
+    "name": "Vault2Git",
+    "author": "eggystudio",
+    "description": "Sync your vault with a GitHub repository on mobile and desktop, and clean up empty folders and files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eggystudio/Vault2Git"
+  },
+  {
+    "id": "prose-by-litegral",
+    "name": "Prose by Litegral",
+    "author": "Litegral",
+    "description": "Another way to use your vault, packed with all the goodies. Tags instead of folders, a gallery for your media, and private, locked notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "litegral/prose"
+  },
+  {
+    "id": "grammalecte-noai",
+    "name": "Grammalecte NoAI",
+    "author": "vdbma",
+    "description": "A plugin to use grammalecte within obsidian that was not vibecoded. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vdbma/grammalecte-obsidian"
   }
 ]
