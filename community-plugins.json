@@ -25291,13 +25291,6 @@
     "repo": "pjeurien/obsidian-audio-sidebar"
   },
   {
-    "id": "gryphon",
-    "name": "Gryphon",
-    "author": "POLLEO.AI",
-    "description": "Bring AI to your vault — with guardrails at runtime. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "polleoai/gryphon"
-  },
-  {
     "id": "action-deck",
     "name": "ActionDeck",
     "author": "tashihiki",
@@ -29391,13 +29384,6 @@
     "author": "dogdrone",
     "description": "Automatically creates folder index notes and links all notes to them, creating clean folder-cluster bubbles in Obsidian's graph view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jacobbarcys-dot/folder-graph-organizer"
-  },
-  {
-    "id": "didasync",
-    "name": "DidaSync",
-    "author": "CYZice",
-    "description": "Sync tasks between Obsidian and Dida365 or TickTick. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cyzice/Obsidian-DidaSync"
   },
   {
     "id": "little-milestones",
@@ -34641,13 +34627,6 @@
     "author": "Lucy",
     "description": "Marks new files with a dot. Propagates unread counts up the folder tree. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kashicards/unread-plus"
-  },
-  {
-    "id": "real-pin",
-    "name": "Real Pin",
-    "author": "Greg Brown",
-    "description": "Confirms before closing a pinned tab via any close hotkey or command, so a stray Cmd+W can't lose your pinned tab. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gregbrown1229/obsidian-real-pin"
   },
   {
     "id": "link-tooltip",
@@ -44779,13 +44758,6 @@
     "repo": "ratatulieoi/obsidian-isomite"
   },
   {
-    "id": "floating-sticky-notes",
-    "name": "Floating Sticky Notes",
-    "author": "kairototypes",
-    "description": "Create and manage floating sticky notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kairototypes/floating-sticky-notes"
-  },
-  {
     "id": "papercraft",
     "name": "PaperCraft",
     "author": "JC5",
@@ -52944,7 +52916,7 @@
     "id": "third-mind-reader",
     "name": "Third Mind Reader",
     "author": "Rohan Bell",
-    "description": "An opinionated EPUB and PDF reader: highlights, linked companion notes, and an inline AI librarian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "An opinionated EPUB, FB2 and PDF reader: highlights, linked companion notes, and an inline AI librarian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hipst3rmusic/obsidian-third-mind-reader"
   },
   {
@@ -68449,7 +68421,7 @@
     "id": "nimble-gm",
     "name": "Ember Vault",
     "author": "Dakotah Cote",
-    "description": "Run Nimble TTRPG encounters and campaigns from your notes: a bundled bestiary, encounter blocks rated for your party, a combat tracker, GM maps and 3D dice. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Run and play Nimble and 5e campaigns from your notes, with more systems on the way. Bestiaries, encounter building, a combat tracker, character sheets, campaign music and 3D dice. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "puddinglord/obsidian-ttrpg-encounter-manager"
   },
   {
@@ -75019,6 +74991,13 @@
     "repo": "colinleeo/embeds-html-notes"
   },
   {
+    "id": "excalidraw-mcp-antidian",
+    "name": "Excalidraw MCP",
+    "author": "quangliz",
+    "description": "Control Excalidraw drawings from AI agents via a local MCP bridge with layout checks and image export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "quangliz/excalidraw-mcp-obsidian-plugin"
+  },
+  {
     "id": "page-strider",
     "name": "Page Strider",
     "author": "Matthew",
@@ -80857,13 +80836,6 @@
     "repo": "andreykolygin/obsidian-daybrief"
   },
   {
-    "id": "atoz-lite",
-    "name": "ATOZ Lite",
-    "author": "supatipanno5611",
-    "description": "Open a work note, delete the current line, and copy or cut the selection or current line. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "supatipanno5611/atoz-lite"
-  },
-  {
     "id": "ingot",
     "name": "Ingot",
     "author": "Brogan",
@@ -82859,13 +82831,6 @@
     "repo": "lxl448080113/linktree-folder"
   },
   {
-    "id": "fieldnote-capture",
-    "name": "FieldNote",
-    "author": "cwleng",
-    "description": "现场拍记：拍照/选图并把定位链接插入笔记 · Capture photos and insert location links at the cursor - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cwleng-2026/fieldnote-capture"
-  },
-  {
     "id": "hanxun-aloud",
     "name": "HanXun Aloud - Edge TTS",
     "author": "秦简汉埙",
@@ -83998,6 +83963,13 @@
     "author": "elbtalkessel",
     "description": "Finds accidental tautology (paronymy) in Russian texts - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elbtalkessel/obsidian-fresheye"
+  },
+  {
+    "id": "plaindo",
+    "name": "GTD-txt",
+    "author": "plaindo",
+    "description": "Edit GTD.txt lists with highlighting, tag completion, syntax checks, and links to projects and prerequisites. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "herenowgr/PlainDo-obsidian"
   },
   {
     "id": "lonosync",
@@ -85225,13 +85197,6 @@
     "repo": "mnalmahmud/obsidian-markdown-plus"
   },
   {
-    "id": "soc-desk",
-    "name": "SOC Desk",
-    "author": "Mohammed Farhan Aslam",
-    "description": "Case board, shift handover, indicator lookup, threat intel and phishing analysis for daily SOC work. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "m0farhan/SOC-Desk"
-  },
-  {
     "id": "folderful",
     "name": "Folderful",
     "author": "Yona",
@@ -86054,7 +86019,7 @@
     "id": "literature-reader",
     "name": "Literature Reader",
     "author": "Aswinshankar",
-    "description": "Papers and books beside your notes: read PDFs, mark them in colour, and keep every reference in the note itself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Papers and books beside your notes: read PDFs and EPUBs, mark them in colour, and keep every reference in the note itself. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "raknah/obsidian-literature-reader"
   },
   {
@@ -87048,7 +87013,7 @@
     "id": "phoenix-sticky-notes",
     "name": "Phoenix Sticky Notes",
     "author": "kairototypes",
-    "description": "Edit sticky notes in a sidebar or a pinnable window that returns after closing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Create floating sticky notes in a sidebar or a pinnable window that returns after closing. Phoenix Sticky Notes is the successor to Floating Sticky Notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kairototypes/phoenix-sticky-notes"
   },
   {
@@ -87370,7 +87335,7 @@
     "id": "plugin-activity-monitor",
     "name": "Activity Monitor",
     "author": "arktikum",
-    "description": "See which plugins use your CPU and memory. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Plugin Activity Monitor, see which plugins use your CPU and memory. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arktikum/obsidian-plugin-activity-monitor"
   },
   {
@@ -87449,5 +87414,103 @@
     "author": "壹貓",
     "description": "Import processed Bruker 1D NMR data read-only, then pick peaks, integrate, analyse multiplets, assign structures and write research notes offline. Traditional Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ttiipp123/spectralab-tw"
+  },
+  {
+    "id": "sync-cockpit",
+    "name": "Sync Cockpit",
+    "author": "DevidCode",
+    "description": "Dark Cockpit companion for Obsidian Sync & multi-device vaults: preflight filename/size checks, 1 GB budget & WebP optimizer, device fleet radar, and config snapshots. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "devidcode/obsidian-sync-cockpit"
+  },
+  {
+    "id": "tutu-code-block",
+    "name": "TuTu Code Block",
+    "author": "James Zhang",
+    "description": "Edit code blocks in Live Preview. Add titles, highlight lines, fold long snippets, and copy the code or move the whole block. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tutuspr/tutu-code-block"
+  },
+  {
+    "id": "noctis-galaxy",
+    "name": "Noctis Galaxy",
+    "author": "mcritchiecalvin07-blip",
+    "description": "Explore your notes as a rotating galaxy, trace connections, and find recently edited notes in a local observatory. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mcritchiecalvin07-blip/noctis-galaxy"
+  },
+  {
+    "id": "k-mind-brain",
+    "name": "K-Mind-Brain",
+    "author": "yangheng666",
+    "description": "Visualize a single-parent knowledge area as cBrain-style focus and global views, with native links, drag and drop, multi-tab opening, and inline F1 node creation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yangheng666/obsidian-k-mind-brain"
+  },
+  {
+    "id": "image-localizer",
+    "name": "Image Localizer",
+    "author": "yangheng666",
+    "description": "Download remote images in Markdown notes into local attachments and rewrite links to local paths. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yangheng666/obsidian-image-localizer"
+  },
+  {
+    "id": "calcnote",
+    "name": "CalcNote",
+    "author": "mrrepac",
+    "description": "Evaluate inline math as you type with live ghost previews: write 153+45 and accept the result with == or the right arrow key. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mrrepac/calcnote"
+  },
+  {
+    "id": "tab-arrows",
+    "name": "Tab Arrows",
+    "author": "mrrepac",
+    "description": "Arrows in the tab title bar that step to the previous or next file in the same folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mrrepac/tab-arrows"
+  },
+  {
+    "id": "day-off-pilot",
+    "name": "Day Off Pilot",
+    "author": "Day Off Pilot",
+    "description": "Show public holidays, school holidays and working days of 37 countries and their regions in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dayoffpilot/obsidian-day-off-pilot"
+  },
+  {
+    "id": "encounter-sheet",
+    "name": "Encounter Sheet",
+    "author": "Lazy dino",
+    "description": "Print one fight on as few pages as possible: turn order, numbered hit point boxes and stat blocks, from the encounter already in your note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lazy-dino-tools/encounter-sheet"
+  },
+  {
+    "id": "lowpoint-mrr",
+    "name": "Lowpoint MRR",
+    "author": "machinebout",
+    "description": "Forecast subscription revenue from a simple code block: MRR, ARR, churn, LTV, CAC payback and the month you reach your goal, with what if scenarios. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-mrr"
+  },
+  {
+    "id": "lowpoint-rate",
+    "name": "Lowpoint Rate",
+    "author": "machinebout",
+    "description": "Work out the hourly and day rate you need to charge as a freelancer to reach your income goal after tax, costs, time off and unbilled hours. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-rate"
+  },
+  {
+    "id": "lowpoint-hire",
+    "name": "Lowpoint Hire",
+    "author": "machinebout",
+    "description": "See what a new hire really costs, the revenue needed to cover it, when it pays back and how much cash you need to carry it, with what if scenarios. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-hire"
+  },
+  {
+    "id": "status-display-for-tasks",
+    "name": "Status Display for Tasks",
+    "author": "db-developer",
+    "description": "Define how each task status is displayed: symbol, strike-through, color and border. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "db-developer/ts-notes-tasks-status-display"
+  },
+  {
+    "id": "meditation-circles",
+    "name": "Meditation Circles",
+    "author": "monikagacsi",
+    "description": "Play meditations from your vault or open links, log the minutes and how each session felt, and see your practice as circles by month and year. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "monikagacsi/meditation-circles"
   }
 ]

@@ -8623,5 +8623,19 @@
     "repo": "erni0k/Redacted",
     "screenshot": "screenshots/light-dark.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "ColorChoice",
+    "author": "denis samoylov",
+    "repo": "denissamoylovla/colorchoice",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Pizarra",
+    "author": "bomarzo",
+    "repo": "amokran/Pizarra-Theme-for-Obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
