@@ -7799,6 +7799,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Moonlit",
+    "author": "Ryuk",
+    "repo": "ryukabe/obsidian-moonlit",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
     "name": "Aero Landscape",
     "author": "Clay",
     "repo": "rockchewer/aero-landscape-obsidian",
@@ -8192,7 +8199,7 @@
   },
   {
     "name": "Lambda23 Aqua",
-    "author": "Lambda23Kimi",
+    "author": "Lambda23",
     "repo": "lambda23kimi/lambda23-aqua",
     "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
@@ -8223,13 +8230,6 @@
     "author": "Mike Schmitz",
     "repo": "bobbleheadjoe/practical-pkm-theme",
     "screenshot": "screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
-    "name": "Saori Neobrutalism",
-    "author": "Saori",
-    "repo": "innerwork-saori/obsidian-saori-neobrutalism",
-    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   },
   {
@@ -8584,7 +8584,7 @@
   },
   {
     "name": "Lambda23 Notia",
-    "author": "Lambda23Kimi",
+    "author": "Lambda23",
     "repo": "lambda23kimi/lambda23-notia-theme",
     "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
@@ -8594,6 +8594,34 @@
     "author": "fengmz",
     "repo": "fengmz/MossRest",
     "screenshot": "images/banner-light.webp",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Pixelation",
+    "author": "Clay",
+    "repo": "rockchewer/pixelation-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Basileous",
+    "author": "Basileous Theme",
+    "repo": "basileoustheme/basileous-obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Latenors UI",
+    "author": "Weylen",
+    "repo": "latenors/latenors-ui",
+    "screenshot": "screenshots/screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Redacted",
+    "author": "erni",
+    "repo": "erni0k/Redacted",
+    "screenshot": "screenshots/light-dark.png",
     "modes": ["dark", "light"]
   }
 ]
