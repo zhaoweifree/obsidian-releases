@@ -952,13 +952,6 @@
     "repo": "zsviczian/obsidian-excalidraw-plugin"
   },
   {
-    "id": "obsidian-kindle-plugin",
-    "name": "Kindle Highlights",
-    "author": "hadynz",
-    "description": "Sync your Kindle book highlights using your Amazon login or uploading your My Clippings file.",
-    "repo": "hadynz/obsidian-kindle-plugin"
-  },
-  {
     "id": "oz-image-plugin",
     "name": "Image in Editor",
     "author": "ozntel",
@@ -2826,13 +2819,6 @@
     "author": "jdeal",
     "description": "Add the path (or optional replacement) to the filename title of each pane.",
     "repo": "jdeal/obsidian-path-title-plugin"
-  },
-  {
-    "id": "obsidian-jira-issue",
-    "name": "Jira Issue",
-    "author": "Obsidian-jira-plugin",
-    "description": "Track the progress of Atlassian Jira issues from your notes.",
-    "repo": "obsidian-jira-plugin/obsidian-jira-issue"
   },
   {
     "id": "smort-obsidian",
@@ -25289,6 +25275,13 @@
     "author": "pjeurien",
     "description": "A persistent sound panel in the sidebar for playing music tracks and one-shot sound effects, with volume control, crossfading, and embeddable note buttons. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pjeurien/obsidian-audio-sidebar"
+  },
+  {
+    "id": "gryphon",
+    "name": "Gryphon",
+    "author": "POLLEO.AI",
+    "description": "Bring AI to your vault — with guardrails at runtime. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "polleoai/gryphon"
   },
   {
     "id": "action-deck",
@@ -58506,6 +58499,13 @@
     "repo": "jiangbianyan-gif/obsidian-template-derive"
   },
   {
+    "id": "bulkpublish",
+    "name": "BulkPublish",
+    "author": "bulkpublish",
+    "description": "Publish the current note or a selection to 15 social media platforms, including X, LinkedIn, Instagram, Threads and Bluesky, with scheduling, team approval and channels set in frontmatter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "azeemkafridi/obsidian-bulkpublish"
+  },
+  {
     "id": "tts-chapter-reader",
     "name": "TTS Chapter Reader",
     "author": "xmisio72",
@@ -69755,13 +69755,6 @@
     "repo": "beimohai/AniLink-Obsidian"
   },
   {
-    "id": "ai-metadata-suggester",
-    "name": "AI Metadata Suggester",
-    "author": "Atlas Creative",
-    "description": "Suggest tags, aliases, and summary metadata for notes using AI, with review before applying. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bzucker4/obsidian-ai-metadata-suggester"
-  },
-  {
     "id": "habit-charts",
     "name": "Habit Charts",
     "author": "kavodsky",
@@ -75433,7 +75426,7 @@
   },
   {
     "id": "social-favboard",
-    "name": "Social Favboard",
+    "name": "Social-favboard",
     "author": "Dajiaofish",
     "description": "Stay in control of your saved videos on a 2D plane — drag, sort and group them as freely as photos on a desktop, and build a video mind map of your own.   在二维平面上控制你的收藏视频，像拖动桌面上的照片一样随意移动、分类、分组 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dajiaofish/social-favboard-plugin"
@@ -80836,6 +80829,13 @@
     "repo": "andreykolygin/obsidian-daybrief"
   },
   {
+    "id": "atoz-lite",
+    "name": "ATOZ Lite",
+    "author": "supatipanno5611",
+    "description": "Open a work note, delete the current line, and copy or cut the selection or current line. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "supatipanno5611/atoz-lite"
+  },
+  {
     "id": "ingot",
     "name": "Ingot",
     "author": "Brogan",
@@ -82831,6 +82831,13 @@
     "repo": "lxl448080113/linktree-folder"
   },
   {
+    "id": "fieldnote-capture",
+    "name": "FieldNote",
+    "author": "cwleng",
+    "description": "现场拍记：拍照/选图并把定位链接插入笔记 · Capture photos and insert location links at the cursor - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cwleng-2026/fieldnote-capture"
+  },
+  {
     "id": "hanxun-aloud",
     "name": "HanXun Aloud - Edge TTS",
     "author": "秦简汉埙",
@@ -83674,15 +83681,8 @@
     "id": "ink-garden",
     "name": "Ink Garden",
     "author": "b05u3",
-    "description": "Grow a 3D orchard as you write, track your progress, and back up selected notes to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn your writing into a growing 3D garden. Track your progress, reopen recent notes, stay focused, and securely back up selected notes to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b05u3/ink-garden"
-  },
-  {
-    "id": "interleaf",
-    "name": "Interleaf",
-    "author": "Dylan Shade",
-    "description": "View, navigate, edit, and optionally sync .leaf Bible study annotations (highlights, margin notes, cross-references, chains, rules, and reading logs). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dpshde/obsidian-interleaf"
   },
   {
     "id": "image-annotator-plus",
@@ -87185,6 +87185,13 @@
     "repo": "farbrorgao/local-exam-quiz"
   },
   {
+    "id": "vaultlands",
+    "name": "Vaultlands",
+    "author": "Tommy",
+    "description": "Draw your vault as an old fantasy map: folders become realms, notes become towns, links become roads. Explore it, find forgotten notes and save it as a picture. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mot699/vaultlands"
+  },
+  {
     "id": "excalidraw-pen-shelf",
     "name": "Excalidraw Pen Shelf",
     "author": "nagata1634",
@@ -87307,7 +87314,7 @@
     "id": "astralsync",
     "name": "AstralSync",
     "author": "Astral Quarks",
-    "description": "Encrypt notes and folders locally with Argon2id and XChaCha20-Poly1305, review diffs, and sync backups to GitHub or Google Drive. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Private journaling: lock notes or your whole vault, and back them up encrypted to your own GitHub or Google Drive. Desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "editinghero/astral-sync-vault"
   },
   {
@@ -87465,6 +87472,13 @@
     "repo": "mrrepac/tab-arrows"
   },
   {
+    "id": "nearby",
+    "name": "Nearby",
+    "author": "Liam Gour",
+    "description": "Shows the notes, quotes and words from your vault that fit the paragraph you are writing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "virus7976/obsidian-nearby-plugin"
+  },
+  {
     "id": "day-off-pilot",
     "name": "Day Off Pilot",
     "author": "Day Off Pilot",
@@ -87500,6 +87514,13 @@
     "repo": "machinebout/lowpoint-hire"
   },
   {
+    "id": "custom-calendars",
+    "name": "Custom Calendars",
+    "author": "Jakub Frýz",
+    "description": "Build fantasy or real-world calendars with your own months, eras, seasons and moons, and show events from your notes in Bases. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mrjamesfreeze/Custom-Calendars"
+  },
+  {
     "id": "status-display-for-tasks",
     "name": "Status Display for Tasks",
     "author": "db-developer",
@@ -87512,5 +87533,33 @@
     "author": "monikagacsi",
     "description": "Play meditations from your vault or open links, log the minutes and how each session felt, and see your practice as circles by month and year. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "monikagacsi/meditation-circles"
+  },
+  {
+    "id": "system-canvas",
+    "name": "System Canvas",
+    "author": "Leonardo ",
+    "description": "Draws system design diagrams written in sdflow code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leogcrocha/system-canvas-plugin"
+  },
+  {
+    "id": "heading-checker",
+    "name": "Heading Checker",
+    "author": "Atlas Creative",
+    "description": "Find lines that look like headings but aren't, like \"##Setup\", headings that skip a level, headings you can't link to and empty ones, and fix them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-heading-checker"
+  },
+  {
+    "id": "list-checker",
+    "name": "List Checker",
+    "author": "Atlas Creative",
+    "description": "Find lines that look like list items but aren't, like \"-Milk\" or a pasted bullet, numbered lists that are out of order and lists split in two, and fix them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-list-checker"
+  },
+  {
+    "id": "lowpoint-price",
+    "name": "Lowpoint Price",
+    "author": "machinebout",
+    "description": "See what a price increase or a discount does to profit: how many sales you can lose, or must add, to keep the same profit. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-price"
   }
 ]

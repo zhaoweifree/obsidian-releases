@@ -8637,5 +8637,26 @@
     "repo": "amokran/Pizarra-Theme-for-Obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Urushi",
+    "author": "Matthew",
+    "repo": "matthew-pot/obsidian-urushi",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Stillglass",
+    "author": "verf1x",
+    "repo": "verf1x/stillglass",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
+  },
+  {
+    "name": "vespertine-84",
+    "author": "Markus Richter",
+    "repo": "eldrinko/vespertine-84",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
