@@ -8625,13 +8625,6 @@
     "modes": ["dark", "light"]
   },
   {
-    "name": "Latenors UI",
-    "author": "Weylen",
-    "repo": "latenors/latenors-ui",
-    "screenshot": "screenshots/screenshot.png",
-    "modes": ["dark", "light"]
-  },
-  {
     "name": "Redacted",
     "author": "erni",
     "repo": "erni0k/Redacted",
@@ -8672,5 +8665,19 @@
     "repo": "eldrinko/vespertine-84",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Techline",
+    "author": "Weylan",
+    "repo": "latenors/techline",
+    "screenshot": "screenshots/cover.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "CyberHUD",
+    "author": "Duncan Smith",
+    "repo": "maverick0628/cyberhud",
+    "screenshot": "screenshot.png",
+    "modes": ["dark"]
   }
 ]
