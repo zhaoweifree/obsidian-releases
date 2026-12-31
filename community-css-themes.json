@@ -300,6 +300,13 @@
     "modes": ["light"]
   },
   {
+    "name": "ITS Theme",
+    "author": "SlRvb",
+    "repo": "slrvb/Obsidian--ITS-Theme",
+    "screenshot": "ITS.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Hipstersmoothie",
     "author": "hipstersmoothie",
     "repo": "hipstersmoothie/hipstersmoothie-obsidian-theme",
@@ -8230,6 +8237,13 @@
     "author": "Mike Schmitz",
     "repo": "bobbleheadjoe/practical-pkm-theme",
     "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Saori Neobrutalism",
+    "author": "Saori",
+    "repo": "innerwork-saori/obsidian-saori-neobrutalism",
+    "screenshot": "screenshots/screenshot.png",
     "modes": ["dark", "light"]
   },
   {
