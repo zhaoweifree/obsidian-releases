@@ -15645,13 +15645,6 @@
     "repo": "cubieprog/Obsidian-Yandex-Wiki-Integration"
   },
   {
-    "id": "tasknotes",
-    "name": "TaskNotes",
-    "author": "Callum Alpass",
-    "description": "Note-based task management with calendar, pomodoro and time-tracking integration.",
-    "repo": "callumalpass/tasknotes"
-  },
-  {
     "id": "korean-spellchecker",
     "name": "Korean Spellchecker",
     "author": "dldisud",
@@ -22666,6 +22659,13 @@
     "repo": "davidvkimball/obsidian-explorer-focus"
   },
   {
+    "id": "smart-link-decorator",
+    "name": "Smart Link Decorator",
+    "author": "db-developer",
+    "description": "Categorize internal links with aliases into types and style them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "db-developer/ts-notes-smart-link-decorator"
+  },
+  {
     "id": "fast-callout",
     "name": "Fast Callout",
     "author": "vkalahas",
@@ -26759,13 +26759,6 @@
     "author": "valenzine",
     "description": "Converts raw URLs into markdown links by automatically fetching webpage titles. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "valenzine/obsidian-url-name-extractor"
-  },
-  {
-    "id": "smart-media-notes",
-    "name": "Smart Media Notes",
-    "author": "Jing",
-    "description": "Video notes with timestamp, subtitle import, support mobile device - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nchuyj/obsidian-smart-media-notes"
   },
   {
     "id": "miku-plugin-hybrid",
@@ -83713,6 +83706,13 @@
     "repo": "b05u3/ink-garden"
   },
   {
+    "id": "interleaf",
+    "name": "Interleaf",
+    "author": "Dylan Shade",
+    "description": "View, navigate, edit, and optionally sync .leaf Bible study annotations (highlights, margin notes, cross-references, chains, rules, and reading logs). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dpshde/obsidian-interleaf"
+  },
+  {
     "id": "image-annotator-plus",
     "name": "Image Annotator Plus",
     "author": "shiba-inu",
@@ -87535,6 +87535,13 @@
     "repo": "dayoffpilot/obsidian-day-off-pilot"
   },
   {
+    "id": "app-inventory",
+    "name": "Application Inventory",
+    "author": "Quentin Devillers",
+    "description": "Sync your installed applications to Obsidian notes with AI-powered metadata - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "qtld88/App-Scanner-for-Obsidian"
+  },
+  {
     "id": "encounter-sheet",
     "name": "Encounter Sheet",
     "author": "Lazy dino",
@@ -87678,7 +87685,7 @@
     "id": "downlink",
     "name": "Downlink",
     "author": "Awdio LLC",
-    "description": "Content metadata knowledge management system. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Automatically archive your podcast and YouTube metadata. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "awdiomedia/Downlink"
   },
   {
@@ -87911,5 +87918,75 @@
     "author": "Jim Parrillo",
     "description": "Set the type and color of the app's interface, one element at a time: font, width, weight, size, case, letter spacing, and row height. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jimparrillo/obsidian-better-appearance-settings"
+  },
+  {
+    "id": "wristlog",
+    "name": "Wristlog",
+    "author": "Bogdan Shchavinskyi",
+    "description": "Import your Garmin data and see it in dashboards and notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "master-bogdan/wristlog"
+  },
+  {
+    "id": "solscribe",
+    "name": "SolScribe",
+    "author": "Duncan Smith",
+    "description": "Import transcripts and daily digests from a self-hosted SolScribe server into your vault as Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "maverick0628/solscribe-obsidian"
+  },
+  {
+    "id": "seemuch-notes-student",
+    "name": "SEEMUCH NOTES Student",
+    "author": "darkhorse",
+    "description": "Organize English notes, vocabulary and homework, and sync lessons by invitation with a SEEMUCH teacher. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kettanakarim7-cloud/seemuch-notes-student"
+  },
+  {
+    "id": "comment-checker",
+    "name": "Comment Checker",
+    "author": "Atlas Creative",
+    "description": "Find %% and HTML comments that hide more than you meant: comments that never close and hide the rest of the note, and stray marks that swallow paragraphs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-comment-checker"
+  },
+  {
+    "id": "loop-text",
+    "name": "Loop text",
+    "author": "Alex",
+    "description": "Display selected note text as a full-screen scrolling marquee. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alex-moons/loop-text"
+  },
+  {
+    "id": "streakify",
+    "name": "Streakify Mobile",
+    "author": "elikyab",
+    "description": "Track one yes-or-no habit per block, with the history saved in your note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "elikyab/Streakify"
+  },
+  {
+    "id": "canvas-to-anki",
+    "name": "Canvas2Anki",
+    "author": "Yeonjun Kim",
+    "description": "Turn visual canvas concept maps into Anki flashcards through AnkiConnect. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wise615/obsidian-canvas2anki"
+  },
+  {
+    "id": "media-nexus",
+    "name": "Media Nexus",
+    "author": "zote",
+    "description": "Browse every piece of media in your vault: local files, media embedded from the web, and Canvas, Excalidraw and Mermaid diagrams. See where each one is used. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zotekx/media-nexus"
+  },
+  {
+    "id": "mirror-notes",
+    "name": "Mirror Links",
+    "author": "Ash Gupta",
+    "description": "Place a mirror link to a note in any other folder. Every link opens the original, so you can edit the same note from multiple folders without making copies. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ashishgup/mirror-notes"
+  },
+  {
+    "id": "youjula-workbench",
+    "name": "Youjula Workbench",
+    "author": "Youjula",
+    "description": "Capture ideas on a timeline, connect notes and files across boards, and turn selected cards into a Markdown draft with sources. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "youjula/youjula-workbench"
   }
 ]
