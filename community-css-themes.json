@@ -8086,6 +8086,13 @@
     "modes": ["dark", "light"]
   },
   {
+    "name": "Rainbow",
+    "author": "Niko Wren",
+    "repo": "nikowren/obsidian-rainbow-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
     "name": "Deep Space Observatory",
     "author": "kaveeshagim",
     "repo": "kaveeshagimw/deep-space-observatory-obsidian-theme",
@@ -8705,6 +8712,41 @@
     "name": "Night Circuit",
     "author": "zote",
     "repo": "zotekx/night-circuit",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Inkline",
+    "author": "Tim Chang",
+    "repo": "kw0006667/inkline-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Jinbang",
+    "author": "Alexandre Charbit",
+    "repo": "alex3l3t33/obsidian-jinbang",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "YZ Palette",
+    "author": "YangZhao",
+    "repo": "yzha5/YZ-Theme-Obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Oceanico",
+    "author": "bomarzo",
+    "repo": "amokran/Oceanico-Theme-for-Obsidian",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  },
+  {
+    "name": "Fovea",
+    "author": "Burak Sarıbaş",
+    "repo": "buraksaribas/fovea-obsidian",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
