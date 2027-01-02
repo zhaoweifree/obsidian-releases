@@ -954,7 +954,7 @@
   {
     "id": "obsidian-kindle-plugin",
     "name": "Kindle Highlights",
-    "author": "hadynz",
+    "author": "Hady Osman",
     "description": "Sync your Kindle book highlights using your Amazon login or uploading your My Clippings file.",
     "repo": "hadynz/obsidian-kindle-plugin"
   },
@@ -16154,6 +16154,13 @@
     "author": "ivnmansi",
     "description": "Plot a function graph inside of your notes using Julia.",
     "repo": "ivnmansi/juliaplots"
+  },
+  {
+    "id": "tiny-habits",
+    "name": "Tiny Habits",
+    "author": "nazoadiego",
+    "description": "Habit tracking in a calendar table",
+    "repo": "nazoadiego/tiny-habits"
   },
   {
     "id": "zettelkasten-branch-tracker",
@@ -31535,13 +31542,6 @@
     "repo": "artieficr/link-link"
   },
   {
-    "id": "dql-syntax",
-    "name": "DQL Syntax",
-    "author": "Andrew Usher",
-    "description": "Syntax highlighting for Dynatrace Query Language (DQL) in code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "andrewusher/obsidian-dynatrace-dql"
-  },
-  {
     "id": "hunspell-spellchecker",
     "name": "Hunspell Spellchecker",
     "author": "Delon",
@@ -33584,6 +33584,13 @@
     "author": "citrusrenegade",
     "description": "Track enabled and disabled subscriptions, yearly totals, and cached favicons. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "citrusrenegade/subscription-calculator-obsidian"
+  },
+  {
+    "id": "stonegate",
+    "name": "StoneGate",
+    "author": "𝐚𝐛𝐝𝐨𝐮 | 𝐳𝐞𝐱",
+    "description": "Lock screen protection for your vault - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zexorion/StoneGate-plugin"
   },
   {
     "id": "synapse-ai",
@@ -66433,7 +66440,7 @@
     "id": "ocloudsync",
     "name": "OCloudSync",
     "author": "Greenfild_-",
-    "description": "Synchronize vault files with WebDAV, Google Drive, S3, Azure Blob, Dropbox, Box, pCloud, Yandex Disk, Webdis, or OneDrive. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "synchronize your storage - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "greenfildd/OCloudSync"
   },
   {
@@ -68612,6 +68619,13 @@
     "author": "bugstack27",
     "description": "Show a right sidebar panel listing notes that share tags with the current note, grouped by shared tag sets. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bugstack27/obsidian-tag-relation"
+  },
+  {
+    "id": "literacy-assessment",
+    "name": "Literacy Teacher Workbench",
+    "author": "dreamook",
+    "description": "本地优先的素养评估工作台：按项目/行动收素材，AI 整理证据，生成行动、项目与学期总报告，并支持对外脱敏版。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pbl-edu/literacy-assessment-plugin"
   },
   {
     "id": "lovebites",
@@ -81452,13 +81466,6 @@
     "repo": "ncepuee/TableView"
   },
   {
-    "id": "task-workspace",
-    "name": "Achernus",
-    "author": "User33",
-    "description": "Next-generation plugin: a local-first ultimate workspace for tasks, projects, boards, calendars, Gantt, CRM, notes, goals, Pomodoro, time tracking and analytics. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "usser33/Achernus"
-  },
-  {
     "id": "creator-studio",
     "name": "Creator Studio",
     "author": "Nelson Pacheco de ",
@@ -85246,6 +85253,13 @@
     "repo": "whoisyonaa/folderful"
   },
   {
+    "id": "tabletop-print",
+    "name": "Tabletop Print",
+    "author": "Daniel",
+    "description": "Print battle maps at true 1-inch scale across several pages, and turn token art into paper minis, as PDFs in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "plain-shop-tools/tabletop-print"
+  },
+  {
     "id": "polaris-planner",
     "name": "Polaris Planner",
     "author": "edgeshift",
@@ -88366,5 +88380,89 @@
     "author": "harduino",
     "description": "Jump between text matches in the current vault search. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "harduino/obsidian-search-navigation"
+  },
+  {
+    "id": "places-versatiles",
+    "name": "Places - VersaTiles",
+    "author": "bobstanton",
+    "description": "Map and search provider for Places using VersaTiles, with vector maps, satellite imagery, terrain, and elevation profiles. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/places-versatiles"
+  },
+  {
+    "id": "nodenotes-blender",
+    "name": "NodeNotes",
+    "author": "JOSIAS NASCIMENTO SOUZA E SOUZA",
+    "description": "Blender-inspired visual node editor with live math calculations, DRE statements, diagrams, and interactive data-connected presentation slides. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "josiasjp/nodenotes-blender"
+  },
+  {
+    "id": "filtered-tree-view",
+    "name": "Filtered Tree View and Property Picker",
+    "author": "catamorf",
+    "description": "View any base as a tree with a filter on every column, edit properties in place, and pick their values from your own lists. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "catamorf/filtered-tree-view"
+  },
+  {
+    "id": "lanternpix",
+    "name": "LanternPix",
+    "author": "lanternpix",
+    "description": "Search and insert 17,000+ free CC0 SVG icons, illustrations, and aesthetic banners into your notes — online or saved locally to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lanternpix/lanternpix-obsidian"
+  },
+  {
+    "id": "xiaomi-cloud-todo",
+    "name": "Xiaomi Cloud Todo",
+    "author": "yui39",
+    "description": "复用 Obsidian 内置浏览器的小米登录态，在侧边栏查看、添加、编辑、完成和同步小米笔记中的待办。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "iiuv/Obsidian-Xiaomi-Cloud-Todo"
+  },
+  {
+    "id": "rot-radar",
+    "name": "RotRadar",
+    "author": "Taiga Koizumi",
+    "description": "Surface high-impact stale notes causing context rot with a native Bases view, freshness scoring, and one-click reviewed_at verification. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/obsidian-rot-radar"
+  },
+  {
+    "id": "tinyasr-dictation",
+    "name": "TinyASR Dictation",
+    "author": "hammtah",
+    "description": "Dictate into your notes with fully local, on-device speech recognition. Record, stop, and the transcript is inserted at your cursor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hammtah/obsidian-tinyasr-dictation"
+  },
+  {
+    "id": "pdf-page-organizer",
+    "name": "PDF Page Organizer",
+    "author": "cerob",
+    "description": "Merge PDFs and move, rotate, remove or extract their pages. Original files are never changed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cerob/pdf-page-organizer"
+  },
+  {
+    "id": "chameleon-signal",
+    "name": "Chameleon Signal",
+    "author": "Kim Dongryeong",
+    "description": "Find the main words of a note and highlight each in its own color, or pick the words yourself. Every note keeps its own list, and a sidebar counts the words and jumps between them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kim-dongryeong/chameleon-signal-obsidian"
+  },
+  {
+    "id": "limeline-vaultsync",
+    "name": "Limeline VaultSync",
+    "author": "limeline-dev2",
+    "description": "Sync your vault with GitHub on desktop and mobile without terminal setup. Optional one-time Pro adds Cloudflare R2/S3 sync, auto-sync, conflict diffing, and snapshots. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "limeline-dev/limeline-vaultsync"
+  },
+  {
+    "id": "limeline-vaultdoctor",
+    "name": "Limeline VaultDoctor",
+    "author": "limeline-dev2",
+    "description": "Audit vault health: find broken wikilinks with fuzzy fixes, orphaned attachments, duplicate notes, frontmatter errors, and heavy plugins. Optional one-time Pro unlocks bulk repairs and exports. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "limeline-dev/limeline-vaultdoctor"
+  },
+  {
+    "id": "inkline-smart-paste",
+    "name": "Inkline Smart Paste",
+    "author": "Tim Chang",
+    "description": "Convert pasted math and ChatGPT Mermaid diagrams to Markdown while preserving code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kw0006667/inkline-smart-paste"
   }
 ]
